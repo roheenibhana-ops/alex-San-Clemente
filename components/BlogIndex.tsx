@@ -101,6 +101,7 @@ export default function BlogIndex({ page }: { page: number }) {
                 ["Planning the holidays", "[Christmas lights and holiday events](/blog/san-clemente-christmas-lights-holiday-events-2026)", "Santa's Village, light displays, Casa Romantica, and dates to check"],
                 ["Looking at Forster Ranch", "[Forster Ranch tracts compared](/blog/forster-ranch-tracts-reserves-cantomar-naples-compared)", "The Reserves, Cantomar, Naples, and what to verify"],
                 ["Planning Halloween week", "[Halloween events and trick-or-treating](/blog/san-clemente-halloween-events-2026)", "What is on, what to confirm, and local tips"],
+                ["Checking rates and monthly payments", "[Market update, November 2026](/blog/san-clemente-housing-market-update-november-2026-mortgage-rates-jumbo-loans-monthly-payment)", "30-year rate at 7.21%, Orange County October prices, jumbo limits and payment math at a $2.2M price"],
                 ["Watching prices", "[Market update, October 2026](/blog/san-clemente-housing-market-update-october-2026)", "Median price, inventory, time to sell, and what it means"],
                 ["Comparing coastal cities", "[San Clemente vs. Dana Point vs. San Juan Capistrano](/blog/san-clemente-vs-dana-point-vs-san-juan-capistrano)", "How coastal Orange County markets behave side by side"],
                 ["Planning a move", "[Moving to San Clemente](/blog/moving-to-san-clemente-what-to-know)", "Weather, commuting, costs, and a relocation checklist"],

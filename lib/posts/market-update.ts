@@ -162,6 +162,7 @@ export const post: Post = {
       ],
     },
     { t: "p", text: "For live listings and recent sales in each area, Redfin's neighborhood pages are a handy reference: see [Talega](https://www.redfin.com/neighborhood/65361/CA/San-Clemente/Talega), [Forster Ranch](https://www.redfin.com/neighborhood/111203/CA/San-Clemente/Forster-Ranch), and [Pier Bowl](https://www.redfin.com/neighborhood/287300/CA/San-Clemente/Pier-Bowl). Treat third-party medians as directional, since small sample sizes make them unstable." },
+    { t: "p", text: "A newer update is available: our [November 2026 market update](/blog/san-clemente-housing-market-update-november-2026-mortgage-rates-jumbo-loans-monthly-payment) adds mortgage rates, Orange County's October median and payment math." },
     { t: "ctaCard", text: "Want a current San Clemente listing search and a cost comparison at your budget?" },
     { t: "h2", text: "What to watch over the next few months" },
     { t: "p", text: "Over the next few months, watch active listings, months of supply, the share of price cuts, the sale-to-list ratio, and interest rates." },

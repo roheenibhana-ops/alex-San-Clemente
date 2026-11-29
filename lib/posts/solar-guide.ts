@@ -134,6 +134,7 @@ export const post: Post = {
     { t: "h2", text: "After you move in" },
     { t: "p", text: "Once the paperwork is done, the electric bill is the first thing you will watch. Keep your SDG&E account details, the interconnection approval and the permit sign-off in one folder, and set a reminder for the date your plan's legacy period ends. If you plan to add a battery or panels, call SDG&E before you order, and ask your HOA in writing, so the 45-day clock is on your side." },
     { t: "p", text: "Then enjoy what brought you here. Our [parks guide](/blog/san-clemente-parks-guide-every-city-park-amenities-rules-how-to-reserve) and the [beach trail guide](/blog/san-clemente-beach-trail-guide) are good places to start exploring the neighborhood." },
+    { t: "p", text: "For how rates affect a purchase at this price, see our [November 2026 market update](/blog/san-clemente-housing-market-update-november-2026-mortgage-rates-jumbo-loans-monthly-payment)." },
     { t: "ctaCard", text: "Buying or selling a San Clemente home with solar and want a clear list of what to request and who to call? Alex can help you build it. No pressure and no pitch." },
   ],
   faqs: [

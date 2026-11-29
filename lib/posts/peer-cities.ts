@@ -146,6 +146,7 @@ export const post: Post = {
       "**If you travel often:** train access can matter more than a few extra minutes on the freeway.",
       "**If you work from home:** you may care more about daily walkability than commute routes. Our [moving guide](/blog/moving-to-san-clemente-what-to-know) covers that tradeoff.",
     ] },
+    { t: "p", text: "For the latest rate and county context, see our [November 2026 market update](/blog/san-clemente-housing-market-update-november-2026-mortgage-rates-jumbo-loans-monthly-payment)." },
     { t: "ctaCard", text: "Want a current listing search and recent sales side by side for the cities you're considering?" },
     { t: "h2", text: "What the fine print on a listing can teach you" },
     { t: "p", text: "Real listings show what sellers believe buyers value in each place, including what a listing leaves out. Comparing cities on statistics is useful, but the best education comes from reading real listings side by side. Pull up three or four active listings in each city at a similar price and look at what they emphasize. Do they highlight walkability and the beach, or lot size and amenities? How long have they been on the market, and have they reduced the price? Those details show you what sellers believe buyers value in each place." },

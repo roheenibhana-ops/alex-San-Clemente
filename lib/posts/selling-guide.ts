@@ -125,6 +125,7 @@ export const post: Post = {
     ] },
     { t: "p", text: "If you are also thinking about where to live next, our [neighborhoods overview](/neighborhoods) and [beaches guide](/lifestyle/beaches) can help you compare areas." },
     { t: "p", text: "If your home has solar, gather the contract, permit sign-off and utility bills before listing; our [solar panels guide](/blog/buying-or-selling-a-san-clemente-home-with-solar-panels-net-billing-lease-ppa-property-tax-hoa) lists what buyers and lenders ask for." },
+    { t: "p", text: "For how rates and payments shape what buyers can pay, see our [November 2026 market update](/blog/san-clemente-housing-market-update-november-2026-mortgage-rates-jumbo-loans-monthly-payment)." },
     { t: "ctaCard", text: "Thinking about selling a San Clemente home? Alex can walk you through the numbers, the paperwork and a pricing strategy for your street." },
   ],
   faqs: [

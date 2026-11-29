@@ -85,6 +85,10 @@ export const images: Record<string, Img> = {
     src: "/images/neighborhoods/hub-sunset-coast.jpg",
     alt: "Sunset over the Pacific Ocean beside oceanfront buildings with red tile roofs and palm trees in San Clemente",
   },
+  "post:san-clemente-housing-market-update-november-2026-mortgage-rates-jumbo-loans-monthly-payment": {
+    src: "/images/blog/san-clemente-housing-market-update-november-2026-mortgage-rates-jumbo-loans-monthly-payment.jpg",
+    alt: "Aerial view of hilltop homes with the Pacific Ocean stretching below",
+  },
   "post:san-clemente-housing-market-update-october-2026": {
     src: "/images/blog/san-clemente-housing-market-update-october-2026.jpg",
     alt: "Aerial view of tile-roof homes along curving streets with hills behind at dusk in San Clemente",
