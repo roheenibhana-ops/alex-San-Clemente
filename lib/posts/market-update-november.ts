@@ -15,7 +15,7 @@ export const post: Post = {
     "The latest full month in the MLS-based San Clemente report we use is **September 2026**: single-family median **$2,225,000**, up 6.7% from a year earlier, with **101** active listings and about **84 days** expected to sell.",
     "**Orange County's October median** for single-family detached homes was **$1,500,000**, up 1.4% from September and **7.8%** from October 2025, according to the California Association of Realtors. Sales were down 20.7% from a year earlier.",
     "Freddie Mac's weekly survey put the **30-year fixed rate at 7.21%** for the week of November 25, 2026, down from 7.28% the week before and up from **6.23% a year ago**.",
-    "At that rate, a **$1.78 million loan** (20% down on $2,225,000) has a principal and interest payment of about **$12,090 a month**, roughly **$1,160 more** than the same loan would have cost at last year's rate. This is an illustration, not a quote.",
+    "At that rate, a **$1.78 million loan** (20% down on $2,225,000) has a principal and interest payment of about **$12,094 a month**, roughly **$1,160 more** than the same loan would have cost at last year's rate. This is an illustration, not a quote.",
     "A loan of that size is a **jumbo loan** in Orange County. FHFA's 2026 conforming limit there is **$1,249,125**, rising to **$1,283,100** for 2027. Freddie Mac's survey does not cover jumbo loans, so real quotes can differ.",
     "The Federal Reserve held its target range at **3-3/4 to 4 percent** on October 28. The next meeting is **December 8 and 9**.",
     "This is general information, not lending or investment advice. Use your own lender's Loan Estimate for real numbers.",
@@ -23,7 +23,7 @@ export const post: Post = {
   blocks: [
     { t: "callout", title: "In short", text: "San Clemente prices are still near the $2.2 million mark, but the monthly cost of buying at that price depends more on the interest rate than on the sticker price, and rates are higher than they were a year ago. The newest county figures show Orange County prices up and sales down. If you are buying, the biggest levers are your down payment, your rate lock and your loan type. If you are selling, the biggest levers are price and preparation, because buyers are working with a bigger payment than last year's buyers did. This update gives the numbers, the arithmetic and a checklist for each side." },
     { t: "p", text: "Every month we update the San Clemente numbers, and this month there is a twist. The latest full month in the MLS-based report we use is still September 2026, so the city figures below match our [October update](/blog/san-clemente-housing-market-update-october-2026). What has changed since then is the outside picture: mortgage rates, the Federal Reserve's position, the 2027 loan limits and the county-level price report for October. Those are the pieces that decide what a buyer actually pays each month, so this update focuses on them and on the arithmetic of a roughly $2.2 million purchase." },
-    { t: "p", text: "A note on scope. San Clemente is a city of roughly 64,000 people, and only a few dozen single-family homes close in a typical month, so every city figure is a snapshot and not a prediction. For numbers on your street or your tract, ask a local agent for an MLS pull rather than relying on a citywide median." },
+    { t: "p", text: "A note on scope. San Clemente has about 64,000 residents (2020 Census), and only a few dozen single-family homes close in a typical month, so every city figure is a snapshot and not a prediction. For numbers on your street or your tract, ask a local agent for an MLS pull rather than relying on a citywide median." },
     { t: "h2", text: "Where are San Clemente prices now?" },
     { t: "p", text: "The most recent full month is September 2026. The single-family median sale price was **$2,225,000**, up 6.7% from $2,085,000 a year earlier. The same report puts the August median at $2.27 million and the June and July medians at about $1.88 million, a reminder of how much a monthly median can swing when only a few dozen homes close. The all-residential median for September, which includes condos and townhomes, was about $2.2 million." },
     { t: "table", caption: "San Clemente single-family market, September 2026 (latest full month in our source)", head: ["Measure", "September 2026", "A year earlier"], rows: [
@@ -34,9 +34,9 @@ export const post: Post = {
       ["Expected time to sell (as of Oct. 1)", "84 days", "109 days"],
       ["Median days to contract (single-family)", "12 days", "n/a"],
       ["Sale price vs. list price", "100.0% (all 55 closings)", "n/a"],
-      ["Listings with a price cut", "43% (about the same since August)", "n/a"],
+      ["Listings with a price cut", "43%", "n/a"],
     ], source: marketSource },
-    { t: "p", text: "Read the table as two stories. Inventory is tighter than a year ago (101 homes against 130) and homes that were priced well closed at about their list price, which describes a market where buyers who found a fit often competed. At the same time, 43% of listings carry a price cut, which describes a market where overpriced homes sit. Both are true at once, and the gap between them is the opportunity for both sides. If you are new to these measures, our [October update](/blog/san-clemente-housing-market-update-october-2026) explains what each one means in plain English." },
+    { t: "p", text: "Read the table as two stories. Inventory is tighter than a year ago (101 homes against 130) and homes that were priced well closed at about their list price, which describes a market where homes that fit closed at about list price and went under contract quickly. At the same time, 43% of listings carry a price cut, which describes a market where overpriced homes sit. Both are true at once, and the gap between them is the opportunity for both sides. If you are new to these measures, our [October update](/blog/san-clemente-housing-market-update-october-2026) explains what each one means in plain English." },
     { t: "cta", text: "Curious what your home might sell for in this market? Get a value estimate based on recent San Clemente sales.", href: "/home-value", label: "Get a home value" },
     { t: "h2", text: "What changed since September?" },
     { t: "p", text: "Three outside facts matter most: the mortgage rate, the Federal Reserve and the county price report for October." },
@@ -109,7 +109,7 @@ export const post: Post = {
     ] },
     { t: "cta", text: "First time buying a single-family home here? Start with our step-by-step guide.", href: "/blog/buying-a-single-family-home-in-san-clemente", label: "Read the buying guide" },
     { t: "h2", text: "What the numbers mean for sellers" },
-    { t: "p", text: "A seller in this market is pricing for buyers who face a larger payment than last year's buyers did. A price that sits above where recent sales closed may collect showings without offers, which is how a listing ends up in the 43% that cut price. A price that is right for the condition and the location tends to be where homes close at about list. The checklist below is general advice." },
+    { t: "p", text: "A seller in this market is pricing for buyers who face a larger payment than last year's buyers did. A price that sits above where recent sales closed may collect showings without offers, which is one reason some listings end up among the 43% that cut price. A price that is right for the condition and the location tends to be where homes close at about list. The checklist below is general advice." },
     { t: "ol", items: [
       "Ask your agent for the recent closed sales nearest to your street, and compare them to the active listings that are still on the market.",
       "Price for the buyer's monthly payment as well as the headline number, and discuss concessions or credits if rates are the main obstacle.",
@@ -119,8 +119,8 @@ export const post: Post = {
       "If you are moving after many years, read our [Prop 19 guide](/blog/moving-from-a-san-clemente-home-at-55-prop-19-capital-gains-hoa-age-rules-financing) to see how a property tax base can move.",
     ] },
     { t: "h2", text: "How does San Clemente compare with nearby cities?" },
-    { t: "p", text: "The October report we use compares San Clemente with five nearby coastal cities. These figures come from the same MLS-based source and the same month as the city numbers above, so they are the most consistent comparison we have." },
-    { t: "table", caption: "Coastal peer cities, MLS-based report, October 2026", head: ["City", "Expected time to sell", "Listings with price cut", "Sale price vs. list", "10-year value growth"], rows: [
+    { t: "p", text: "The October report we use compares San Clemente with five nearby coastal cities. These figures come from the same MLS-based report as the city numbers above, though each column covers a slightly different period, as the table caption notes." },
+    { t: "table", caption: "Coastal peer cities: expected time and price cuts as of October 2026, sale-to-list for September 2026 closings under $5M, 10-year value growth (Zillow) through August 2026", head: ["City", "Expected time to sell", "Listings with price cut", "Sale price vs. list", "10-year value growth"], rows: [
       ["San Clemente", "84 days", "43%", "100.0%", "+118%"],
       ["San Juan Capistrano", "117 days", "45%", "100.3%", "+98%"],
       ["Dana Point", "173 days", "33%", "98.1%", "+116%"],
@@ -128,7 +128,7 @@ export const post: Post = {
       ["Laguna Beach", "213 days", "41%", "95.0%", "+92%"],
       ["Newport Coast", "223 days", "31%", "96.6%", "+133%"],
     ], source: marketSource },
-    { t: "p", text: "San Clemente has the shortest expected time to sell in the group and a sale-to-list ratio at the top, which fits the inventory picture above. For a longer comparison with Dana Point and San Juan Capistrano, see our [city comparison](/blog/san-clemente-vs-dana-point-vs-san-juan-capistrano)." },
+    { t: "p", text: "San Clemente has the shortest expected time to sell in the group and a sale-to-list ratio second only to San Juan Capistrano's (100.0% against 100.3%), which fits the inventory picture above. For a longer comparison with Dana Point and San Juan Capistrano, see our [city comparison](/blog/san-clemente-vs-dana-point-vs-san-juan-capistrano)." },
     { t: "h2", text: "What to watch in December" },
     { t: "ul", items: [
       "**Weekly mortgage rates.** Freddie Mac's survey is published weekly. Watch the direction more than any single week.",
