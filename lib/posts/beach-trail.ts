@@ -97,6 +97,7 @@ export const post: Post = {
       "For them, the trail turned into the anchor of their week. It's also what shaped their housing search: they started looking at neighborhoods closer to the Pier Bowl so they could start their run from the front door.",
     ] },
     { t: "p", text: "For a winter day plan that includes camping and Trestles access, see our [December 2026 guide](/blog/san-clemente-in-december-2026-events-yellow-line-trolley-trestles-state-beach-winter-days)." },
+    { t: "p", text: "For sunset times by month and the Trail's hours after dark, see our [sunset guide](/blog/san-clemente-sunsets-when-the-sun-sets-each-month-beach-park-hours-after-dark-winter-dates)." },
     { t: "ctaCard", text: "Want to live within walking distance of the sand? Alex knows the streets." },
     { t: "h2", text: "What to bring" },
     { t: "p", text: "Bring water, a light layer, sunscreen and a hat, comfortable shoes, and a phone or camera." },
