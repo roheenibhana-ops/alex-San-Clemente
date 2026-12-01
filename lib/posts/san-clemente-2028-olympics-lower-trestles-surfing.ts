@@ -123,6 +123,7 @@ export const post: Post = {
       "**If you are thinking about buying or selling**, base the decision on your own plans and local numbers, and talk to someone who knows the specific streets.",
       "**Revisit this page.** We will update it as State Parks, LA28 and the City publish access, transit and rental details.",
     ] },
+    { t: "p", text: "Buyers asking whether a short-term rental permit transfers, or how an HOA treats one, should read our [remodel and rental guide](/blog/buying-a-san-clemente-home-to-remodel-or-rent-permits-short-term-rental-rules-hoa-approval-property-tax)." },
     { t: "ctaCard", text: "Thinking about buying or selling near the coast before 2028? Alex can walk you through the neighborhoods, the numbers and what to verify for your specific street." },
     { t: "p", text: "For more local planning, see our guides to [moving to San Clemente](/blog/moving-to-san-clemente-what-to-know), the [Pier Bowl versus Talega](/blog/pier-bowl-vs-talega) comparison, and our [neighborhoods overview](/neighborhoods)." },
     { t: "p", text: "For the hotel projects behind the lodging question, see our guide to [what is being built in San Clemente](/blog/whats-being-built-in-san-clemente-hotels-housing-projects)." },

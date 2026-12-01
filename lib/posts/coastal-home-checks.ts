@@ -161,6 +161,7 @@ export const post: Post = {
       ],
     },
     { t: "p", text: "None of this is meant to talk you out of a coastal home. Most of it is a few phone calls, one records request, a handful of lookups and, if the lot calls for it, a specialist's review, and the result is that you buy with the paperwork in your hands. If you are still comparing areas, our [moving guide](/blog/moving-to-san-clemente-what-to-know) and [buying guide](/blog/buying-a-single-family-home-in-san-clemente) cover the broader decisions, and our [market update](/blog/san-clemente-housing-market-update-october-2026) shows where prices and inventory stand. If new construction nearby is part of your thinking, see [what is being built in San Clemente](/blog/whats-being-built-in-san-clemente-hotels-housing-projects)." },
+    { t: "p", text: "For the City's permit steps for a remodel, including Coastal Zone triggers, see our [remodel and rental guide](/blog/buying-a-san-clemente-home-to-remodel-or-rent-permits-short-term-rental-rules-hoa-approval-property-tax)." },
     { t: "ctaCard", text: "If you are weighing a coastal home, a bluff-edge lot or a canyon property, Alex can help you line up the lookups and the right specialists. No pressure and no pitch." },
   ],
   faqs: [

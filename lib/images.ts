@@ -85,6 +85,10 @@ export const images: Record<string, Img> = {
     src: "/images/neighborhoods/hub-sunset-coast.jpg",
     alt: "Sunset over the Pacific Ocean beside oceanfront buildings with red tile roofs and palm trees in San Clemente",
   },
+  "post:buying-a-san-clemente-home-to-remodel-or-rent-permits-short-term-rental-rules-hoa-approval-property-tax": {
+    src: "/images/blog/buying-a-san-clemente-home-to-remodel-or-rent-permits-short-term-rental-rules-hoa-approval-property-tax.jpg",
+    alt: "Aerial view of homes along a curving street with rolling hills behind",
+  },
   "post:san-clemente-sunsets-when-the-sun-sets-each-month-beach-park-hours-after-dark-winter-dates": {
     src: "/images/blog/san-clemente-sunsets-when-the-sun-sets-each-month-beach-park-hours-after-dark-winter-dates.jpg",
     alt: "Sunset over the ocean beside oceanfront buildings with red tile roofs",
