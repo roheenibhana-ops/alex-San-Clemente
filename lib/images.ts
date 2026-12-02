@@ -91,7 +91,7 @@ export const images: Record<string, Img> = {
   },
   "post:buying-a-san-clemente-home-to-remodel-or-rent-permits-short-term-rental-rules-hoa-approval-property-tax": {
     src: "/images/blog/buying-a-san-clemente-home-to-remodel-or-rent-permits-short-term-rental-rules-hoa-approval-property-tax.jpg",
-    alt: "Aerial view of homes along a curving street with rolling hills behind",
+    alt: "Rear of a two-story home at dusk with lit windows, a brick patio with a fire pit, a wood deck with an umbrella and a lawn under a pink and orange sky",
   },
   "post:san-clemente-sunsets-when-the-sun-sets-each-month-beach-park-hours-after-dark-winter-dates": {
     src: "/images/blog/san-clemente-sunsets-when-the-sun-sets-each-month-beach-park-hours-after-dark-winter-dates.jpg",
@@ -99,7 +99,7 @@ export const images: Record<string, Img> = {
   },
   "post:san-clemente-housing-market-update-november-2026-mortgage-rates-jumbo-loans-monthly-payment": {
     src: "/images/blog/san-clemente-housing-market-update-november-2026-mortgage-rates-jumbo-loans-monthly-payment.jpg",
-    alt: "Aerial view of hilltop homes with the Pacific Ocean stretching below",
+    alt: "Single-story home with a tile roof, large sliding glass doors, a spa on a deck and a lawn, with hillside homes behind and white clouds in a blue sky",
   },
   "post:san-clemente-housing-market-update-october-2026": {
     src: "/images/blog/san-clemente-housing-market-update-october-2026.jpg",
@@ -155,7 +155,7 @@ export const images: Record<string, Img> = {
   },
   "post:selling-a-house-in-san-clemente-pricing-costs-taxes-disclosures": {
     src: "/images/blog/selling-a-house-in-san-clemente-pricing-costs-taxes-disclosures.jpg",
-    alt: "Single-story tile-roof homes along a street corner at golden hour, with driveways, lawns and palm trees",
+    alt: "Two-story home with a tile roof, wood-toned garage doors, a brick-paver driveway and tall palm trees, with green hills behind",
   },
   "post:new-restaurants-in-san-clemente-2026-whats-open-and-whats-coming": {
     src: "/images/blog/new-restaurants-in-san-clemente-2026-whats-open-and-whats-coming.jpg",

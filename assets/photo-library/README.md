@@ -62,3 +62,13 @@ pier restaurant deck for the Seafood & Sunset roundup; train photo for a "commut
 | fishermans-restaurant-pier-deck.jpg | Fisherman's Restaurant & Bar deck on the pier with blue umbrellas, diners, palms behind (supplied) | Inline in the Thanksgiving post |
 | marine-monument-color-guard.jpg | Marine color guard beside the Marine Monument statue and stone memorial wall (supplied, Veterans Day; date not stated) | Hero of the Veterans Day post |
 | marine-monument-flag-flowers.jpg | Bronze saluting Marine statue with flag and flowers at its base (supplied) | Inline in the Veterans Day post |
+
+
+## Added Dec 2, 2026 (supplied by Roheeni; neighborhoods unlabeled, so alt text describes only what is visible; no street numbers are visible enough to read)
+| File | What it shows | Used |
+|---|---|---|
+| two-story-tile-roof-home-wood-garage-brick-driveway-palms.jpg | Two-story home, tile roof, wood-toned garage doors, brick-paver driveway, palms, green hills behind, daytime | Hero of the Selling a house post |
+| golf-fairway-cart-path-aerial-hillside-homes.jpg | Aerial of a golf course fairway and cart path between hillside homes, hills in the distance (course unlabeled) | Library only |
+| two-story-home-rear-patio-fire-pit-deck-dusk.jpg | Rear of a two-story home at dusk, lit windows, brick patio with fire pit, wood deck with umbrella, lawn | Hero of the Remodel and short-term rental post |
+| two-story-tile-roof-home-front-dusk-pink-sky.jpg | Front of the same two-story home at dusk, pink sky, lit garage panels, palms, brick driveway | Library only |
+| single-story-home-rear-spa-deck-lawn-hillside.jpg | Single-story home, tile roof, sliding glass doors, spa on a deck, lawn, hillside homes behind | Hero of the November market update |
