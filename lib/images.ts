@@ -211,7 +211,7 @@ export const images: Record<string, Img> = {
   },
   "post:buying-or-selling-a-san-clemente-home-with-solar-panels-net-billing-lease-ppa-property-tax-hoa": {
     src: "/images/blog/buying-or-selling-a-san-clemente-home-with-solar-panels-net-billing-lease-ppa-property-tax-hoa.jpg",
-    alt: "Aerial view of rows of two-story homes with solar panels on the roofs, with open hillside behind",
+    alt: "Rear of a large home with a gray tile roof and solar panels, a covered outdoor kitchen pavilion, patio seating and a pool under a blue sky",
   },
   "post:san-clemente-hoa-guide-documents-reserves-assessments-lender-review": {
     src: "/images/blog/san-clemente-hoa-guide-documents-reserves-assessments-lender-review.jpg",

@@ -109,3 +109,15 @@ Eleven of the 20 files sent were repeats of batches 1 and 2 and were not re-adde
 | community-playground-shade-sail-slides-benches-homes.jpg | Community playground with a blue shade sail, slides, benches, lawn and two-story homes behind | Library only (HOA or community park; place unlabeled) |
 | two-story-stucco-home-arched-entry-palms-flag-daytime.jpg | Daytime view of the same arched-entry home with palms and a flag on a neighbor's balcony | Library only (listing photo) |
 | aerial-coastal-neighborhood-sunset-WHITE-BAR-EDIT.jpg | Aerial of a coastal neighborhood at sunset with a white rectangle edited into the image | Do not use |
+
+
+## Added Dec 3, 2026, batch 4 (supplied by Roheeni; one large estate property on a hillside with a small vineyard; place and address unlabeled; listing photos)
+| File | What it shows | Used / notes |
+|---|---|---|
+| aerial-estate-pool-pavilion-solar-roof-vineyard-slope.jpg | Aerial of a large gray-roofed home with solar panels, a pool, a pool pavilion and a vineyard on the slope beside it | Library only (listing photo of a private estate) |
+| aerial-estate-with-pool-beside-neighborhood-street-ocean-and-hills.jpg | Wider aerial of the same estate beside a neighborhood street, ocean on the horizon, hills | Library only |
+| aerial-estate-motor-court-fountain-vineyard-hillside.jpg | Aerial of the paver motor court with a round fountain, three-car garage, vineyard hillside behind | Library only |
+| aerial-estate-motor-court-vineyard-terraces-hills-distance.jpg | Same motor court seen from the other side, terraced vineyard and distant hills | Library only |
+| estate-rear-pool-outdoor-kitchen-pavilion-solar-roof.jpg | Rear of the home from the pool: covered outdoor kitchen pavilion, patio seating, solar roof, blue sky | Hero of the Solar panels buying and selling guide |
+| estate-paver-motor-court-fountain-three-car-garage.jpg | Ground view of the paver motor court, fountain and three-car garage | Library only |
+Private-estate listing photos: avoid on neighborhood or community posts. Fine for a post about solar homes, luxury pricing or what-the-market-buys only if Alex confirms the listing can be shown.
