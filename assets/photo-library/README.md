@@ -72,3 +72,25 @@ pier restaurant deck for the Seafood & Sunset roundup; train photo for a "commut
 | two-story-home-rear-patio-fire-pit-deck-dusk.jpg | Rear of a two-story home at dusk, lit windows, brick patio with fire pit, wood deck with umbrella, lawn | Hero of the Remodel and short-term rental post |
 | two-story-tile-roof-home-front-dusk-pink-sky.jpg | Front of the same two-story home at dusk, pink sky, lit garage panels, palms, brick driveway | Library only |
 | single-story-home-rear-spa-deck-lawn-hillside.jpg | Single-story home, tile roof, sliding glass doors, spa on a deck, lawn, hillside homes behind | Hero of the November market update |
+
+
+## Added Dec 2, 2026, batch 2 (supplied by Roheeni; places unlabeled unless noted)
+| File | What it shows | Used / notes |
+|---|---|---|
+| person-carrying-surfboard-down-paved-road-to-ocean.jpg | Person on a bicycle carrying a white surfboard down a paved road toward the ocean, shrubs and trees | Library only (good for Trestles or trail posts only if the place is confirmed) |
+| wooden-pier-two-huts-teal-water-bluff-headland.jpg | Long wooden pier with two small buildings, teal water, scrub-covered bluff, headland in the distance | Hero of the Pier guide |
+| mira-costa-villas-community-sign-flowers.jpg | Entry sign reading Mira Costa Villas with marigolds and gray two-story buildings (named community) | Use only on a post about that community |
+| breaking-wave-surfers-bluff-boardwalk-golden-light.jpg | Wave breaking with surfers, wooden boardwalk and homes on the bluff, golden light | Library only |
+| aerial-beach-tracks-pedestrian-bridge-lifeguard-truck-surf.jpg | Aerial of surf on a sandy beach beside railroad tracks, a pedestrian bridge, lifeguard truck, small shelter | Hero of the Beach Trail guide |
+| golden-hour-beach-toward-pier-tracks-lifeguard-tower.jpg | Golden-hour beach looking toward a pier, tracks beside the bluff, lifeguard tower | Hero of the Sunset guide |
+| dana-point-harbor-headland-hill-view-NOT-SC.jpg | Hillside view over homes to a harbor with breakwaters, beach, headland, island on the horizon (this is Dana Point, not San Clemente) | Hero of the SC vs Dana Point vs SJC post only |
+| empty-beach-dunes-long-surf-lines.jpg | Lines of waves along a quiet beach with dune grass | Hero of the December guide |
+| aerial-townhome-complex-pool-ocean-view.jpg | Aerial of a townhome complex with a pool and ocean beyond (community unlabeled) | Library only |
+| two-story-stucco-home-arched-entry-driveway-palm-ADDRESS-VISIBLE.jpg | Two-story stucco home, arched entry, palm, driveway; a house number is readable | Do not use as a hero (listing photo, address visible) |
+| aerial-two-story-tile-roof-homes-solar-neighbors.jpg | Aerial of two-story tile-roof homes, solar panels on neighboring roofs | Library only |
+| single-story-tile-roof-home-brick-steps-lawn-ocean-hills.jpg | Single-story tile-roof home, brick steps, lawn, ocean and hills behind; a house number is faintly visible | Library only (listing photo) |
+| aerial-single-story-home-hedges-ocean-golf-course-view.jpg | Aerial of the same single-story home with hedges, ocean and a golf course behind | Library only (listing photo) |
+| aerial-beach-palapas-volleyball-nets-tracks.jpg | Aerial of a wide beach with palapa umbrellas, volleyball nets, tracks, bathers | Hero of How to choose a beach |
+| overhead-teal-ocean-wet-sand-umbrellas.jpg | Top-down view of teal ocean, wet sand, a few umbrellas and people | Library only |
+
+Duplicates sent in batch 2 (same as the Dec 2 batch 1 photos) were not re-added.

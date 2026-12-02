@@ -71,15 +71,15 @@ export const images: Record<string, Img> = {
   },
   "post:how-to-choose-a-san-clemente-beach": {
     src: "/images/blog/how-to-choose-a-san-clemente-beach.jpg",
-    alt: "Sunset over the Pacific Ocean beside oceanfront buildings with red tile roofs and palm trees in San Clemente",
+    alt: "Aerial view of a wide sandy beach with thatched palapa umbrellas, two volleyball nets, railroad tracks along the back of the beach and people walking and wading at the water's edge",
   },
   "post:san-clemente-beach-trail-guide": {
     src: "/images/blog/san-clemente-beach-trail-guide.jpg",
-    alt: "Aerial view of the San Clemente Pier stretching into blue water beside the beach and palm trees",
+    alt: "Aerial view of waves washing up a sandy beach beside railroad tracks, with a pedestrian bridge, a lifeguard truck, a small shelter and a parking lot beside the bluff",
   },
   "post:san-clemente-vs-dana-point-vs-san-juan-capistrano": {
     src: "/images/blog/san-clemente-vs-dana-point-vs-san-juan-capistrano.jpg",
-    alt: "Terracotta-colored coastal condominium building with balconies and palm trees on a San Clemente street",
+    alt: "View from a hillside over homes toward a small harbor with two breakwaters, a sandy beach and a headland, with a low island on the horizon (Dana Point)",
   },
   "page:neighborhoods": {
     src: "/images/neighborhoods/hub-sunset-coast.jpg",
@@ -95,7 +95,7 @@ export const images: Record<string, Img> = {
   },
   "post:san-clemente-sunsets-when-the-sun-sets-each-month-beach-park-hours-after-dark-winter-dates": {
     src: "/images/blog/san-clemente-sunsets-when-the-sun-sets-each-month-beach-park-hours-after-dark-winter-dates.jpg",
-    alt: "Sunset over the ocean beside oceanfront buildings with red tile roofs",
+    alt: "Golden-hour view along a wide sandy beach with a pier in the distance, railroad tracks beside the bluff, a lifeguard tower and a few people near the surf",
   },
   "post:san-clemente-housing-market-update-november-2026-mortgage-rates-jumbo-loans-monthly-payment": {
     src: "/images/blog/san-clemente-housing-market-update-november-2026-mortgage-rates-jumbo-loans-monthly-payment.jpg",
@@ -199,11 +199,11 @@ export const images: Record<string, Img> = {
   },
   "post:san-clemente-pier-guide-hours-fishing-license-lobster-season-parking-history": {
     src: "/images/blog/san-clemente-pier-guide-hours-fishing-license-lobster-season-parking-history.jpg",
-    alt: "Aerial of the San Clemente Pier restaurants with blue umbrella decks over the sand and surf",
+    alt: "Long wooden pier with two small buildings extending into blue-green water, with a sandy beach, a scrub-covered bluff and a headland in the distance",
   },
   "post:san-clemente-in-december-2026-events-yellow-line-trolley-trestles-state-beach-winter-days": {
     src: "/images/blog/san-clemente-in-december-2026-events-yellow-line-trolley-trestles-state-beach-winter-days.jpg",
-    alt: "Sunset over the ocean beside oceanfront buildings with red tile roofs",
+    alt: "Long lines of waves breaking along a quiet beach with dune grass and shrubs in the foreground under a pale blue sky",
   },
   "post:buying-or-selling-a-san-clemente-home-with-solar-panels-net-billing-lease-ppa-property-tax-hoa": {
     src: "/images/blog/buying-or-selling-a-san-clemente-home-with-solar-panels-net-billing-lease-ppa-property-tax-hoa.jpg",
