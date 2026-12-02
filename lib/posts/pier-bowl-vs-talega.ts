@@ -120,6 +120,7 @@ export const post: Post = {
       ],
     },
     { t: "p", text: "That worksheet often changes the picture. A home that looks more affordable at the listing price can cost more per month once dues and assessments are included, while an older coastal home with a lower monthly carrying cost might need repairs in the first few years. The goal isn't to find the cheapest option; it's to know what you're signing up for." },
+    { t: "p", text: "For the history behind the Pier Bowl's Spanish-village look, see our [history walk](/blog/san-clemente-history-walk-ole-hanson-spanish-village-historic-buildings-landmarks)." },
     { t: "ctaCard", text: "Not sure which fits? Alex will walk you through both areas with real recent sales." },
     { t: "h2", text: "Long-term considerations" },
     { t: "p", text: "For the long term, weigh the home's flexibility, the rules and regulations that apply, its maintenance trajectory, how the neighborhood evolves, and your own plans. Most buyers think about how long they'll stay, even if they don't plan to sell for years. A few factors are worth weighing in both areas." },

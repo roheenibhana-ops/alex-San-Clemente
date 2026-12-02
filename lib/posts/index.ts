@@ -1,3 +1,4 @@
+import { post as historyWalk } from "./history-walk";
 import { post as remodelRental } from "./remodel-rental-guide";
 import { post as sunsetGuide } from "./sunset-guide";
 import { post as marketNovember } from "./market-update-november";
@@ -41,7 +42,7 @@ import type { Post } from "./types";
 export type { Post, Block } from "./types";
 
 // Newest first. Posts share dates, so array order breaks ties: add new posts at the front.
-export const posts: Post[] = [remodelRental, sunsetGuide, marketNovember, decemberGuide, solarGuide, casaGuide, hoaGuide, pierGuide, prop19, winterBeach, commutingGuide, parksGuide, melloRoos, dogFriendly, coastalChecks, selling, newRestaurants, adu, miramar, propertyTaxes, veterans, whatsBuilt, olympics, thanksgiving, christmas, forsterTracts, halloween, seaPointe, shorecliffsClub, talegaHoa, seaSummitTracts, marketUpdate, peerCities, moving, buying, pierBowlVsTalega, beachTrail, pickABeach];
+export const posts: Post[] = [historyWalk, remodelRental, sunsetGuide, marketNovember, decemberGuide, solarGuide, casaGuide, hoaGuide, pierGuide, prop19, winterBeach, commutingGuide, parksGuide, melloRoos, dogFriendly, coastalChecks, selling, newRestaurants, adu, miramar, propertyTaxes, veterans, whatsBuilt, olympics, thanksgiving, christmas, forsterTracts, halloween, seaPointe, shorecliffsClub, talegaHoa, seaSummitTracts, marketUpdate, peerCities, moving, buying, pierBowlVsTalega, beachTrail, pickABeach];
 
 export function getPost(slug: string) {
   return posts.find((p) => p.slug === slug);

@@ -111,6 +111,7 @@ export const post: Post = {
     { t: "p", text: "The Pier Bowl is also the setting for the town's biggest summer event, the Ocean Festival, which listings place in the pier area. Check the City's calendar for dates. Our [Beach Trail guide](/blog/san-clemente-beach-trail-guide) covers the walk along the coast from the pier. Above the pier, Casa Romantica is open to visitors; see our [Casa Romantica guide](/blog/casa-romantica-cultural-center-and-gardens-guide-hours-admission-history)." },
     { t: "p", text: "Sunsets with Santa returns to the Pier on December 19 and 20; see our [December 2026 guide](/blog/san-clemente-in-december-2026-events-yellow-line-trolley-trestles-state-beach-winter-days)." },
     { t: "p", text: "For when the sun sets each month and how the Pier's hours compare, see our [sunset guide](/blog/san-clemente-sunsets-when-the-sun-sets-each-month-beach-park-hours-after-dark-winter-dates)." },
+    { t: "p", text: "For the founding story and the historic buildings near the Pier, see our [history walk](/blog/san-clemente-history-walk-ole-hanson-spanish-village-historic-buildings-landmarks)." },
     { t: "ctaCard", text: "Thinking about living near the pier? Alex can show you what the Pier Bowl is like and what to check before you buy. No pressure and no pitch." },
 
     { t: "h2", text: "What should you know about safety and closures?" },

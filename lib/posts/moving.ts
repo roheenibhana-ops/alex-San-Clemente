@@ -96,6 +96,7 @@ export const post: Post = {
     { t: "h2", text: "Getting around and commuting" },
     { t: "p", text: "Most residents drive, but San Clemente has more options than many Southern California cities. The Amtrak Pacific Surfliner and Metrolink both serve the city, with the San Clemente and San Clemente Pier stations. Local buses run through the Orange County Transportation Authority, and the City runs a free trolley (check the City's trolley page for current lines and seasons). Weekday Metrolink service at San Clemente is limited, so read the timetable for your hours; our [commuting guide](/blog/commuting-from-san-clemente-surfliner-metrolink-octa-i-5-how-to-test-your-commute) has the details." },
     { t: "p", text: "Within the Pier Bowl and Downtown, many errands can be done on foot or by bike, and the beach trail is a pleasant way to cover a few miles. For the rest of town, plan on a car. If you commute, drive your real route at rush hour before you commit, because the 5 is the lifeline for most commuters." },
+    { t: "p", text: "To learn the town's story before you move, see our [history walk](/blog/san-clemente-history-walk-ole-hanson-spanish-village-historic-buildings-landmarks)." },
     { t: "ctaCard", text: "Ready to see homes near the beaches, trails, and Downtown you just read about?" },
     { t: "h2", text: "What to do for fun" },
     { t: "p", text: "Between the ocean, the trails, and Downtown, there's plenty to do. Our local guides cover the details:" },

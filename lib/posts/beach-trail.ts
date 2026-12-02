@@ -98,6 +98,7 @@ export const post: Post = {
     ] },
     { t: "p", text: "For a winter day plan that includes camping and Trestles access, see our [December 2026 guide](/blog/san-clemente-in-december-2026-events-yellow-line-trolley-trestles-state-beach-winter-days)." },
     { t: "p", text: "For sunset times by month and the Trail's hours after dark, see our [sunset guide](/blog/san-clemente-sunsets-when-the-sun-sets-each-month-beach-park-hours-after-dark-winter-dates)." },
+    { t: "p", text: "For the historic buildings you can see near the trail, see our [history walk](/blog/san-clemente-history-walk-ole-hanson-spanish-village-historic-buildings-landmarks)." },
     { t: "ctaCard", text: "Want to live within walking distance of the sand? Alex knows the streets." },
     { t: "h2", text: "What to bring" },
     { t: "p", text: "Bring water, a light layer, sunscreen and a hat, comfortable shoes, and a phone or camera." },

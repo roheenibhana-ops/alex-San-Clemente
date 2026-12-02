@@ -113,6 +113,7 @@ export const post: Post = {
     { t: "p", text: "The Casa's membership page lists free daily admission, free weekly wellness classes from October to May, 10 percent off in the gift shop, up to 50 percent off professional photo sessions and free admission to roughly 300 gardens through the American Horticultural Society reciprocal admission program." },
     { t: "p", text: "The December dates for the Nutcracker, Teddy Bear Tea and Christmas Nights are in our [December 2026 guide](/blog/san-clemente-in-december-2026-events-yellow-line-trolley-trestles-state-beach-winter-days)." },
     { t: "p", text: "Casa Romantica closes before the winter sunset; for places that stay open later, see our [sunset guide](/blog/san-clemente-sunsets-when-the-sun-sets-each-month-beach-park-hours-after-dark-winter-dates)." },
+    { t: "p", text: "For the town's founding and the other historic buildings within walking distance, see our [history walk](/blog/san-clemente-history-walk-ole-hanson-spanish-village-historic-buildings-landmarks)." },
     { t: "ctaCard", text: "Love the Pier Bowl's history and views? Alex can show you what is for sale near the Casa and the pier. No pressure and no pitch." },
 
     { t: "h2", text: "Can you hold an event at the Casa?" },

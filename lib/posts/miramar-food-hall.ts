@@ -156,6 +156,7 @@ export const post: Post = {
       "**Allergies.** Ask each vendor directly.",
       "**Events.** The site lists no events right now, and it offers a booking form for private occasions.",
     ] },
+    { t: "p", text: "The theater's history and the other historic buildings nearby are in our [history walk](/blog/san-clemente-history-walk-ole-hanson-spanish-village-historic-buildings-landmarks)." },
     { t: "ctaCard", text: "Thinking about a move near North Beach or the pier? Alex can walk you through the neighborhoods, current listings and what to check on a specific street." },
     { t: "p", text: "For more on living in the area, see our guide to [moving to San Clemente](/blog/moving-to-san-clemente-what-to-know) and our [buying guide](/blog/buying-a-single-family-home-in-san-clemente)." },
     { t: "p", text: "North Beach is not the only part of town with new places to eat. See our guide to [new restaurants in San Clemente in 2026](/blog/new-restaurants-in-san-clemente-2026-whats-open-and-whats-coming) for what is open on Avenida Del Mar and El Camino Real." },
