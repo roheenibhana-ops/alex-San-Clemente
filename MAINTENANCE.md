@@ -2,6 +2,10 @@
 
 How we keep lifeinsanclemente.com fresh. Anyone (a person or a Claude session) should be able to follow this.
 
+## Scheduled SEO team
+
+The weekly writers and specialists are defined in `docs/seo-team.md` (roles, days, what each may change) and `docs/blog-playbook.md` (steps for every writer run). Their outputs live in `docs/seo/`.
+
 ## Schedule
 
 | What | How often | Notes |
