@@ -94,3 +94,18 @@ pier restaurant deck for the Seafood & Sunset roundup; train photo for a "commut
 | overhead-teal-ocean-wet-sand-umbrellas.jpg | Top-down view of teal ocean, wet sand, a few umbrellas and people | Library only |
 
 Duplicates sent in batch 2 (same as the Dec 2 batch 1 photos) were not re-added.
+
+
+## Added Dec 2, 2026, batch 3 (supplied by Roheeni; places unlabeled)
+Eleven of the 20 files sent were repeats of batches 1 and 2 and were not re-added.
+| File | What it shows | Used / notes |
+|---|---|---|
+| two-story-stucco-home-stone-trim-three-car-garage-hills.jpg | Two-story stucco home, stone trim, three-car garage, palm, hills behind, blue sky | Library only (listing photo) |
+| aerial-neighborhood-sunset-ocean-horizon-tile-and-shingle-roofs-a.jpg | Aerial of a coastal neighborhood at sunset, ocean and orange sky | Hero of What is being built |
+| aerial-street-toward-ocean-sunset-neighborhood.jpg | Aerial of a street with parked cars looking toward the ocean at sunset | Hero of Moving to San Clemente |
+| aerial-neighborhood-sunset-ocean-horizon-tile-and-shingle-roofs-b.jpg | Another angle of the same sunset neighborhood aerial | Library only |
+| aerial-neighborhood-sunset-island-on-horizon-solar-roof.jpg | Same neighborhood at sunset, a low island on the horizon, solar panels on one roof | Library only |
+| two-story-tile-roof-home-lit-arched-entry-dusk-DIGITALLY-ALTERED.jpg | Two-story home at dusk with lit arched entry; the photo carries a Digitally Altered stamp and a visible house number | Do not use as a hero |
+| community-playground-shade-sail-slides-benches-homes.jpg | Community playground with a blue shade sail, slides, benches, lawn and two-story homes behind | Library only (HOA or community park; place unlabeled) |
+| two-story-stucco-home-arched-entry-palms-flag-daytime.jpg | Daytime view of the same arched-entry home with palms and a flag on a neighbor's balcony | Library only (listing photo) |
+| aerial-coastal-neighborhood-sunset-WHITE-BAR-EDIT.jpg | Aerial of a coastal neighborhood at sunset with a white rectangle edited into the image | Do not use |

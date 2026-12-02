@@ -34,7 +34,7 @@ export const images: Record<string, Img> = {
   },
   "post:moving-to-san-clemente-what-to-know": {
     src: "/images/blog/moving-to-san-clemente-what-to-know.jpg",
-    alt: "Aerial view of homes along a curving street with rolling hills behind, San Clemente",
+    alt: "Aerial view at sunset of a residential street with parked cars, mixed roof styles and palm trees, with the ocean and a pink and orange horizon beyond",
   },
   "guide:food-drink": {
     src: "/images/lifestyle/food-drink.jpg",
@@ -227,7 +227,7 @@ export const images: Record<string, Img> = {
   },
   "post:whats-being-built-in-san-clemente-hotels-housing-projects": {
     src: "/images/blog/whats-being-built-in-san-clemente-hotels-housing-projects.jpg",
-    alt: "Aerial view of the San Clemente pier extending into blue ocean, with the beach, palm trees and the railroad along the shore",
+    alt: "Aerial view of a coastal neighborhood of houses, palm trees and streets at sunset, with the ocean and a glowing orange sky beyond",
   },
   "post:san-clemente-2028-olympics-lower-trestles-surfing": {
     src: "/images/blog/san-clemente-2028-olympics-lower-trestles-surfing.jpg",
