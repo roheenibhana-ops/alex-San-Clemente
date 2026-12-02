@@ -130,6 +130,7 @@ export const post: Post = {
       "Tell your lender your plan to rent, and ask whether the loan should be a second-home or an investment-property loan.",
     ] },
     { t: "p", text: "If you are still deciding which part of town fits the project you have in mind, the [parks guide](/blog/san-clemente-parks-guide-every-city-park-amenities-rules-how-to-reserve) and the [sunset guide](/blog/san-clemente-sunsets-when-the-sun-sets-each-month-beach-park-hours-after-dark-winter-dates) show what the neighborhoods around the beach and the hills offer day to day, and our [guide to buying a single-family home](/blog/buying-a-single-family-home-in-san-clemente) walks through the purchase itself. For what the City is building and approving around town, see [what is being built in San Clemente](/blog/whats-being-built-in-san-clemente-hotels-housing-projects)." },
+    { t: "p", text: "For the HOA budget report, insurance and lender tests specific to townhomes and condos, see our [townhome and condo guide](/blog/buying-a-san-clemente-townhome-or-condo-budget-report-lender-review-insurance-assessments)." },
     { t: "ctaCard", text: "Buying a San Clemente home you plan to change or rent? Alex can help you line up the questions to ask the City, the HOA and your lender before you write an offer. No pressure and no pitch." },
   ],
   faqs: [

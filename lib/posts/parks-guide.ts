@@ -142,6 +142,7 @@ export const post: Post = {
     },
     { t: "p", text: "If a park near you is on that list, check the City's Commission agendas before you plan an event there, since a playground replacement could close part of a park for a period." },
     { t: "p", text: "For which City parks list an ocean view and how park hours compare with sunset, see our [sunset guide](/blog/san-clemente-sunsets-when-the-sun-sets-each-month-beach-park-hours-after-dark-winter-dates)." },
+    { t: "p", text: "If you are comparing attached homes, our [townhome and condo guide](/blog/buying-a-san-clemente-townhome-or-condo-budget-report-lender-review-insurance-assessments) covers the association checks." },
     { t: "ctaCard", text: "Thinking about living near the parks you just read about? Alex can show you homes near the ones that matter to you. No pressure and no pitch." },
 
     { t: "h2", text: "How do you pick a park for what you want to do?" },

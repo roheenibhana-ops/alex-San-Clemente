@@ -85,6 +85,10 @@ export const images: Record<string, Img> = {
     src: "/images/neighborhoods/hub-sunset-coast.jpg",
     alt: "Sunset over the Pacific Ocean beside oceanfront buildings with red tile roofs and palm trees in San Clemente",
   },
+  "post:buying-a-san-clemente-townhome-or-condo-budget-report-lender-review-insurance-assessments": {
+    src: "/images/blog/buying-a-san-clemente-townhome-or-condo-budget-report-lender-review-insurance-assessments.jpg",
+    alt: "Entry sign reading Mira Costa Villas with marigolds in front of gray two-story townhome buildings with balconies and tall chimneys",
+  },
   "post:san-clemente-history-walk-ole-hanson-spanish-village-historic-buildings-landmarks": {
     src: "/images/blog/san-clemente-history-walk-ole-hanson-spanish-village-historic-buildings-landmarks.jpg",
     alt: "Aerial of the San Clemente Pier, beach and shoreline",
