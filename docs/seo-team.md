@@ -10,7 +10,7 @@ This file defines the scheduled team. Every scheduled run starts by reading this
 | Monday writer: The Moment (lifestyle) | Mon 7:19 am | One post | same |
 | Tuesday writer: The Decision (real estate) | Tue 7:21 am | One post | same |
 | Wednesday writer: The Moment (lifestyle) | Wed 7:23 am | One post | same |
-| Research and Competitor Analyst | Sat 4:12 pm | docs/seo/competitors.md, docs/seo/research/<date>.md, refilled queue | docs/ and CONTENT_QUEUE.md only |
+| Research and Competitor Analyst (also scans trends) | Sat 4:12 pm | docs/seo/competitors.md, docs/seo/research/<date>.md, refilled queue | docs/ and CONTENT_QUEUE.md only |
 | Internal Linking Specialist | Tue and Thu 10:27 am | Links added between posts, docs/seo/link-map.md | lib/posts, docs/seo |
 | External Links and Technical Auditor | Fri 10:14 am | docs/seo/tech-audit-<date>.md, docs/seo/link-health.md, fixed dead links | lib/posts, lib/seo.ts, metadata, docs/seo |
 | Outreach Drafter | Thu 1:16 pm | Ready-to-send link outreach drafts | docs/seo only |
@@ -40,6 +40,7 @@ Follow `docs/blog-playbook.md` "Steps for every run" exactly. The Decision is a 
 
 1. Read CONTENT_QUEUE.md, `lib/posts/index.ts` and the newest `docs/seo/performance-*.md`.
 2. Look at what competing San Clemente and Orange County real estate and local guides publish (do not copy, never link them). Update `docs/seo/competitors.md` with the topics they cover, the questions they miss and the gap this site can own.
+2b. Trends scan: what is trending right now in San Clemente and Orange County (local news from the past 2 weeks, City agendas and news flashes, new openings and closings, announced events, Google Trends and related-search signals, market and rate news, rule changes, weather and ocean events). Write the top 8 current topics, with the official source pages that could support each, into the research report and prefer them when refilling the queue. Flag any time-sensitive topic (an event or announcement with a date) with its deadline so a writer can use it in time.
 3. Run search-intent research (WebSearch) on candidate topics: the questions residents, buyers and visitors ask, and which official sources can support an honest 2,500-word post. For each candidate, say how many words of verified, sourced prose the topic honestly supports and which official pages carry it.
 4. Write `docs/seo/research/<today>.md` with the findings.
 5. Refill CONTENT_QUEUE.md so there are at least 6 real estate and 6 lifestyle topics, each with the source pages to use and a note on word-count feasibility. Rows for posts due in the next 7 days are locked: do not change them. Favor topics that bring buyers and sellers (costs, rules, neighborhoods, the market) and year-round lifestyle guides, so traffic does not drop in slow seasons. Remove or merge topics that cannot honestly reach 2,500 words.
