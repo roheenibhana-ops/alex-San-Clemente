@@ -7,6 +7,7 @@ export const post: Post = {
   description:
     "Veterans Day 2026 in San Clemente: the Park Semper Fi ceremony, nearby ceremonies, closures, and local and state resources for veterans.",
   date: "2026-10-27",
+  updated: "2026-12-03",
   category: "Local events",
   tags: ["events", "seasonal", "downtown", "beaches"],
   excerpt: "Where San Clemente honors veterans and Marines, what is closed on November 11, and the resources that exist for veterans who live or want to live here.",
@@ -18,6 +19,7 @@ export const post: Post = {
     "Veterans who want help with benefits can use the **Orange County Veterans Service Office**. The VA says nearly 90% of VA-backed home loans are made with no down payment, and California runs its own **CalVet Home Loan** program.",
   ],
   blocks: [
+    { t: "callout", title: "Veterans Day 2026 has passed", text: "The ceremonies below took place on or around Veterans Day, November 11, 2026. We keep this page up as a record and as a planning guide for next year, and the benefits and property tax information remains useful all year. For what is on now, see our [December guide](/blog/san-clemente-in-december-2026-events-yellow-line-trolley-trestles-state-beach-winter-days)." },
     { t: "callout", title: "In short", text: "Veterans Day is Wednesday, November 11, 2026, and City offices are closed. San Clemente's main ceremony is at Park Semper Fi in the Pier Bowl, hosted by the Heritage of San Clemente Foundation. Several nearby cities hold ceremonies on the 11th itself." },
     { t: "p", text: "San Clemente is a Marine town in a quiet, everyday way. Camp Pendleton begins just south of the city, Marines show up at local ceremonies, and the city has an adopted battalion. Veterans Day is when that connection is most visible. This guide covers what the City and local organizers have actually published for 2026, and where to go if you want to honor a veteran or you are one yourself." },
     { t: "p", text: "How we put it together. We checked the [City of San Clemente's calendar](https://www.sanclemente.gov/calendar.aspx) first, then the [Marine Monument site](https://marinemonument.com/) run by the Heritage of San Clemente Foundation, then local reporting from the San Clemente Times and a regional Orange County events roundup. Veterans Day event details are often announced late, so check with the organizers before you go." },

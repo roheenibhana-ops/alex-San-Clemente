@@ -7,7 +7,7 @@ export const post: Post = {
   description:
     "Thanksgiving 2026 in San Clemente: nearby turkey trots with start times, dinner and takeout leads, and how to help through the Hunger Walk and local food programs.",
   date: "2026-10-22",
-  updated: "2026-11-11",
+  updated: "2026-12-03",
   category: "Local events",
   tags: ["events", "seasonal", "downtown"],
   excerpt: "Thanksgiving falls on Thursday, November 26. What is confirmed, what to call about, and where to give back in San Clemente.",
@@ -21,6 +21,7 @@ export const post: Post = {
     "On travel day, **OCTA buses and Metrolink run Sunday schedules** on Thanksgiving. Check the Surfliner, Caltrans and store hours before you go.",
   ],
   blocks: [
+    { t: "callout", title: "Thanksgiving 2026 has passed", text: "The turkey trots, community dinners and giving-back events below took place on or before Thanksgiving Day, November 26, 2026. We keep this page up as a record and as a planning guide for next year. For what is on now, see our [December guide](/blog/san-clemente-in-december-2026-events-yellow-line-trolley-trestles-state-beach-winter-days) and our [Christmas lights and holiday events guide](/blog/san-clemente-christmas-lights-holiday-events-2026)." },
     { t: "p", text: "Thanksgiving in San Clemente is mostly a home-and-neighborhood holiday. There is no giant city parade here. What you get is an early run by the harbor, a few restaurants that stay open, a lot of takeout trays and a strong tradition of locals helping others. If you are new to town, or hosting for the first time, this guide pulls together what we could verify." },
     { t: "p", text: "How we built it: we checked the [City of San Clemente's calendar](https://www.sanclemente.gov/calendar.aspx), race and charity pages, and the restaurants' own sites. Call before you plan around any restaurant or charity detail." },
     { t: "h2", text: "When is Thanksgiving, and what is happening that week?" },

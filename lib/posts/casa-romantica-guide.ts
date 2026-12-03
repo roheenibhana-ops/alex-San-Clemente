@@ -7,6 +7,7 @@ export const post: Post = {
   description:
     "Hours, admission and visiting details for Casa Romantica Cultural Center and Gardens in San Clemente, plus the 1927 house's history, the gardens, programs, memberships, event rentals and the slope repair.",
   date: "2026-11-23",
+  updated: "2026-12-03",
   category: "Lifestyle",
   tags: ["downtown", "development", "events"],
   excerpt: "A bluff-top Spanish Colonial Revival house above the Pier Bowl, now a cultural center and gardens. Here is what it costs, when it is open, what to see, how its history unfolded and where the slope repair stands.",
@@ -114,6 +115,7 @@ export const post: Post = {
     { t: "p", text: "The December dates for the Nutcracker, Teddy Bear Tea and Christmas Nights are in our [December 2026 guide](/blog/san-clemente-in-december-2026-events-yellow-line-trolley-trestles-state-beach-winter-days)." },
     { t: "p", text: "Casa Romantica closes before the winter sunset; for places that stay open later, see our [sunset guide](/blog/san-clemente-sunsets-when-the-sun-sets-each-month-beach-park-hours-after-dark-winter-dates)." },
     { t: "p", text: "For the town's founding and the other historic buildings within walking distance, see our [history walk](/blog/san-clemente-history-walk-ole-hanson-spanish-village-historic-buildings-landmarks)." },
+    { t: "p", text: "Holiday hours listed on Casa Romantica's pages: 10 a.m. to 2 p.m. on December 24 and December 31, closed on December 25 and January 1, and closed on December 10 for a private event. Check the Casa's calendar before you go." },
     { t: "ctaCard", text: "Love the Pier Bowl's history and views? Alex can show you what is for sale near the Casa and the pier. No pressure and no pitch." },
 
     { t: "h2", text: "Can you hold an event at the Casa?" },
