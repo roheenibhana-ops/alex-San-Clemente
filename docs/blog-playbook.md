@@ -25,3 +25,12 @@ If the build fails and cannot be fixed, or the post cannot be made accurate and 
 ## DRY RUN
 
 If the run message contains the words DRY RUN, do everything except `git push`, and report what you would have published.
+
+
+## City comparison posts (owner request, Dec 5, 2026)
+Comparison posts ("San Clemente vs <city>") are a priority for search and for leads. They must be OBJECTIVE:
+- Compare both cities on the same measures, with a source for every number (official City pages, county, state, federal, MLS-based reports). Use a table with the same rows for both cities. Give each city's trade-offs plainly, including where San Clemente is weaker (for example cost, commute, distance to an airport or freeway), not only where it is stronger.
+- No claims about who should or should not live somewhere, no school-quality, "family-friendly" or "safe" claims, no "best" rankings. Describe what each city offers and what to check, then let the reader decide.
+- Never use a competitor listing site as a source or link to it. Do not copy Alex's main-site text; link to his main site (agent.mainSite, besthomesorangecounty.com) for readers who want the other city's homes or wider Orange County coverage. The automatic "Living in San Clemente at a glance" box already adds that pointer.
+- Same standard as every post: 2,500 words of prose, independent fact-check, nothing about unconfirmed items in the text.
+Series to build over time (one per slot when the sources support it): Costa Mesa, Laguna Niguel, Dana Point (exists in the peer-cities post: refresh), San Juan Capistrano (exists), Mission Viejo, Aliso Viejo, Laguna Beach, Newport Beach, Huntington Beach, Irvine, Oceanside and Carlsbad (north San Diego County). Skip any comparison where the sources cannot carry it honestly.
