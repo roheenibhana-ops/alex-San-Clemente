@@ -82,3 +82,6 @@ Follow `docs/blog-playbook.md` "Steps for every run" exactly. The Decision is a 
 - `docs/seo/outreach-drafts/`, `docs/seo/outreach-log.md`
 - `docs/seo/performance-<date>.md`
 - `docs/seo/gsc/` and `docs/seo/leads/` (owner drops exports here)
+
+## Standing site feature (Dec 5, 2026, owner request)
+Every blog post page automatically ends with a "Living in San Clemente at a glance" box (components/LivingHere.tsx, rendered in app/blog/[slug]/page.tsx) and a pointer for readers comparing other Orange County cities, such as Costa Mesa, to Alex's main site (agent.mainSite). Keep its facts objective and current (it reads the median price from lib/market.ts), with no claims about who should or should not live somewhere. Writers do not need to repeat it in post bodies.

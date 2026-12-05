@@ -14,6 +14,7 @@ import GoogleBadge from "@/components/GoogleBadge";
 import CtaCard from "@/components/CtaCard";
 import AlertBanner from "@/components/AlertBanner";
 import AuthorCard from "@/components/AuthorCard";
+import LivingHere from "@/components/LivingHere";
 import { imageFor } from "@/lib/images";
 import { posts, getPost } from "@/lib/posts";
 import { relatedPosts } from "@/lib/posts/related";
@@ -156,6 +157,8 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
                 <p><Inline text={f.a} /></p>
               </details>
             ))}
+
+            <LivingHere />
 
             <GuideForm />
 
