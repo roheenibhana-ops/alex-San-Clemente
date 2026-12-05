@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { agent } from "@/lib/content";
 import { cityMarket } from "@/lib/market";
-import { altCities } from "@/lib/altCities";
+import { altCities, altBlogs } from "@/lib/altCities";
 
 // Objective "living in San Clemente" summary shown on every post, plus a pointer to Alex's main site
 // for readers comparing other Orange County cities. Facts only: no claims about who should live where.
@@ -35,6 +35,15 @@ export default function LivingHere() {
           <span>A planned Spanish-style village founded in 1925, with the historic buildings still on Avenida Del Mar.</span>
         </li>
       </ul>
+      <p className="fine">
+        More from Alex&apos;s blog for comparing cities:{" "}
+        {altBlogs.filter((b) => ["costa-mesa", "mission-viejo", "talega"].includes(b.city)).slice(0, 5).map((b, i, arr) => (
+          <span key={b.href}>
+            <a href={b.href} target="_blank" rel="noopener noreferrer">{b.label.replace(": Alex's guide", "")}</a>
+            {i < arr.length - 1 ? "; " : "."}
+          </span>
+        ))}
+      </p>
       <p className="fine">
         Comparing San Clemente with other Orange County cities? Alex covers all of Orange County on his main site, including{" "}
         {altCities.map((c, i) => (
