@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { agent } from "@/lib/content";
 import { cityMarket } from "@/lib/market";
+import { altCities } from "@/lib/altCities";
 
 // Objective "living in San Clemente" summary shown on every post, plus a pointer to Alex's main site
 // for readers comparing other Orange County cities. Facts only: no claims about who should live where.
@@ -35,8 +36,14 @@ export default function LivingHere() {
         </li>
       </ul>
       <p className="fine">
-        Comparing San Clemente with other Orange County cities, such as Costa Mesa? Alex covers all of Orange County on his main site:{" "}
-        <a href={agent.mainSite} target="_blank" rel="noopener noreferrer">besthomesorangecounty.com</a>.
+        Comparing San Clemente with other Orange County cities? Alex covers all of Orange County on his main site, including{" "}
+        {altCities.map((c, i) => (
+          <span key={c.slug}>
+            <a href={c.href} target="_blank" rel="noopener noreferrer">{c.name}</a>
+            {i < altCities.length - 1 ? (i === altCities.length - 2 ? ", and " : ", ") : ""}
+          </span>
+        ))}
+        : <a href={agent.mainSite} target="_blank" rel="noopener noreferrer">besthomesorangecounty.com</a>.
       </p>
     </aside>
   );
