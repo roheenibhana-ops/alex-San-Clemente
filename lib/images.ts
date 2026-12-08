@@ -85,6 +85,10 @@ export const images: Record<string, Img> = {
     src: "/images/neighborhoods/hub-sunset-coast.jpg",
     alt: "Sunset over the Pacific Ocean beside oceanfront buildings with red tile roofs and palm trees in San Clemente",
   },
+  "post:homeowners-insurance-san-clemente-buying-renewal-nonrenewal-fair-plan-escrow-timeline": {
+    src: "/images/blog/homeowners-insurance-san-clemente-buying-renewal-nonrenewal-fair-plan-escrow-timeline.jpg",
+    alt: "Aerial view of two-story homes with tile roofs, some with solar panels, on a residential street",
+  },
   "post:new-california-laws-2027-san-clemente-hoa-adu-solar-landlord-insurance": {
     src: "/images/blog/new-california-laws-2027-san-clemente-hoa-adu-solar-landlord-insurance.jpg",
     alt: "Aerial view of a townhome complex with a community pool and rooftops near the ocean",

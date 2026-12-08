@@ -38,6 +38,7 @@ export const post: Post = {
       ["SB 1301", "Insurance nonrenewal notice periods", "Signed", "Jan 1, 2028"],
       ["AB 2439 and SB 1238", "HOA governing documents and management", "Vetoed", "Not law"],
     ] },
+    { t: "p", text: "Insurance changes are explained with renewal and nonrenewal rights in our [homeowners insurance guide](/blog/homeowners-insurance-san-clemente-buying-renewal-nonrenewal-fair-plan-escrow-timeline)." },
     { t: "h2", text: "If you live in an HOA: what changes?" },
     { t: "p", text: "Five bills touch associations, and two of them matter more than the others to day-to-day life. The first group limits what a board can refuse when an owner wants to upgrade the home's climate control or windows. Associations commonly review exterior changes under their architectural rules, and these laws narrow that power for specific upgrades, similar to the way California already limits association control over solar. Our [solar guide](/blog/buying-or-selling-a-san-clemente-home-with-solar-panels-net-billing-lease-ppa-property-tax-hoa) explains that older solar rule, including the 45-day deemed-approval clock." },
     { t: "h3", text: "Air conditioning and heat pumps (AB 1684)" },
