@@ -85,6 +85,10 @@ export const images: Record<string, Img> = {
     src: "/images/neighborhoods/hub-sunset-coast.jpg",
     alt: "Sunset over the Pacific Ocean beside oceanfront buildings with red tile roofs and palm trees in San Clemente",
   },
+  "post:new-california-laws-2027-san-clemente-hoa-adu-solar-landlord-insurance": {
+    src: "/images/blog/new-california-laws-2027-san-clemente-hoa-adu-solar-landlord-insurance.jpg",
+    alt: "Aerial view of a townhome complex with a community pool and rooftops near the ocean",
+  },
   "post:buying-a-san-clemente-townhome-or-condo-budget-report-lender-review-insurance-assessments": {
     src: "/images/blog/buying-a-san-clemente-townhome-or-condo-budget-report-lender-review-insurance-assessments.jpg",
     alt: "Entry sign reading Mira Costa Villas with marigolds in front of gray two-story townhome buildings with balconies and tall chimneys",
