@@ -85,6 +85,10 @@ export const images: Record<string, Img> = {
     src: "/images/neighborhoods/hub-sunset-coast.jpg",
     alt: "Sunset over the Pacific Ocean beside oceanfront buildings with red tile roofs and palm trees in San Clemente",
   },
+  "post:san-clemente-beaches-this-winter-sand-seawall-project-storm-prep-king-tides-beach-access": {
+    src: "/images/blog/san-clemente-beaches-this-winter-sand-seawall-project-storm-prep-king-tides-beach-access.jpg",
+    alt: "Overhead view of teal ocean water meeting wet sand, with beach umbrellas along the shoreline",
+  },
   "post:homeowners-insurance-san-clemente-buying-renewal-nonrenewal-fair-plan-escrow-timeline": {
     src: "/images/blog/homeowners-insurance-san-clemente-buying-renewal-nonrenewal-fair-plan-escrow-timeline.jpg",
     alt: "Aerial view of two-story homes with tile roofs, some with solar panels, on a residential street",

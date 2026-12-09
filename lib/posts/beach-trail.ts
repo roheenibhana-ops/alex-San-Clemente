@@ -38,6 +38,7 @@ export const post: Post = {
     },
     { t: "p", text: "You'll see slightly different length figures in different sources, and some count the extra distance out to the end of the pier. As a rule of thumb, plan on roughly two and a half miles one way, and a little over five if you walk it as an out-and-back." },
     { t: "ctaCard", text: "Dreaming of a home near the trail? Browse listings and compare the neighborhoods closest to the coast." },
+    { t: "p", text: "The rail-protection sand and seawall project that runs along the Beach Trail is explained in our [winter beach, sand and storm guide](/blog/san-clemente-beaches-this-winter-sand-seawall-project-storm-prep-king-tides-beach-access)." },
     { t: "h2", text: "Walking the trail, stop by stop" },
     { t: "img", src: "/images/blog/trail-pier-sign.jpg", alt: "Pier welcome sign beside the ocean with surfers in the water" },
     { t: "p", text: "Along the trail you'll see North Beach, the San Clemente Pier, T-Street, and Calafia Beach Park. The trail runs along the coast, so it's easy to think of it as a line with several landmarks. Here's what you'll find at each one, based on city and local sources." },
