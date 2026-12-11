@@ -5,7 +5,7 @@ export const post: Post = {
   title: "The San Clemente Pier: Hours, Fishing and Lobster Rules, Parking and History",
   metaTitle: "San Clemente Pier Guide: Hours, Fishing, Lobster, Parking",
   description:
-    "San Clemente Pier hours and posted rules, whether you need a fishing license, the 2026-27 lobster season, parking and trolley details, and the pier's history from the City's own documents.",
+    "San Clemente Pier hours and posted rules, fishing license questions, the 2026-27 lobster season, parking and trolley details, and the pier's history.",
   date: "2026-11-18",
   category: "Lifestyle",
   tags: ["beaches", "downtown", "events"],

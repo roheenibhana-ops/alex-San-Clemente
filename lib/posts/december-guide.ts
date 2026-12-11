@@ -5,7 +5,7 @@ export const post: Post = {
   title: "San Clemente in December 2026: Casa Romantica and Pier Events, the New Yellow Line Trolley, and Winter Days at Trestles and the State Beaches",
   metaTitle: "San Clemente in December 2026: Events and Winter Beach Days",
   description:
-    "A dated December 2026 plan for San Clemente: Nutcracker, Teddy Bear Tea, Christmas Nights, Sunsets with Santa, the new Yellow Line trolley, street sweeping, plus how to plan a winter day at Trestles, San Onofre and San Clemente State Beach.",
+    "A dated December 2026 plan for San Clemente: Nutcracker, Teddy Bear Tea, Christmas Nights, Sunsets with Santa, the Yellow Line trolley and winter beach days.",
   date: "2026-11-25",
   updated: "2026-12-03",
   category: "Lifestyle",

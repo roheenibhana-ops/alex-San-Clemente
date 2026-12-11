@@ -5,7 +5,7 @@ export const post: Post = {
   title: "Mello-Roos in San Clemente Explained: How to Find It on a Tax Bill and What to Ask Before You Buy",
   metaTitle: "Mello-Roos in San Clemente: How to Find It and What to Ask",
   description:
-    "What a Mello-Roos special tax is, how to find it on an Orange County property tax bill, how Talega's district works from the school district's own reports, and the questions to ask before you buy.",
+    "What a Mello-Roos special tax is, how to find it on an Orange County tax bill, how Talega's district works, and the questions to ask before you buy.",
   date: "2026-11-10",
   category: "Buying",
   tags: ["buying", "talega", "hoa", "market"],

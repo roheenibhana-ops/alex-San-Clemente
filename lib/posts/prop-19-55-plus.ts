@@ -5,7 +5,7 @@ export const post: Post = {
   title: "Moving From a San Clemente Home at 55 and Older: Prop 19, Capital Gains, 55+ HOAs and Financing",
   metaTitle: "Prop 19 and Moving at 55+ in San Clemente: What to Know",
   description:
-    "How Proposition 19 lets eligible homeowners aged 55 and older transfer their property tax base, how the value tiers and the claim form work, how the federal home-sale exclusion differs, what a 55+ HOA is legally, and financing basics.",
+    "How Proposition 19 lets homeowners 55 and older transfer their property tax base, how the federal sale exclusion differs, 55+ HOA rules and financing basics.",
   date: "2026-11-17",
   category: "Buying",
   tags: ["buying", "moving", "market", "hoa"],

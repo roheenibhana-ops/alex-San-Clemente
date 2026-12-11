@@ -5,7 +5,7 @@ export const post: Post = {
   title: "Shorecliffs San Clemente: The 504-Home Neighborhood With Its Own Beach Club",
   metaTitle: "Shorecliffs San Clemente Beach Club Guide",
   description:
-    "Shorecliffs is a 504-home San Clemente neighborhood with a private resident beach club, and it is not the golf club. Here's the history and what to ask before buying.",
+    "Shorecliffs is a 504-home San Clemente neighborhood with a private resident beach club, not the golf club. Its history and what to ask before buying.",
   date: "2026-10-21",
   category: "Neighborhood deep dive",
   tags: ["shorecliffs", "neighborhood", "beaches", "hoa"],

@@ -5,7 +5,7 @@ export const post: Post = {
   title: "Casa Romantica Cultural Center and Gardens: Hours, Admission, History and What to See",
   metaTitle: "Casa Romantica San Clemente: Hours, Admission, History",
   description:
-    "Hours, admission and visiting details for Casa Romantica Cultural Center and Gardens in San Clemente, plus the 1927 house's history, the gardens, programs, memberships, event rentals and the slope repair.",
+    "Hours, admission and visiting details for Casa Romantica Cultural Center and Gardens in San Clemente, plus the 1927 house's history, gardens and programs.",
   date: "2026-11-23",
   updated: "2026-12-03",
   category: "Lifestyle",

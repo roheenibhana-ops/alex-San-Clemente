@@ -155,9 +155,6 @@ export const post: Post = {
   links: [
     { label: "City of San Clemente events calendar", href: "https://www.sanclemente.gov/calendar.aspx" },
     { label: "Marine Monument and Park Semper Fi (Heritage of San Clemente Foundation)", href: "https://marinemonument.com/" },
-    { label: "San Clemente Times: San Clemente Honors Veterans, Marines at Park Semper Fi (2025)", href: "https://www.picketfencemedia.com/sanclementetimes/eye-on-sc/san-clemente-honors-veterans-marines-at-park-semper-fi/article_84ab4a25-916a-4129-abc8-d7956a4edc38.html" },
-    { label: "San Clemente Times: Park Semper Fi celebrates 20th anniversary", href: "https://www.picketfencemedia.com/sanclementetimes/sc-living/the-business-buzz-park-semper-fi-celebrates-20th-anniversary/article_b45c0c62-e531-4abe-ad10-c304685ce001.html" },
-    { label: "San Clemente Times: 2/4 welcomed home by adoptive city (2018)", href: "https://www.picketfencemedia.com/sanclementetimes/eye-on-sc/back-from-the-outback-2-4-to-be-welcomed-home-by-adoptive-city-after-lengthy/article_b3785b32-1764-5120-8057-b3c46d795d09.html" },
     { label: "Orange County Veterans Day Events 2026", href: "https://enjoyorangecounty.com/veterans-day-events/" },
     { label: "Orange County Veterans Service Office", href: "https://www.veterans.ocgov.com/about" },
     { label: "VA home loans", href: "https://www.va.gov/housing-assistance/home-loans/" },

@@ -205,7 +205,7 @@ export const post: Post = {
 
     { t: "cta", text: "See the latest citywide numbers before you tour.", href: "/blog/san-clemente-housing-market-update-october-2026", label: "Read the market update" },
     { t: "h2", text: "What do homes cost in each area?" },
-    { t: "p", text: "San Clemente's single-family median was $2,225,000 in September 2026, but neighborhood-level medians swing a lot because there are relatively few sales in any one area each month. For the citywide picture, see our [market update](/blog/san-clemente-housing-market-update-october-2026). For live listings and recent sales, Redfin has neighborhood pages for [Talega](https://www.redfin.com/neighborhood/65361/CA/San-Clemente/Talega) and the [Pier Bowl](https://www.redfin.com/neighborhood/287300/CA/San-Clemente/Pier-Bowl). Treat third-party medians as directional, and ask Alex for recent sales on the specific street you like." },
+    { t: "p", text: "San Clemente's single-family median was $2,225,000 in September 2026, but neighborhood-level medians swing a lot because there are relatively few sales in any one area each month. For the citywide picture, see our [market update](/blog/san-clemente-housing-market-update-october-2026). For live listings and recent sales, Redfin has neighborhood pages for Talega and the Pier Bowl. Treat third-party medians as directional, and ask Alex for recent sales on the specific street you like." },
     { t: "h2", text: "The other San Clemente neighborhoods" },
     { t: "p", text: "The other four neighborhoods we've profiled are Sea Summit, Forster Ranch, Shorecliffs, and Rancho San Clemente. Pier Bowl and Talega are two of six areas we've profiled. If neither feels quite right, there are other options:" },
     { t: "ul", items: [

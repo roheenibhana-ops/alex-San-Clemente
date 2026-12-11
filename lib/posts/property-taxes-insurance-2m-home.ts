@@ -5,7 +5,7 @@ export const post: Post = {
   title: "Property Taxes and Insurance on a $2 Million San Clemente Home: What to Budget",
   metaTitle: "Property Tax & Insurance on a $2M San Clemente Home",
   description:
-    "How property tax, the supplemental bill, the homeowners' exemption, FAIR Plan, flood and earthquake coverage work for a San Clemente buyer, with dates and an illustrative budget from official sources.",
+    "How property tax, the supplemental bill, FAIR Plan, flood and earthquake coverage work for a San Clemente buyer, with dates and an illustrative budget.",
   date: "2026-10-28",
   category: "Buying",
   tags: ["buying", "market", "hoa", "moving"],

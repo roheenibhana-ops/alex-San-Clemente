@@ -221,7 +221,6 @@ export const post: Post = {
     { label: "Outlets at San Clemente events", href: "https://www.outletsatsanclemente.com/events" },
     { label: "Orange County Halloween events roundup (Sandy Toes and Popsicles)", href: "https://www.sandytoesandpopsicles.com/orange-county/family-and-kid-halloween-events/" },
     { label: "San Clemente Downtown Business Association", href: "https://www.scdba.org/" },
-    { label: "San Clemente Times events", href: "https://www.sanclementetimes.com/events/" },
     { label: "City of San Clemente recreation", href: "https://www.sanclemente.gov/184/Recreation" },
     { label: "Ocean Institute, Dana Point", href: "https://www.oceaninstitute.org/" },
     { label: "NFPA Halloween safety", href: "https://www.nfpa.org/education-and-research/home-fire-safety/halloween" },

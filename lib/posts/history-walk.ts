@@ -5,7 +5,7 @@ export const post: Post = {
   title: "A San Clemente History Walk: Ole Hanson's Spanish Village by the Sea, the Historic Buildings You Can See Today and How to Visit Them",
   metaTitle: "San Clemente History Walk: Historic Buildings and Landmarks",
   description:
-    "How Ole Hanson founded San Clemente in 1925, what the town gave its first residents, the historic buildings you can see on foot today with addresses and access notes, the Nixon years, and how historic preservation works.",
+    "How Ole Hanson founded San Clemente in 1925, the historic buildings you can see on foot with addresses, the Nixon years and how preservation works.",
   date: "2026-12-02",
   category: "Lifestyle",
   tags: ["downtown", "history", "beaches"],

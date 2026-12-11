@@ -5,7 +5,7 @@ export const post: Post = {
   title: "Winter at the Beach in San Clemente: Gray Whale Season, King Tides, Rain Advisories and Water Safety",
   metaTitle: "Winter at the Beach in San Clemente: Whales, King Tides, Safety",
   description:
-    "When gray whales pass San Clemente, how boat trips from nearby harbors compare, NOAA's viewing rules, the 2026-27 king tide dates, the 72-hour rain rule, lifeguard hours and winter sunset times, from official sources.",
+    "When gray whales pass San Clemente, how boat trips compare, whale viewing rules, king tide dates, the 72-hour rain rule and lifeguard hours, from official sources.",
   date: "2026-11-16",
   updated: "2026-12-03",
   category: "Lifestyle",

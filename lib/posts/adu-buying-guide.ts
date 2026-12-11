@@ -5,7 +5,7 @@ export const post: Post = {
   title: "Buying a San Clemente Home With an ADU: What the City Allows and What to Check",
   metaTitle: "Buying a San Clemente Home With an ADU: Rules & Checklist",
   description:
-    "What San Clemente's own ADU rules allow, how the state has questioned them, how an ADU affects property tax, and a checklist for buying or building a home with an accessory dwelling unit.",
+    "What San Clemente's ADU rules allow, how the state has questioned them, how an ADU affects property tax, and a checklist for buying a home with one.",
   date: "2026-11-02",
   category: "Buying",
   tags: ["buying", "development", "hoa", "market"],

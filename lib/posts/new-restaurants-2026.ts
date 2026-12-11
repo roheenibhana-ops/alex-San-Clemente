@@ -110,8 +110,6 @@ export const post: Post = {
     { label: "Zov's San Clemente (official site)", href: "https://www.zovs.com/san-clemente" },
     { label: "San Clemente Times: Zov's to bring California-Mediterranean cuisine downtown", href: "https://www.picketfencemedia.com/sanclementetimes/eye-on-sc/zov-s-restaurant-group-to-bring-california-mediterranean-cuisine-to-downtown-san-clemente/article_9dbe7870-f243-4e35-b1a1-b1881b10aefd.html" },
     { label: "San Clemente Times: Luna Grill opens in former Adolfo's building", href: "https://www.picketfencemedia.com/sanclementetimes/eye-on-sc/luna-grill-opens-in-former-adolfo-s-building-after-yearlong-transformation/article_81d5cd00-7351-4739-9193-015cfc46419f.html" },
-    { label: "San Clemente Times: Chef Charbel Hayek opens ILYA", href: "https://www.picketfencemedia.com/sanclementetimes/eye-on-sc/celebrated-chef-charbel-hayek-opens-ilya-in-san-clemente/article_82504084-c501-4036-9a83-f4d6ca8a363b.html" },
-    { label: "San Clemente Times: Parlor opens, Vine owner's new concept (2024)", href: "https://www.picketfencemedia.com/sanclementetimes/eye-on-sc/vine-owner-refines-legacy-of-former-brick-restaurant-with-new-concept/article_916ee342-4a08-11ef-9ba4-6beb5734574c.html" },
     { label: "RestaurantNews.com: Broken Yolk Café announces San Clemente opening", href: "https://www.restaurantnews.com/broken-yolk-cafe-san-clemente-opening-062326/" },
     { label: "City of San Clemente: Planning Commission staff report, June 17, 2026 (PDF)", href: "https://www.sanclemente.gov/AgendaCenter/ViewFile/Item/2323?fileID=13950" },
     { label: "City of San Clemente: Community Maps (downtown parking map)", href: "https://www.sanclemente.gov/321/Community-Maps" },

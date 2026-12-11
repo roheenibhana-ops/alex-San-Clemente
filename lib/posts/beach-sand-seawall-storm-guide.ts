@@ -5,7 +5,7 @@ export const post: Post = {
   title: "San Clemente Beaches This Winter: The Sand and Seawall Project, Storm Prep, King Tides and Beach Access",
   metaTitle: "San Clemente Beaches This Winter: Sand, Seawall, Storm Prep",
   description:
-    "What the Coastal Commission's November 2026 approval of 690,000 cubic yards of sand and a seawall means for San Clemente beaches, plus free sandbag locations, king tide dates, Surf Beach and Trestles parking, rail disruptions and a storm checklist.",
+    "The approved 690,000 cubic yard sand and seawall project, free sandbag sites, king tide dates, Surf Beach parking and rail closures for winter 2026-27.",
   date: "2026-12-09",
   category: "Lifestyle",
   tags: ["beaches", "development", "downtown-pier-bowl", "shorecliffs", "buying"],

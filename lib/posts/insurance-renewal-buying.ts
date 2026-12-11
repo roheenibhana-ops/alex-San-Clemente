@@ -5,7 +5,7 @@ export const post: Post = {
   title: "Homeowners Insurance in San Clemente: Buying a Home, Renewal and Nonrenewal Rights, the FAIR Plan and the Escrow Timeline",
   metaTitle: "San Clemente Homeowners Insurance: Buying, Renewal, FAIR Plan",
   description:
-    "A dated timeline for getting homeowners insurance while you buy in San Clemente, what the 45-day renewal and 75-day nonrenewal notices mean, the wildfire risk score and discounts, the FAIR Plan rate increase and what lenders and escrow need to see.",
+    "When to get insurance quotes while buying, the 45-day and 75-day renewal notices, wildfire scores, the FAIR Plan and what your lender and escrow need.",
   date: "2026-12-08",
   category: "Buying",
   tags: ["buying", "selling", "market", "moving"],
@@ -131,7 +131,6 @@ export const post: Post = {
   links: [
     { label: "California Department of Insurance: residential insurance guide", href: "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/03-res/res-ins-guide.cfm" },
     { label: "California Department of Insurance: Sustainable Insurance Strategy", href: "https://www.insurance.ca.gov/01-consumers/180-climate-change/Sustainable-Insurance-Strategy.cfm" },
-    { label: "California FAIR Plan: key statistics", href: "https://www.cfpnet.com/key-statistics-data/" },
     { label: "Consumer Financial Protection Bureau: Closing Disclosure explainer", href: "https://www.consumerfinance.gov/owning-a-home/closing-disclosure/" },
     { label: "Consumer Financial Protection Bureau: what is an escrow account", href: "https://www.consumerfinance.gov/ask-cfpb/what-is-an-escrow-or-impound-account-en-140/" },
     { label: "Consumer Financial Protection Bureau: force-placed homeowner's insurance", href: "https://www.consumerfinance.gov/ask-cfpb/what-can-i-do-if-my-mortgage-lender-servicer-is-charging-me-for-force-placed-homeowners-insurance-en-219/" },

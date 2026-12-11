@@ -5,7 +5,7 @@ export const post: Post = {
   title: "San Clemente Parks Guide: Every City Park, What It Has, the Rules and How to Reserve",
   metaTitle: "San Clemente Parks Guide: Every City Park and How to Reserve",
   description:
-    "Addresses and amenities for San Clemente's City parks, court maintenance windows, picnic and field rental rules and 2026 fees, Steed Park and pickleball, park rules and projects to watch, from City pages.",
+    "Addresses and amenities for San Clemente's City parks, picnic and field rental rules and 2026 fees, park rules and projects to watch, from City pages.",
   date: "2026-11-11",
   category: "Lifestyle",
   tags: ["beaches", "moving", "talega", "forster-ranch"],

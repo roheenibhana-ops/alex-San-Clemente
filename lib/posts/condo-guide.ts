@@ -5,7 +5,7 @@ export const post: Post = {
   title: "Buying a Townhome or Condo in San Clemente: How to Read the HOA Budget Report, What Lenders Test, Which Insurance You Need and How Special Assessments Work",
   metaTitle: "Buying a San Clemente Townhome or Condo: HOA and Loan Checks",
   description:
-    "What to check before buying a San Clemente townhome or condo: the California budget report line by line, Fannie Mae, FHA and VA project rules, master policy and unit owner insurance, earthquake assessments, balcony inspections and rental limits.",
+    "Before buying a San Clemente townhome or condo: the HOA budget report, lender project rules, master and unit insurance, assessments and rental limits.",
   date: "2026-12-03",
   category: "Buying",
   tags: ["buying", "hoa", "neighborhood", "market"],

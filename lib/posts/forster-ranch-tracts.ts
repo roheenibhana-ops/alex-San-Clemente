@@ -5,7 +5,7 @@ export const post: Post = {
   title: "Forster Ranch Tracts Compared: The Reserves, Cantomar, Naples and More",
   metaTitle: "Forster Ranch Tracts: Reserves, Cantomar, Naples",
   description:
-    "Forster Ranch is about twenty tracts, not one neighborhood. Here is what we can confirm about the Reserves, Cantomar, Naples and others, and what to verify before you buy.",
+    "Forster Ranch is about twenty tracts, not one neighborhood. What to know about the Reserves, Cantomar, Naples and others, and what to verify before you buy.",
   date: "2026-10-22",
   category: "Neighborhood deep dive",
   tags: ["forster-ranch", "neighborhood", "buying", "hoa"],

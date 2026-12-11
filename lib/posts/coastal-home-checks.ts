@@ -5,7 +5,7 @@ export const post: Post = {
   title: "Buying a Coastal Home in San Clemente: Bluff, Flood, Tsunami and Coastal Zone Checks",
   metaTitle: "Buying a Coastal Home in San Clemente: What to Check",
   description:
-    "How to check flood, tsunami, seismic and coastal zone rules for a San Clemente home, who issues coastal permits, what sellers must disclose, and how to read permit history, with official sources.",
+    "How to check flood, tsunami, seismic and Coastal Zone rules for a San Clemente home, who issues coastal permits, seller disclosures and permit history.",
   date: "2026-11-08",
   category: "Buying",
   tags: ["buying", "shorecliffs", "development", "market"],

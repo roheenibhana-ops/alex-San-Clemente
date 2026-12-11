@@ -5,7 +5,7 @@ export const post: Post = {
   title: "Selling a House in San Clemente: Pricing, Costs, Taxes and Disclosures",
   metaTitle: "Selling a House in San Clemente: Pricing, Costs & Taxes",
   description:
-    "How to price and time a San Clemente home sale using current market data, what selling costs, the transfer tax, California disclosures, the federal home sale tax exclusion and state withholding.",
+    "How to price and time a San Clemente home sale, what selling costs, transfer tax, California disclosures, the federal sale tax exclusion and withholding.",
   date: "2026-11-04",
   category: "Selling",
   tags: ["market", "buying", "moving", "hoa"],

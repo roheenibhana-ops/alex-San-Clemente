@@ -5,7 +5,7 @@ export const post: Post = {
   title: "Buying a San Clemente Home You Plan to Remodel or Rent: City Permits, Design and Coastal Review, Short-Term Rental Rules, HOA Approval and Property Tax",
   metaTitle: "Remodeling or Renting a San Clemente Home: Permits and Rules",
   description:
-    "What the City of San Clemente requires to remodel (permits, Planning, Coastal Zone, fees, deadlines) or run a short-term rental (zoning permit, license, tax), plus HOA law, property tax and loan rules, with a buyer checklist.",
+    "What San Clemente requires to remodel or run a short-term rental: permits, Coastal Zone review, licenses, HOA law, property tax and a buyer checklist.",
   date: "2026-12-01",
   category: "Buying",
   tags: ["buying", "selling", "hoa", "development", "neighborhood"],

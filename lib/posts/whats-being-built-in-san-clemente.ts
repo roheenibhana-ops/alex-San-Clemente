@@ -5,7 +5,7 @@ export const post: Post = {
   title: "What Is Being Built in San Clemente? Hotels, Housing and Projects to Watch",
   metaTitle: "What's Being Built in San Clemente: Hotels & Housing 2026",
   description:
-    "Hotel Clemente, The Lodge, ADUs, state housing rules and public works, from the City's own reports. What is approved, what is actually built, and how to check any address before you buy.",
+    "Hotel Clemente, The Lodge, ADUs, state housing rules and public works from City reports: what is approved, what is built and how to check any address.",
   date: "2026-10-26",
   category: "Local development",
   tags: ["development", "market", "buying", "downtown", "olympics", "sea-summit"],
@@ -203,9 +203,7 @@ export const post: Post = {
     { label: "2025 General Plan Annual Progress Report", href: "https://sanclemente.gov/DocumentCenter/View/1531/Annual-Progress-Report-PDF?bidId=" },
     { label: "Planning Commission staff report, September 2, 2026 (inclusionary housing)", href: "https://www.sanclemente.gov/AgendaCenter/ViewFile/Item/2372?fileID=14307" },
     { label: "Planning Commission staff report, March 4, 2026 (SB 9)", href: "https://www.sanclemente.gov/AgendaCenter/ViewFile/Item/2211?fileID=13188" },
-    { label: "San Clemente Times: Council approves Hotel Clemente", href: "https://www.picketfencemedia.com/sanclementetimes/eye-on-sc/community-divided-as-san-clemente-council-approves-hotel-clemente-development/article_7cbe9d3c-9177-11ef-a4ab-af528a01db00.html" },
     { label: "San Clemente Times: Council approves height exception for the Outlets hotel", href: "https://www.picketfencemedia.com/sanclementetimes/eye-on-sc/san-clemente-city-council-approves-height-exception-rooftop-plans-for-outlets-hotel/article_e243041a-1402-43cf-a997-6a33e74871ce.html" },
-    { label: "Voice of OC: San Clemente's coastline is about to get more crowded", href: "https://voiceofoc.org/2025/09/san-clementes-coastline-is-about-to-get-more-crowded/" },
     { label: "Miramar Food Hall", href: "https://www.miramarfoodhall.com/" },
     { label: "Olympic surfing at Lower Trestles", href: "/blog/san-clemente-2028-olympics-lower-trestles-surfing" },
     { label: "Downtown and Pier Bowl", href: "/neighborhoods/downtown-pier-bowl" },

@@ -35,7 +35,6 @@ export const post: Post = {
         ["Monday, July 17, 2028", "Preliminary Round 3", "7:00 AM to 4:30 PM"],
         ["Tuesday, July 18, 2028", "Final sessions: quarterfinals, semifinals, bronze and gold", "7:00 AM to 5:30 PM"],
       ],
-      source: { label: "LA28 Olympic Hospitality: Surfing", href: "https://hospitality.la28.org/en/event-discipline/surfing" },
     },
     { t: "p", text: "One caution: surfing is decided by waves, not a clock. In practice, plan for the competition to move around inside the window." },
     { t: "p", text: "The athletes are not chosen yet. [Spectrum News](https://spectrumlocalnews.com/ca/california/sports/2026/02/18/la28-summer-olympics) reported in February 2026 that the Olympic surfers are not expected to be selected until early 2028. Surfing has been on the Olympic program since Tokyo 2020, where Italo Ferreira of Brazil and Carissa Moore of the United States won gold. At Paris 2024, held at Teahupo'o in Tahiti, Kauli Vaast of France and Caroline Marks of the United States took gold. Lower Trestles will be the third Olympic surfing venue." },
@@ -62,7 +61,7 @@ export const post: Post = {
       ],
       source: { label: "California State Parks, San Onofre State Beach", href: "https://www.parks.ca.gov/SanOnofre" },
     },
-    { t: "p", text: "That last row is the real access problem. [The Inertia](https://www.theinertia.com/surf/state-park-trestles-access-2028-olympics/), citing an Orange County Register report from January 2026, said State Parks is exploring ways to make access to Trestles safer before the Games. The article says the commonly used dirt trail requires crossing the train tracks, which is illegal, and that park officials estimate about 200,000 crossings each year. A 2010 plan for a wooden boardwalk over the tracks was estimated at $4 million and shelved because the future of the land lease was uncertain. The lease has since been renewed for 25 years, and State Parks Superintendent Scott Kibbey told the Inertia the earlier conversations have been reopened. Approvals would involve the North County Transit District, the California Public Utilities Commission, tribal partners, and the Marines and Camp Pendleton." },
+    { t: "p", text: "That last row is the real access problem. The Inertia, citing an Orange County Register report from January 2026, said State Parks is exploring ways to make access to Trestles safer before the Games. The article says the commonly used dirt trail requires crossing the train tracks, which is illegal, and that park officials estimate about 200,000 crossings each year. A 2010 plan for a wooden boardwalk over the tracks was estimated at $4 million and shelved because the future of the land lease was uncertain. The lease has since been renewed for 25 years, and State Parks Superintendent Scott Kibbey told the Inertia the earlier conversations have been reopened. Approvals would involve the North County Transit District, the California Public Utilities Commission, tribal partners, and the Marines and Camp Pendleton." },
     { t: "p", text: "Because the Olympic event is ticketed, the Inertia also reported that the dirt trail will likely be off limits during the Games unless it is upgraded to a legal path. Treat that as the expectation of one reporter, not a published rule. What we can say with confidence is that if you plan to be anywhere near the break during the competition days, you should assume you will need a ticket to get close and should not count on the informal routes." },
 
     { t: "cta", text: "Thinking of selling before the Games? Get a free valuation.", href: "/home-value", label: "Get a valuation" },
@@ -141,10 +140,8 @@ export const post: Post = {
     { q: "Where can I watch the surfing if I do not have a ticket?", a: "Watch parties around town are planned, according to the mayor. The San Clemente Pier and the Beach Trail are free places to see the ocean, though you cannot see the break itself from town." },
   ],
   links: [
-    { label: "LA28 Olympic Hospitality: Surfing sessions", href: "https://hospitality.la28.org/en/event-discipline/surfing" },
     { label: "LAist: Why Trestles will host Olympic surfing", href: "https://laist.com/news/los-angeles-activities/2028-olympics-surfing-venue-lower-trestles-san-diego-county-san-clemente" },
     { label: "Spectrum News: San Clemente and the LA28 Olympics", href: "https://spectrumlocalnews.com/ca/california/sports/2026/02/18/la28-summer-olympics" },
-    { label: "The Inertia: State Parks weighing Trestles access options", href: "https://www.theinertia.com/surf/state-park-trestles-access-2028-olympics/" },
     { label: "Surf Canada: LA28 surfing competition window", href: "https://csasurfcanada.org/surfing-confirmed-for-la28-olympics-competition-set-for-july-15-18-at-trestles-state-beach/" },
     { label: "California State Parks: San Onofre State Beach", href: "https://www.parks.ca.gov/SanOnofre" },
     { label: "City of San Clemente: Short-term lodging units", href: "https://www.sanclemente.gov/288/Short-Term-Lodging-Units" },

@@ -5,7 +5,7 @@ export const post: Post = {
   title: "HOAs in San Clemente: What the Documents Say, How Reserves and Assessments Work, and How Lenders Review an Association",
   metaTitle: "San Clemente HOA Guide: Documents, Reserves, Lender Review",
   description:
-    "What California's Davis-Stirling Act requires in an HOA resale package, how reserve studies, percent funded and assessment limits work, and how lenders review a condo or PUD, with sources and a buyer checklist.",
+    "What California's Davis-Stirling Act requires in an HOA resale package, how reserves and assessments work, and how lenders review a condo or PUD.",
   date: "2026-11-22",
   category: "Buying",
   tags: ["buying", "hoa", "talega", "moving"],

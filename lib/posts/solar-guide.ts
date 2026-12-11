@@ -5,7 +5,7 @@ export const post: Post = {
   title: "Buying or Selling a San Clemente Home With Solar Panels: Net Billing, Leases and PPAs, Property Tax, HOA Rules and Permits",
   metaTitle: "San Clemente Home With Solar Panels: Buy or Sell Guide",
   description:
-    "What changes when a San Clemente home has solar: SDG&E net billing and NEM transfer, owned vs leased vs PPA, lender and appraisal rules, the property tax exclusion, the federal credit, HOA law and City permits, with sources and checklists.",
+    "What changes when a San Clemente home has solar: net billing, owned vs leased vs PPA, lender and appraisal rules, property tax, HOA law and permits.",
   date: "2026-11-24",
   category: "Buying",
   tags: ["buying", "selling", "hoa", "talega", "forster-ranch"],

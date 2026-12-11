@@ -161,7 +161,7 @@ export const post: Post = {
         ["Rancho San Clemente", "Elevated hillside", "Orientation and view", "[Read the guide](/neighborhoods/rancho-san-clemente)"],
       ],
     },
-    { t: "p", text: "For live listings and recent sales in each area, Redfin's neighborhood pages are a handy reference: see [Talega](https://www.redfin.com/neighborhood/65361/CA/San-Clemente/Talega), [Forster Ranch](https://www.redfin.com/neighborhood/111203/CA/San-Clemente/Forster-Ranch), and [Pier Bowl](https://www.redfin.com/neighborhood/287300/CA/San-Clemente/Pier-Bowl). Treat third-party medians as directional, since small sample sizes make them unstable." },
+    { t: "p", text: "For live listings and recent sales in each area, Redfin's neighborhood pages are a handy reference: see Talega, Forster Ranch, and Pier Bowl. Treat third-party medians as directional, since small sample sizes make them unstable." },
     { t: "p", text: "A newer update is available: our [November 2026 market update](/blog/san-clemente-housing-market-update-november-2026-mortgage-rates-jumbo-loans-monthly-payment) adds mortgage rates, Orange County's October median and payment math." },
     { t: "ctaCard", text: "Want a current San Clemente listing search and a cost comparison at your budget?" },
     { t: "h2", text: "What to watch over the next few months" },
@@ -196,7 +196,7 @@ export const post: Post = {
     { t: "p", text: "You can double-check any market number by comparing it against a few other public sources and a local agent's MLS pull, keeping in mind that definitions and date ranges differ. A healthy habit with market data is verifying it. You don't need special software; you need a few reliable places to look and the patience to compare them. Start with the source we cited, [the San Clemente market report](https://adamboehrer.com/san-clemente-housing-market/), then cross-check with other public sources, keeping in mind that definitions and date ranges differ." },
     { t: "ul", items: [
       "**Statewide context:** the [California Association of Realtors market data pages](https://www.car.org/marketdata) publish statewide and county-level statistics that help you see the bigger picture.",
-      "**Live listings:** neighborhood pages on Redfin, such as [Talega](https://www.redfin.com/neighborhood/65361/CA/San-Clemente/Talega), [Forster Ranch](https://www.redfin.com/neighborhood/111203/CA/San-Clemente/Forster-Ranch), and [Pier Bowl](https://www.redfin.com/neighborhood/287300/CA/San-Clemente/Pier-Bowl), show current listings and recent sales, though small samples make medians jumpy.",
+      "**Live listings:** neighborhood pages on Redfin, such as Talega, Forster Ranch, and Pier Bowl, show current listings and recent sales, though small samples make medians jumpy.",
       "**Official city information:** the [City of San Clemente](https://www.sanclemente.gov/) publishes planning and project updates that can affect neighborhoods over time.",
       "**A local agent's MLS pull:** the most accurate comparison is recent closed sales near your home, which you can request through our [free valuation](/home-value) or the [contact form](/#contact).",
     ] },

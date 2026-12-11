@@ -5,7 +5,7 @@ export const post: Post = {
   title: "Commuting From San Clemente: What the Surfliner, Metrolink, OCTA and the I-5 Plan Actually Offer",
   metaTitle: "Commuting From San Clemente: Trains, Buses and the I-5",
   description:
-    "What the Pacific Surfliner, Metrolink and OCTA schedules actually offer from San Clemente, station parking costs, the I-5 improvement plan and checkpoint, and a method to test your own commute before you buy.",
+    "What the Pacific Surfliner, Metrolink and OCTA offer from San Clemente, station parking, I-5 plans, and a method to test your own commute before you buy.",
   date: "2026-11-15",
   category: "Buying",
   tags: ["moving", "buying", "development"],

@@ -6,7 +6,7 @@ export const post: Post = {
   title: "San Clemente Housing Market Update: November 2026, With Mortgage Rates at 7.21%, Jumbo Loan Limits and What a $2.2 Million Home Costs Each Month",
   metaTitle: "San Clemente Housing Market Update, November 2026",
   description:
-    "November 2026 San Clemente market update: where prices stand, Orange County's October median, 30-year rates at 7.21%, FHFA jumbo limits, monthly payment math at a $2.2M price, and a buyer and seller checklist.",
+    "November 2026 San Clemente market update: prices, the Orange County median, 30-year rates, jumbo limits and monthly payment math, with a buyer and seller checklist.",
   date: "2026-11-29",
   category: "Market update",
   tags: ["market", "buying", "selling", "neighborhood"],

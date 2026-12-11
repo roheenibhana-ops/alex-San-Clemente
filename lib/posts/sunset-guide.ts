@@ -5,7 +5,7 @@ export const post: Post = {
   title: "San Clemente Sunsets: When the Sun Sets Each Month, Which Beaches, Parks and Trails Are Open After Dark, and Winter Dates to Plan Around",
   metaTitle: "San Clemente Sunsets: Times, Hours, Parking and Rules",
   description:
-    "When the sun sets in San Clemente each month through 2027, which direction it sets, how beach, pier, park and trail hours compare to sunset, the parking and rules that matter at dusk, and winter dates to plan around.",
+    "When the sun sets in San Clemente each month through 2027, how beach, pier and park hours compare to sunset, and what to know about parking after dark.",
   date: "2026-11-30",
   category: "Lifestyle",
   tags: ["beaches", "seasonal", "events", "downtown", "shorecliffs"],

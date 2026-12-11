@@ -5,7 +5,7 @@ export const post: Post = {
   title: "Dog-Friendly San Clemente: The Dog Park, the Beach Rules, Trails and Moving With a Dog",
   metaTitle: "Dog-Friendly San Clemente: Dog Park, Beaches, Trails",
   description:
-    "Where dogs can go in San Clemente, what the City and State Parks say about beaches and trails, how the dog park works, how to license a dog, and what to check about HOA and rental pet rules.",
+    "Where dogs can go in San Clemente, what the City and State Parks say about beaches and trails, how to license a dog, and HOA and rental pet rules to check.",
   date: "2026-11-09",
   category: "Lifestyle",
   tags: ["beaches", "moving", "hoa"],

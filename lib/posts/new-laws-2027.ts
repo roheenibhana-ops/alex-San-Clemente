@@ -5,7 +5,7 @@ export const post: Post = {
   title: "New California Laws for 2027: What Changes for San Clemente HOA Members, ADU Owners, Solar Owners, Landlords and Buyers",
   metaTitle: "New California Laws for 2027: HOA, ADU, Solar, Landlords",
   description:
-    "The California laws signed in 2026 that start January 1, 2027 or later, and what each means for San Clemente homeowners: HOA air conditioning, heat pump and window rules, two detached ADUs, the solar property tax sunset, landlord rules and insurance.",
+    "California laws starting in 2027 and what each means for San Clemente HOA members, ADU and solar owners, landlords and buyers, with dates and what to check.",
   date: "2026-12-08",
   category: "Buying",
   tags: ["hoa", "buying", "selling", "development", "market"],
