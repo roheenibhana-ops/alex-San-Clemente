@@ -38,6 +38,7 @@ export const post: Post = {
     ], source: marketSource },
     { t: "p", text: "Read the table as two stories. Inventory is tighter than a year ago (101 homes against 130) and homes that were priced well closed at about their list price, which describes a market where homes that fit closed at about list price and went under contract quickly. At the same time, 43% of listings carry a price cut, which describes a market where overpriced homes sit. Both are true at once, and the gap between them is the opportunity for both sides. If you are new to these measures, our [October update](/blog/san-clemente-housing-market-update-october-2026) explains what each one means in plain English." },
     { t: "cta", text: "Curious what your home might sell for in this market? Get a value estimate based on recent San Clemente sales.", href: "/home-value", label: "Get a home value" },
+    { t: "p", text: "The Fed raised rates on December 9; see what changed in our [December market update](/blog/san-clemente-housing-market-december-2026-fed-rate-hike-mortgage-rates-winter-buying-selling-timeline)." },
     { t: "h2", text: "What changed since September?" },
     { t: "p", text: "Three outside facts matter most: the mortgage rate, the Federal Reserve and the county price report for October." },
     { t: "h3", text: "Mortgage rates: 7.21% for a 30-year fixed" },

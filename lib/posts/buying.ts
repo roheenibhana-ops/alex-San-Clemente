@@ -39,6 +39,7 @@ export const post: Post = {
       ],
     },
     { t: "p", text: "Timelines vary, especially if you pay cash, need a longer escrow, or negotiate a specific closing date. Treat the table as a map, not a guarantee." },
+    { t: "p", text: "For a winter buyer's dated checklist and current mortgage rates, see our [December market update](/blog/san-clemente-housing-market-december-2026-fed-rate-hike-mortgage-rates-winter-buying-selling-timeline)." },
     { t: "h2", text: "Step 1: Know your real budget" },
     { t: "p", text: "Your real budget is the monthly payment you're comfortable with, not the maximum a lender will approve. Start with that payment, then work backward. It's tempting to anchor on the maximum a lender will approve, but the amount you're approved for isn't always the amount that feels comfortable month after month." },
     { t: "p", text: "In a market with a median above $2M, the down payment, closing costs, and reserves are all significant. Build a clear picture of your cash on hand, how much you'll put down, and how much you'll keep as a cushion after closing." },
