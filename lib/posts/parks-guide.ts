@@ -27,6 +27,7 @@ export const post: Post = {
     { t: "p", text: "The City's [Parks and Sport Fields page](https://www.sanclemente.gov/190/Parks-Sport-Fields) says parks are open from 6 a.m. to 10 p.m., that there is no charge or reservation for regular use, and that space is first come, first served. It adds that the timing is subject to change. A permit is required for sports organizations and clubs, any commercial use, groups of 50 or more people, a wedding, and rented equipment such as a bounce house. The phone number the City lists for park use is Recreation at 949-361-8264." },
     { t: "p", text: "The City's park pages and rental fee sheet list Recreation at 949-361-8264, and the rental forms also list recreation@san-clemente.org." },
 
+    { t: "p", text: "For the City's pools, swim passes, Junior Lifeguards and organized sports leagues, see our [City recreation guide](/blog/san-clemente-city-recreation-guide-swim-passes-junior-lifeguards-classes-youth-adult-sports-how-to-register)." },
     { t: "h2", text: "What does each San Clemente park have?" },
     { t: "p", text: "The City's parks page links 26 facility pages. Several entries are sub-facilities inside a larger park, such as the dog park, the pump track, the skate court and Courtney's Sandcastle, which is why the City counts 23 parks. All of the pages that list hours show 6 a.m. to 10 p.m. unless noted." },
     {
