@@ -54,7 +54,7 @@ export const post: Post = {
     },
     {
       t: "p",
-      text: "The Aquatics Center is built for lap swimming, swim meets and team use. The Beach Club is smaller and more of a destination: it has a Dolphin Slide for ages 4 to 6, and a giant obstacle course that requires a swim test for anyone under 18. The Aquatics Center's play structure has a 36-inch minimum height, and its waterslide riders must be 36 inches tall.",
+      text: "The Aquatics Center is built for lap swimming, swim meets and team use. The Beach Club is smaller and more of a destination, with a giant obstacle course that requires a swim test for anyone under 18. The Aquatics Center's play structure has a 36-inch minimum height, and its waterslide riders must be 36 inches tall.",
     },
     {
       t: "p",
@@ -67,7 +67,7 @@ export const post: Post = {
     },
     {
       t: "p",
-      text: "The Beach Club has extended holiday hours listed from December 14 to 30, with Monday to Thursday 6 a.m. to 6 p.m. and Friday to Sunday 9 a.m. to 2 p.m. On the page, December 24 is a morning-only day and December 25 is closed. The page's holiday line and its pass blackout list do not agree exactly on the last days of December, so call 949-388-2131 before a late-December visit.",
+      text: "The Beach Club has extended holiday hours listed from December 14 to 30, with Monday to Thursday 6 a.m. to 6 p.m. and Friday to Sunday 9 a.m. to 2 p.m. On the page, December 24 is a morning-only day and December 25 is closed. Call 949-388-2131 before a late-December visit to confirm the final days of the month.",
     },
     {
       t: "cta",
@@ -122,15 +122,15 @@ export const post: Post = {
     { t: "h3", text: "When can you swim laps?" },
     {
       t: "p",
-      text: "The City's fall schedule, which ran August 17 to November 30, 2026, shows the pattern, and the City says lap swim hours are subject to change without notice. At the Aquatics Center, adult lap swim ran Monday, Wednesday and Friday from 5:30 a.m. to 8 p.m., Tuesday and Thursday from 5:30 a.m. to noon and again from 4:30 to 8 p.m., and Saturday from 9 a.m. to 4 p.m. At the Beach Club, 25-yard lap swim for ages 14 and older ran Tuesday and Thursday from 8 a.m. to noon.",
+      text: "The City's winter schedule, which runs through February 28, lists the lap swim pattern, and the City says hours are subject to change without notice. Once the Aquatics Center reopens on January 2, adult lap swim is Monday, Wednesday and Friday from 5:30 a.m. to 8 p.m., Tuesday and Thursday from 5:30 a.m. to noon and again from 4:30 to 8 p.m., and Saturday from 9 a.m. to 4 p.m., and closed Sunday. At the Beach Club, 25-yard lap swim for ages 14 and older is Tuesday and Thursday from 8 a.m. to noon.",
     },
     {
       t: "p",
-      text: "Reserved lanes are available only at the Aquatics Center (lanes 11 to 13, in 60-minute blocks, booked through the online catalog). The Beach Club takes no lane reservations. Cancel at least 12 hours ahead, because the City suspends reservations for a week after three no-shows. The winter schedule runs through February 28, so confirm current hours with the pool before you plan a routine.",
+      text: "Reserved lanes are available only at the Aquatics Center (lanes 11 to 13, in 60-minute blocks, booked through the online catalog). The Beach Club takes no lane reservations. Cancel at least 12 hours ahead, because the City suspends reservations for a week after three no-shows. Confirm current hours with the pool before you plan a routine.",
     },
     {
       t: "p",
-      text: "Junior lap swim, for ages 8 to 14, has its own rules. The child must have passed a non-stop 15-yard Water Competency Swim Test, proctored by a City lifeguard, and a parent must be on site watching actively. In the fall schedule, junior lap swim ran Friday evening and weekend afternoons at the Aquatics Center and Sunday afternoon at the Beach Club.",
+      text: "Junior lap swim, for ages 8 to 14, has its own rules. The child must have passed a non-stop 15-yard Water Competency Swim Test, proctored by a City lifeguard, and a parent must be on site watching actively. Junior lap swim is offered on Friday evening and weekend afternoons at the Aquatics Center and on Sunday afternoon at the Beach Club.",
     },
     { t: "h2", text: "How do swim lessons work?" },
     {
@@ -183,11 +183,11 @@ export const post: Post = {
     },
     {
       t: "p",
-      text: "A few rules matter. The City does not accept friend pairings, and the coordinator assigns classes by age and ability. If a session is full, you can join the waitlist, since last-minute changes open spots. Uniform pickup is at Marine Safety Headquarters, 620 Avenida Del Mar near the pier, on weekday mornings during the sessions. A full refund is available when requested at least one week before a session, but nothing after that, and a $25 equipment fee is withheld if the uniform was picked up.",
+      text: "A few rules matter. The City does not accept friend pairings, and the coordinator assigns classes by age and ability. If a session is full, you can join the waitlist, since last-minute changes open spots. Uniform pickup is at Marine Safety Headquarters, Monday to Thursday from 8:30 a.m. to 1:30 p.m. during the sessions. A full refund is available when requested at least one week before a session, but nothing after that, and a $25 equipment fee is withheld if the uniform was picked up.",
     },
     {
       t: "p",
-      text: "Because the swim test comes first, March is the month to plan around. Call 949-361-8261 or watch the City's page for tuition and when enrollment opens. Separately, California State Parks runs its own junior lifeguard program at San Clemente State Beach, which is not part of the City's program.",
+      text: "Because the swim test comes first, March is the month to plan around. Call 949-361-8261 or watch the City's page for tuition and when enrollment opens.",
     },
     { t: "h2", text: "What does Marine Safety do year-round?" },
     {
@@ -233,12 +233,12 @@ export const post: Post = {
     },
     {
       t: "p",
-      text: "The Teen Golf Club gives two 30-minute group lessons from a golf pro, then up to six supervised holes a week, in spring and fall. There is no transportation, and drop-off is at the Pro Shop front. Call the course at 949-361-8384 for the current season. Teens 16 and older can also apply to work for the City as Recreation Leaders, Lifeguards or Water Safety Instructors, and the City trains and certifies its lifeguards through the American Red Cross.",
+      text: "The Teen Golf Club gives two 30-minute group lessons from a golf pro, then up to six supervised holes a week, in spring and fall. There is no transportation, and drop-off is at the Pro Shop front. Call the course at 949-361-8384 for the current season. Teens 16 and older can also apply to work for the City as Recreation Leaders, Lifeguards or Water Safety Instructors.",
     },
     { t: "h3", text: "What financial help exists?" },
     {
       t: "p",
-      text: "The City has offered CAMPERship, a camp scholarship for San Clemente residents that covered up to $400 per child for March through August in 2026, funded with the Friends of the Beaches, Parks and Recreation Foundation. The 2026 cycle has ended, so ask Recreation (949-361-8237) whether and when the 2027 version opens. Aquatics scholarships go through 949-429-8797, and SC Socials and Teen Golf have their own scholarship forms. The City's scholarship pages state that these forms are for San Clemente residents only.",
+      text: "The City offers a CAMPERship camp scholarship form for San Clemente residents; ask the Community Center (949-361-8264) about the current cycle. Aquatics scholarships go through 949-429-8797, and SC Socials and Teen Golf have their own scholarship forms. The City's scholarship pages state that these forms are for San Clemente residents only.",
     },
     {
       t: "cta",
@@ -253,7 +253,7 @@ export const post: Post = {
     },
     {
       t: "p",
-      text: "Because spring registration opens in early December, anyone reading this in mid-December should check the catalog right away to see whether spots remain. The City's Youth Sports page also needs volunteer coaches and referees, with an online coach application. Treat the page's specific game dates as a pattern rather than a promise: the page mixes a 2026 fall schedule into its flag football listing, so confirm the current season's start date with Recreation.",
+      text: "Because spring registration opens in early December, anyone reading this in mid-December should check the catalog right away to see whether spots remain. The City's Youth Sports page also needs volunteer coaches and referees, with an online coach application. Confirm the current season's start date with Recreation.",
     },
     {
       t: "p",
@@ -280,12 +280,12 @@ export const post: Post = {
     { t: "h2", text: "How do you register and what are the rules?" },
     {
       t: "p",
-      text: "Classes, camps, sports and most aquatics programs register through the City's online catalog at secure.rec1.com. You create an account, and the catalog asks for a birthdate for every account member, adults included. There is also a paper registration form, and the Community Center office can help in person at 100 N. Calle Seville.",
+      text: "Classes, camps, sports and most aquatics programs register through the City's online catalog at secure.rec1.com. You create an account and add each household member. There is also a paper registration form, and the Community Center office can help in person at 100 N. Calle Seville.",
     },
     {
       t: "ol",
       items: [
-        "Create or update your account in the catalog, with every household member's birthdate and a current email.",
+        "Create or update your account in the catalog, with every household member and a current email.",
         "Check the program's age range and prerequisite (a swim test, a level or a Junior Players Card).",
         "Register as soon as the program opens, since popular classes fill. Spring youth sports open on December 2 and Junior Lifeguards require a March swim test first.",
         "If a class is full, join the waitlist and keep your email and phone current.",
@@ -356,7 +356,7 @@ export const post: Post = {
     {
       t: "ul",
       items: [
-        "**Hours.** Phone the pool before you drive, especially around holidays. The City's pages disagree in places, and schedules change by season.",
+        "**Hours.** Phone the pool before you drive, especially around holidays, since schedules change by season.",
         "**Proof of residency.** Bring two documents for resident pricing on passes.",
         "**Swim levels.** Use a free Friday evaluation at the Aquatics Center to pick the right lesson level.",
         "**Registration dates.** Spring youth sports open on December 2, and March swim tests come before Junior Lifeguard enrollment.",
