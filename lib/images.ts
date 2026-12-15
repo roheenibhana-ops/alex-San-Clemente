@@ -85,6 +85,10 @@ export const images: Record<string, Img> = {
     src: "/images/neighborhoods/hub-sunset-coast.jpg",
     alt: "Sunset over the Pacific Ocean beside oceanfront buildings with red tile roofs and palm trees in San Clemente",
   },
+  "post:san-clemente-vs-costa-mesa-vs-laguna-niguel-population-housing-mix-home-values-rents-parks-commute-property-tax": {
+    src: "/images/blog/san-clemente-vs-costa-mesa-vs-laguna-niguel-population-housing-mix-home-values-rents-parks-commute-property-tax.jpg",
+    alt: "Aerial view of a single-story home with hedges, with a golf course and the ocean in the distance",
+  },
   "post:san-clemente-city-recreation-guide-swim-passes-junior-lifeguards-classes-youth-adult-sports-how-to-register": {
     src: "/images/blog/san-clemente-city-recreation-guide-swim-passes-junior-lifeguards-classes-youth-adult-sports-how-to-register.jpg",
     alt: "Community playground with a shade sail, slides and benches beside a row of homes",

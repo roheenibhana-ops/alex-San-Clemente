@@ -1,0 +1,273 @@
+import type { Post } from "./types";
+
+export const post: Post = {
+  slug: "san-clemente-vs-costa-mesa-vs-laguna-niguel-population-housing-mix-home-values-rents-parks-commute-property-tax",
+  title: "San Clemente vs Costa Mesa vs Laguna Niguel: Housing Mix, Home Values, Rents, Parks, Commute and Property Tax",
+  metaTitle: "San Clemente vs Costa Mesa vs Laguna Niguel: By the Numbers",
+  description:
+    "A sourced three-city comparison: state population and housing data, Zillow value and rent indexes, parks, rail and bus options, and how property tax works.",
+  date: "2026-12-15",
+  category: "Real Estate",
+  tags: ["comparison", "buying", "market", "moving", "commuting", "downtown-pier-bowl"],
+  excerpt:
+    "Three Orange County cities, the same measures, a source for every number. Where San Clemente costs more, where it has more detached homes, and what to check before you choose.",
+  takeaways: [
+    "On **January 1, 2026**, the California Department of Finance estimates **109,436** people in Costa Mesa, **64,590** in Laguna Niguel and **62,636** in San Clemente. All three lost about **0.8 to 0.9%** in a year.",
+    "**57.0%** of San Clemente's housing units are single detached homes, versus **52.9%** in Laguna Niguel and **39.2%** in Costa Mesa. Costa Mesa has the largest share of buildings with five or more units, at **35.5%**.",
+    "In Zillow's October 2026 indexes, the typical home value is **$1.42 million** in Costa Mesa, **$1.48 million** in Laguna Niguel and **$1.76 million** in San Clemente. The typical rent is **$3,167**, **$3,268** and **$3,513**.",
+    "Rail differs: Metrolink's station list shows San Clemente, San Clemente Pier and Laguna Niguel/Mission Viejo, and **no Costa Mesa station**.",
+    "Property tax starts from the same 1% base rate in all three cities, but the bill depends on the parcel: **Mello-Roos, bonds and direct assessments vary by tax rate area**. Look up the specific parcel.",
+  ],
+  blocks: [
+    {
+      t: "callout",
+      title: "In short",
+      text: "These three cities share a county and a 1% property tax base, but they differ in housing mix, price level and how you get around. San Clemente has the largest share of detached homes and the highest typical values and rents of the three in Zillow's data. Costa Mesa has the most multifamily buildings and is the largest city. Laguna Niguel sits between them on most measures but has the widest gap between house and condo values. None of this says which city is right for you. It tells you what to check.",
+    },
+    {
+      t: "p",
+      text: "Comparison pages for these cities tend to mix data from different years and methods, and some skip the costs that change a monthly budget. This guide uses the same measures for all three cities and names the source for each number. To keep the comparison even-handed, we used state and county data that covers all three.",
+    },
+    {
+      t: "p",
+      text: "If you want San Clemente in more depth, start with our [moving guide](/blog/moving-to-san-clemente-what-to-know) and our earlier comparison of [San Clemente with Dana Point and San Juan Capistrano](/blog/san-clemente-vs-dana-point-vs-san-juan-capistrano). Alex's main site covers wider Orange County, including [Costa Mesa homes for sale](https://www.besthomesorangecounty.com/costa-mesa/).",
+    },
+    { t: "h2", text: "How big are the three cities, and what kinds of homes do they have?" },
+    {
+      t: "p",
+      text: "Costa Mesa is much larger than the other two, but all three are shrinking slightly. The Department of Finance's estimates for January 1, 2026 show Costa Mesa with 109,436 residents, Laguna Niguel with 64,590 and San Clemente with 62,636. Each lost between 0.79% and 0.89% in the past year.",
+    },
+    {
+      t: "table",
+      caption: "Population and housing, January 1, 2026",
+      head: ["Measure", "Costa Mesa", "Laguna Niguel", "San Clemente"],
+      rows: [
+        ["Population", "109,436", "64,590", "62,636"],
+        ["Change since Jan. 1, 2025", "-0.80%", "-0.89%", "-0.79%"],
+        ["Housing units", "44,673", "28,470", "27,006"],
+        ["Single detached homes", "17,531 (39.2%)", "15,059 (52.9%)", "15,394 (57.0%)"],
+        ["Single attached (townhomes)", "4,701 (10.5%)", "5,475 (19.2%)", "2,742 (10.2%)"],
+        ["2 to 4 units", "5,667 (12.7%)", "1,432 (5.0%)", "4,112 (15.2%)"],
+        ["5 or more units", "15,877 (35.5%)", "6,456 (22.7%)", "4,187 (15.5%)"],
+        ["Vacancy rate", "4.81%", "7.14%", "8.09%"],
+        ["People per household", "2.51", "2.43", "2.51"],
+      ],
+      source: { label: "California Department of Finance, E-5 estimates, 2020-2026", href: "https://dof.ca.gov/forecasting/demographics/estimates/e-5-population-and-housing-estimates-for-cities-counties-and-the-state-2020-2026/" },
+    },
+    {
+      t: "p",
+      text: "The housing mix is the clearest difference. In San Clemente, 57.0% of units are detached houses. Laguna Niguel is close behind at 52.9%, but it has the largest share of attached homes such as townhomes, at 19.2%. Costa Mesa is the outlier: 35.5% of its homes are in buildings of five or more units, compared with 22.7% in Laguna Niguel and 15.5% in San Clemente. The percentages are our calculations from the state's unit counts.",
+    },
+    {
+      t: "p",
+      text: "Since the 2020 Census count, Laguna Niguel has added the most housing relative to its size, about 1,189 units or 4.4%, and the state's figures show its buildings with five or more units growing from 5,313 to 6,456. San Clemente added 359 units (1.3%) and Costa Mesa added 626 (1.4%). San Clemente's vacancy rate was 8.09% in both 2020 and 2026. The state's sheet does not explain vacancy differences, so we do not either. If you are comparing a neighborhood, ask the listing agent how many nearby homes are owner-occupied and how many are second homes or rentals.",
+    },
+    {
+      t: "p",
+      text: "For San Clemente's own housing pipeline, see our guide to [what is being built in San Clemente](/blog/whats-being-built-in-san-clemente-hotels-housing-projects). For the difference between a house, a townhome and a condo, see our [condo and townhome buying guide](/blog/buying-a-san-clemente-townhome-or-condo-budget-report-lender-review-insurance-assessments).",
+    },
+    {
+      t: "cta",
+      text: "Not sure which part of San Clemente matches the type of home you want? Compare the neighborhoods side by side.",
+      href: "/neighborhoods",
+      label: "Compare neighborhoods",
+    },
+    { t: "h2", text: "What do typical home values and rents look like?" },
+    {
+      t: "p",
+      text: "Zillow publishes free research data that includes a Home Value Index and an Observed Rent Index for each city. The Home Value Index is a modeled value for homes in the middle third of the market, smoothed and seasonally adjusted. It is not a sale price, and it will not match a median sale price from an MLS report. We use it here only because it applies the same method to all three cities. Do not compare these figures with the San Clemente median sale price on our [market page](/blog/san-clemente-housing-market-december-2026-fed-rate-hike-mortgage-rates-winter-buying-selling-timeline).",
+    },
+    {
+      t: "table",
+      caption: "Zillow indexes, October 2026 (October 2025 in parentheses)",
+      head: ["Index", "Costa Mesa", "Laguna Niguel", "San Clemente"],
+      rows: [
+        ["All homes", "$1,424,600 ($1,339,444)", "$1,482,575 ($1,413,617)", "$1,757,243 ($1,651,271)"],
+        ["Change in a year", "+6.4%", "+4.9%", "+6.4%"],
+        ["Single-family homes", "$1,505,246 ($1,415,555)", "$1,708,470 ($1,626,880)", "$1,885,419 ($1,767,273)"],
+        ["Change in a year", "+6.3%", "+5.0%", "+6.7%"],
+        ["Condos and co-ops", "$869,402 ($849,067)", "$745,003 ($734,959)", "$1,078,845 ($1,039,446)"],
+        ["Change in a year", "+2.4%", "+1.4%", "+3.8%"],
+        ["Observed rent index", "$3,167 ($3,030)", "$3,268 ($3,044)", "$3,513 ($3,315)"],
+        ["Change in a year", "+4.5%", "+7.4%", "+6.0%"],
+      ],
+      source: { label: "Zillow Research public data (ZHVI and ZORI, Oct. 2026)", href: "https://files.zillowstatic.com/research/public_csvs/zhvi/City_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv" },
+    },
+    {
+      t: "p",
+      text: "On this index, San Clemente's typical home value is about 18.5% above Laguna Niguel's and about 23.4% above Costa Mesa's. For single-family homes alone the gap is smaller against Laguna Niguel (about 10.4%) and larger against Costa Mesa (about 25.3%). For condos, San Clemente's typical value is about 44.8% above Laguna Niguel's and about 24.1% above Costa Mesa's. Rents follow a similar order but with smaller gaps: San Clemente's index is $346 above Costa Mesa's and $245 above Laguna Niguel's.",
+    },
+    {
+      t: "p",
+      text: "One pattern is easy to miss. In Laguna Niguel, the typical single-family home ($1.71 million) is about 2.3 times the typical condo ($745,003). In San Clemente the ratio is about 1.75, and in Costa Mesa about 1.73. If you are weighing a house against a condo, the gap between them is widest in Laguna Niguel. That is a data point, not a recommendation.",
+    },
+    {
+      t: "p",
+      text: "A modeled index also cannot capture what a specific home sells for. Ocean views, lot size, HOA dues, special taxes and condition move prices well above or below the middle third. Treat these figures as a starting line and ask for recent closed sales on the same street. Our [selling guide](/blog/selling-a-house-in-san-clemente-pricing-costs-taxes-disclosures) explains how pricing is set from comparable sales.",
+    },
+    { t: "h3", text: "What does that mean for a monthly payment?" },
+    {
+      t: "p",
+      text: "Prices are only part of the monthly cost. The mortgage rate, the property tax bill, HOA dues and insurance all change the payment. Rates have moved quickly this month: our [December market update](/blog/san-clemente-housing-market-december-2026-fed-rate-hike-mortgage-rates-winter-buying-selling-timeline) covers the Federal Reserve's December decision and Freddie Mac's weekly numbers, and shows an illustrative payment on a large loan. Check the current rate with a lender before you compare cities, because a small change in rate can matter more to a monthly payment than a difference between two neighborhoods.",
+    },
+    { t: "h2", text: "How do beach access and outdoor space compare?" },
+    {
+      t: "p",
+      text: "San Clemente sits directly on the coast, with a municipal pier, a beach trail and the surf breaks at San Onofre State Beach just south of town. Laguna Niguel and Costa Mesa have their own mixes of regional parks. Their closest ocean beaches are in neighboring cities, so the question is how you reach them.",
+    },
+    {
+      t: "table",
+      caption: "Outdoor spaces named by OC Parks and State Parks",
+      head: ["Place", "City", "What the agency lists"],
+      rows: [
+        ["Laguna Niguel Regional Park", "Laguna Niguel", "227 acres with a 44-acre lake, trails, tennis, pickleball, volleyball, playgrounds, picnic areas and reservable shelters. Dogs on leash."],
+        ["Aliso and Wood Canyons Wilderness Park", "Laguna Niguel", "About 4,500 acres and more than 30 miles of official trails. Hiking, biking, bird watching and horseback riding."],
+        ["Talbert Regional Park", "Costa Mesa", "North Talbert (about 91.5 acres) and South Talbert (about 88.5 acres), with hiking and bike trails and a link to the Santa Ana River trail system. Dogs on leash."],
+        ["San Onofre State Beach", "South of San Clemente", "About 3.5 miles of sandy beach with the Trestles, Church, Surf Beach and Trails surf breaks. Day use is $15 per vehicle."],
+      ],
+      source: { label: "OC Parks and California State Parks", href: "https://parks.oc.gov/" },
+    },
+    {
+      t: "p",
+      text: "The county's fees are changing. OC Parks lists parking at its regional and wilderness parks rising to $5 per vehicle daily on January 1, 2027. Aliso and Wood Canyons is open from 7 a.m. to sunset and its trails may close for three or more days after rain. Laguna Niguel Regional Park lists hours of 7 a.m. to 6 p.m. in the fall and winter. Talbert's page lists no on-site parking, so plan how you will arrive.",
+    },
+    {
+      t: "p",
+      text: "San Clemente's own list is in our [beach picker](/blog/how-to-choose-a-san-clemente-beach), the [Beach Trail guide](/blog/san-clemente-beach-trail-guide) and the [pier guide](/blog/san-clemente-pier-guide-hours-fishing-license-lobster-season-parking-history). For city parks, fields and courts, see our [parks guide](/blog/san-clemente-parks-guide-every-city-park-amenities-rules-how-to-reserve), and for pools, lessons and sports, see our [City recreation guide](/blog/san-clemente-city-recreation-guide-swim-passes-junior-lifeguards-classes-youth-adult-sports-how-to-register). Winter weather and the sand project affect San Clemente's beaches this season; see the [winter beach guide](/blog/san-clemente-beaches-this-winter-sand-seawall-project-storm-prep-king-tides-beach-access).",
+    },
+    { t: "h2", text: "How do commuting and transit compare?" },
+    {
+      t: "p",
+      text: "All three cities rely on Interstate 5 or nearby freeways, but only two have a Metrolink station. According to Metrolink's station list, San Clemente, San Clemente Pier and Laguna Niguel/Mission Viejo are Orange County Line stations, and the list shows no station in Costa Mesa. The Pacific Surfliner's local connections page lists San Clemente, San Juan Capistrano, Irvine, Santa Ana and Anaheim, with free OCTA transfers at those stations.",
+    },
+    {
+      t: "table",
+      caption: "Transit and road facts from OCTA, Metrolink and the Surfliner",
+      head: ["Topic", "Costa Mesa", "Laguna Niguel", "San Clemente"],
+      rows: [
+        ["Metrolink station", "None listed", "Laguna Niguel/Mission Viejo", "San Clemente and San Clemente Pier"],
+        ["OCTA routes (Nov. 8, 2026 Bus Book)", "35, 43, 86, 150, 151", "85 and 177 (weekdays only)", "1 and 91"],
+        ["Freeway work", "SR-55 between I-405 and I-5: $505.7 million", "I-5 from SR-73 to El Toro Road: $664 million, completed in 2025", "I-5 County Line to Avenida Pico in environmental review"],
+      ],
+      source: { label: "OCTA Bus Book and freeway project pages", href: "https://www.octa.net/programs-projects/projects/freeway-projects/overview" },
+    },
+    {
+      t: "p",
+      text: "The nearest major airport for all three is the Orange County Airport (formerly John Wayne Airport), at 18601 Airport Way in Santa Ana. We do not state drive times, because they depend on the hour and the day. Test your own commute at your real hours. Our [commuting guide](/blog/commuting-from-san-clemente-surfliner-metrolink-octa-i-5-how-to-test-your-commute) explains how, and covers the San Clemente train and bus options in more detail.",
+    },
+    {
+      t: "p",
+      text: "Check how the daily drive works for your own workplace, not a general average. If you work remotely a few days a week, the best test is a week of real trips at your normal times.",
+    },
+    {
+      t: "cta",
+      text: "Commuting to Irvine, San Diego or Los Angeles? Tell Alex where you work and which days you travel, and he can help you shortlist areas that fit.",
+      href: "/#contact",
+      label: "Talk to Alex",
+    },
+    { t: "h2", text: "How does property tax work in each city?" },
+    {
+      t: "p",
+      text: "California's Proposition 13 sets a base property tax rate of 1% of assessed value in every city. The Orange County Assessor says taxable value can rise by the inflation factor up to 2% a year, and this year's factor is the full 2.000%. A purchase resets the assessed value to the new price, so your bill is likely higher than that of a neighbor who has owned the home for years. The Assessor's July 1, 2026 release also summarizes the Proposition 19 rules for homeowners 55 and older.",
+    },
+    {
+      t: "p",
+      text: "Special taxes are what differ from parcel to parcel. A Mello-Roos assessment, a school or water bond, or a direct assessment can add to the 1% base, and which ones apply depends on the parcel's tax rate area. A single city-wide effective rate would hide those differences, so use the parcel's actual tax bill. The County Treasurer-Tax Collector links to a GIS parcel map and Mello-Roos information. For San Clemente, see our guides to [Mello-Roos](/blog/mello-roos-in-san-clemente-explained-how-to-find-it-what-to-ask-before-you-buy), [Talega's HOA and Mello-Roos](/blog/talega-hoa-dues-mello-roos-what-they-cover) and [property tax and insurance on a $2 million home](/blog/property-taxes-and-insurance-on-a-2-million-san-clemente-home).",
+    },
+    {
+      t: "table",
+      caption: "Orange County property tax schedule (county Treasurer-Tax Collector)",
+      head: ["Installment", "Due", "Last day without penalty", "Late penalty"],
+      rows: [
+        ["First", "November 1", "December 10", "10%"],
+        ["Second", "February 1", "April 10", "10% plus a $23 collection fee"],
+      ],
+      source: { label: "OC Treasurer-Tax Collector: important dates", href: "https://octreasurer.gov/property-tax/informationfaqs/important-dates" },
+    },
+    {
+      t: "p",
+      text: "A simple example shows why the purchase price matters more than the city. This is an illustration, not a quote or a prediction for any home. Because a purchase resets assessed value to the price paid, the 1% base rate on a $1,400,000 purchase is about $14,000 a year, or roughly $1,167 a month. On a $1,750,000 purchase it is about $17,500 a year, or roughly $1,458 a month. Any Mello-Roos, bond or direct assessment would come on top, which is why two homes at the same price in different tax rate areas can carry different bills.",
+    },
+    {
+      t: "p",
+      text: "That is also why a buyer comparing cities should ask for the tax bill of a comparable recently sold home only as a guide to the special taxes, not to the base tax. The special taxes are printed on the bill as separate line items, and the seller's disclosures and the preliminary title report should show them too. Our [buying guide](/blog/buying-a-single-family-home-in-san-clemente) walks through the documents to read before you remove contingencies.",
+    },
+    {
+      t: "p",
+      text: "Buyers also get a supplemental tax bill after a purchase or new construction, which covers the difference between the old and new assessed values for the rest of the fiscal year. The Treasurer-Tax Collector explains supplemental taxes on its property tax page. Ask your lender and escrow officer to estimate this bill before closing.",
+    },
+    { t: "h2", text: "What about HOAs, insurance and bluff or flood questions?" },
+    {
+      t: "p",
+      text: "Homes in all three cities may belong to HOAs, and the dues, reserves and rules differ by community, not by city. Our [HOA guide](/blog/san-clemente-hoa-guide-documents-reserves-assessments-lender-review) lists the documents to request and how lenders review them. Homeowners insurance is also priced by address, and recent changes affect every Orange County buyer; see our [insurance and FAIR Plan guide](/blog/homeowners-insurance-san-clemente-buying-renewal-nonrenewal-fair-plan-escrow-timeline) and the [new California laws for 2027](/blog/new-california-laws-2027-san-clemente-hoa-adu-solar-landlord-insurance).",
+    },
+    {
+      t: "p",
+      text: "A coastal address adds its own checks. If you are looking at a home near a bluff, a beach or the railroad in San Clemente, read our [coastal home checklist](/blog/buying-a-coastal-home-in-san-clemente-bluff-flood-tsunami-coastal-zone-checks). Flood and earthquake damage are typically not covered by a standard homeowners policy, so ask your insurance agent what applies to the specific address.",
+    },
+    { t: "h2", text: "What culture and event venues are nearby?" },
+    {
+      t: "p",
+      text: "Costa Mesa is home to the OC Fair and Event Center at 88 Fair Drive. The Fair's vendor page lists the 2027 OC Fair as running from July 16 to August 15, open Wednesday to Sunday. It is also home to the Segerstrom Center for the Arts at 600 Town Center Drive, whose campus includes the Segerstrom Concert Hall and partners such as South Coast Repertory. San Clemente's arts and events center on the pier area and the Casa Romantica Cultural Center and Gardens; see our [Casa Romantica guide](/blog/casa-romantica-cultural-center-and-gardens-guide-hours-admission-history) and our [December events guide](/blog/san-clemente-in-december-2026-events-yellow-line-trolley-trestles-state-beach-winter-days).",
+    },
+    {
+      t: "p",
+      text: "Laguna Niguel's city site lists the Crown Valley Community Center and the Sea Country Senior and Community Center, and December events such as a winter formal and a skate jam. City facilities there are listed as closed or modified from December 19 through January 3. Check each city's calendar before you plan a visit.",
+    },
+    { t: "h2", text: "What should you check before choosing between them?" },
+    {
+      t: "ol",
+      items: [
+        "**Define the home first.** Detached, townhome or condo changes the price level and the monthly costs more than the city does.",
+        "**Pull the parcel's tax bill.** Look up the tax rate area, any Mello-Roos and any direct assessments. Use the County's GIS parcel map.",
+        "**Request HOA documents early.** Dues, reserves, special assessments and rental rules differ by community.",
+        "**Get insurance quotes before you write an offer.** Ask about the address, not the city.",
+        "**Test the commute.** Drive or ride at your actual hours for a full week, and check the train or bus schedule if you plan to use it.",
+        "**Visit at the times you will really use the place.** Go on a weekday evening and a weekend morning, and note parking and noise.",
+        "**Ask for recent closed sales on the same street.** Use them, not an index, to set a price.",
+        "**Check rules for the project you plan.** ADU, remodel and short-term rental rules differ by city. Ask each city's planning department, and read the HOA's rules.",
+      ],
+    },
+    {
+      t: "p",
+      text: "Neither the numbers nor this guide can tell you where you will be happiest. They can tell you which questions to ask and which costs to price in. If you narrow down to San Clemente, Alex can walk through the neighborhoods with you and show how each area compares on price, HOA and distance to the coast.",
+    },
+    {
+      t: "ctaCard",
+      text: "Comparing San Clemente with Costa Mesa or Laguna Niguel for a purchase? Alex can build a side-by-side shortlist with taxes, HOA dues and commute in mind. For Costa Mesa listings, his main site has them too.",
+    },
+  ],
+  faqs: [
+    { q: "Which city is the biggest, San Clemente, Costa Mesa or Laguna Niguel?", a: "Costa Mesa. The California Department of Finance estimates 109,436 residents there on January 1, 2026, versus 64,590 in Laguna Niguel and 62,636 in San Clemente." },
+    { q: "Which of the three has the most single-family homes?", a: "San Clemente has the highest share: 57.0% of its housing units are single detached homes, compared with 52.9% in Laguna Niguel and 39.2% in Costa Mesa, according to the state's January 2026 estimates." },
+    { q: "How do typical home values compare?", a: "In Zillow's October 2026 index for all homes, the typical value is $1,424,600 in Costa Mesa, $1,482,575 in Laguna Niguel and $1,757,243 in San Clemente. It is a modeled index for the middle of the market, not a sale price." },
+    { q: "How do rents compare?", a: "Zillow's observed rent index for October 2026 is $3,167 in Costa Mesa, $3,268 in Laguna Niguel and $3,513 in San Clemente." },
+    { q: "Does Costa Mesa have a Metrolink station?", a: "Metrolink's station list shows no Costa Mesa station. San Clemente, San Clemente Pier and Laguna Niguel/Mission Viejo are listed." },
+    { q: "Is property tax different in each city?", a: "The base rate is 1% of assessed value across California. What differs is special taxes and assessments, which vary by parcel and tax rate area. Check the parcel's tax bill or the county's parcel map." },
+    { q: "When are Orange County property taxes due?", a: "The county's published schedule shows the first installment due November 1 and delinquent after December 10, and the second due February 1 and delinquent after April 10. A late installment carries a 10% penalty." },
+    { q: "Which city has the shortest drive to the airport?", a: "We do not publish drive times because they depend on the hour. The Orange County Airport is at 18601 Airport Way in Santa Ana, so test the trip at your own hours." },
+    { q: "Which parks are near Laguna Niguel and Costa Mesa?", a: "OC Parks lists Laguna Niguel Regional Park (227 acres), Aliso and Wood Canyons Wilderness Park (about 4,500 acres) and Talbert Regional Park in Costa Mesa. Parking at regional and wilderness parks rises to $5 per vehicle on January 1, 2027." },
+    { q: "Should I choose a city or a neighborhood first?", a: "Start with the home type and the monthly budget, then compare neighborhoods. HOA dues, special taxes, insurance and commute change by address more than by city." },
+  ],
+  links: [
+    { label: "California Department of Finance: E-5 population and housing estimates 2020-2026", href: "https://dof.ca.gov/forecasting/demographics/estimates/e-5-population-and-housing-estimates-for-cities-counties-and-the-state-2020-2026/" },
+    { label: "Zillow Research: public data files", href: "https://files.zillowstatic.com/research/public_csvs/zhvi/City_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv" },
+    { label: "OC Parks: Laguna Niguel Regional Park", href: "https://parks.oc.gov/parks-trails/laguna-niguel-regional-park" },
+    { label: "OC Parks: Aliso and Wood Canyons Wilderness Park", href: "https://parks.oc.gov/parks/aliso" },
+    { label: "OC Parks: Talbert Regional Park", href: "https://parks.oc.gov/parks/talbert" },
+    { label: "California State Parks: San Onofre State Beach", href: "https://parks.ca.gov/?page_id=647" },
+    { label: "OCTA: freeway projects overview", href: "https://www.octa.net/programs-projects/projects/freeway-projects/overview" },
+    { label: "OCTA: Bus Book effective Nov. 8, 2026", href: "https://www.octa.net/ebusbook/CompleteBusbook.pdf" },
+    { label: "Metrolink: stations and schedules", href: "https://metrolinktrains.com/" },
+    { label: "Pacific Surfliner: free local bus and shuttle connections", href: "https://www.pacificsurfliner.com/plan-your-trip/connections/local-transit-services/" },
+    { label: "Orange County Airport", href: "https://www.ocair.com/" },
+    { label: "OC Treasurer-Tax Collector: property tax", href: "https://octreasurer.gov/property-tax" },
+    { label: "OC Treasurer-Tax Collector: important dates", href: "https://octreasurer.gov/property-tax/informationfaqs/important-dates" },
+    { label: "OC Assessor", href: "https://www.ocassessor.gov/" },
+    { label: "OC Fair and Event Center", href: "https://ocfair.com/" },
+    { label: "Segerstrom Center for the Arts", href: "https://www.scfta.org/" },
+    { label: "Costa Mesa homes for sale: Alex's main site", href: "https://www.besthomesorangecounty.com/costa-mesa/" },
+    { label: "Living in Costa Mesa: Alex's guide", href: "https://www.besthomesorangecounty.com/blog/living-in-costa-mesa/" },
+    { label: "Costa Mesa areas and home prices: Alex's guide", href: "https://www.besthomesorangecounty.com/blog/best-areas-to-live-in-costa-mesa/" },
+  ],
+};
