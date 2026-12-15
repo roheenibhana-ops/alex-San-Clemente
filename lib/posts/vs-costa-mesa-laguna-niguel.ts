@@ -26,7 +26,7 @@ export const post: Post = {
     },
     {
       t: "p",
-      text: "Comparison pages for these cities tend to mix data from different years and methods, and some skip the costs that change a monthly budget. This guide uses the same measures for all three cities and names the source for each number. To keep the comparison even-handed, we used state and county data that covers all three.",
+      text: "This guide uses the same measures for all three cities and names the source for each number. To keep the comparison even-handed, we used state and county data that covers all three.",
     },
     {
       t: "p",
@@ -60,7 +60,7 @@ export const post: Post = {
     },
     {
       t: "p",
-      text: "Since the 2020 Census count, Laguna Niguel has added the most housing relative to its size, about 1,189 units or 4.4%, and the state's figures show its buildings with five or more units growing from 5,313 to 6,456. San Clemente added 359 units (1.3%) and Costa Mesa added 626 (1.4%). San Clemente's vacancy rate was 8.09% in both 2020 and 2026. The state's sheet does not explain vacancy differences, so we do not either. If you are comparing a neighborhood, ask the listing agent how many nearby homes are owner-occupied and how many are second homes or rentals.",
+      text: "Since the 2020 Census count, Laguna Niguel has added the most housing relative to its size, about 1,189 units or 4.4%, and the state's figures show its buildings with five or more units growing from 5,313 to 6,456. San Clemente added 359 units (1.3%) and Costa Mesa added 626 (1.4%). San Clemente's vacancy rate was 8.09% in both 2020 and 2026. If you are comparing a neighborhood, ask the listing agent how many nearby homes are owner-occupied and how many are second homes or rentals.",
     },
     {
       t: "p",
@@ -95,7 +95,7 @@ export const post: Post = {
     },
     {
       t: "p",
-      text: "On this index, San Clemente's typical home value is about 18.5% above Laguna Niguel's and about 23.4% above Costa Mesa's. For single-family homes alone the gap is smaller against Laguna Niguel (about 10.4%) and larger against Costa Mesa (about 25.3%). For condos, San Clemente's typical value is about 44.8% above Laguna Niguel's and about 24.1% above Costa Mesa's. Rents follow a similar order but with smaller gaps: San Clemente's index is $346 above Costa Mesa's and $245 above Laguna Niguel's.",
+      text: "On this index, San Clemente's typical home value is about 18.5% above Laguna Niguel's and about 23.3% above Costa Mesa's. For single-family homes alone the gap is smaller against Laguna Niguel (about 10.4%) and larger against Costa Mesa (about 25.3%). For condos, San Clemente's typical value is about 44.8% above Laguna Niguel's and about 24.1% above Costa Mesa's. Rents follow a similar order but with smaller gaps: San Clemente's index is $346 above Costa Mesa's and $245 above Laguna Niguel's.",
     },
     {
       t: "p",
@@ -113,7 +113,7 @@ export const post: Post = {
     { t: "h2", text: "How do beach access and outdoor space compare?" },
     {
       t: "p",
-      text: "San Clemente sits directly on the coast, with a municipal pier, a beach trail and the surf breaks at San Onofre State Beach just south of town. Laguna Niguel and Costa Mesa have their own mixes of regional parks. Their closest ocean beaches are in neighboring cities, so the question is how you reach them.",
+      text: "San Clemente sits directly on the coast, with a municipal pier, a beach trail and the surf breaks at San Onofre State Beach just south of town. Laguna Niguel and Costa Mesa have their own mixes of regional parks, so check how you would reach the coast from each.",
     },
     {
       t: "table",
@@ -122,8 +122,8 @@ export const post: Post = {
       rows: [
         ["Laguna Niguel Regional Park", "Laguna Niguel", "227 acres with a 44-acre lake, trails, tennis, pickleball, volleyball, playgrounds, picnic areas and reservable shelters. Dogs on leash."],
         ["Aliso and Wood Canyons Wilderness Park", "Laguna Niguel", "About 4,500 acres and more than 30 miles of official trails. Hiking, biking, bird watching and horseback riding."],
-        ["Talbert Regional Park", "Costa Mesa", "North Talbert (about 91.5 acres) and South Talbert (about 88.5 acres), with hiking and bike trails and a link to the Santa Ana River trail system. Dogs on leash."],
-        ["San Onofre State Beach", "South of San Clemente", "About 3.5 miles of sandy beach with the Trestles, Church, Surf Beach and Trails surf breaks. Day use is $15 per vehicle."],
+        ["Talbert Regional Park", "Costa Mesa", "North Talbert (about 91.5 acres) and South Talbert (about 88.5 acres), with hiking and bike trails, located along the Santa Ana River. Dogs on leash."],
+        ["San Onofre State Beach", "South of San Clemente", "About 3.5 miles of sandy beach with the Trestles, Church, Surf Beach and Trails surf breaks. Day use is $15 per vehicle ($20 on special holiday, seasonal and weekend rates)."],
       ],
       source: { label: "OC Parks and California State Parks", href: "https://parks.oc.gov/" },
     },
@@ -145,15 +145,15 @@ export const post: Post = {
       caption: "Transit and road facts from OCTA, Metrolink and the Surfliner",
       head: ["Topic", "Costa Mesa", "Laguna Niguel", "San Clemente"],
       rows: [
-        ["Metrolink station", "None listed", "Laguna Niguel/Mission Viejo", "San Clemente and San Clemente Pier"],
-        ["OCTA routes (Nov. 8, 2026 Bus Book)", "35, 43, 86, 150, 151", "85 and 177 (weekdays only)", "1 and 91"],
+        ["Metrolink station", "None", "Laguna Niguel/Mission Viejo", "San Clemente and San Clemente Pier"],
+        ["OCTA routes with the city in their Bus Book title (Nov. 8, 2026)", "35, 43, 86, 150, 151, 553", "85 and 177 (weekdays only)", "1 and 91"],
         ["Freeway work", "SR-55 between I-405 and I-5: $505.7 million", "I-5 from SR-73 to El Toro Road: $664 million, completed in 2025", "I-5 County Line to Avenida Pico in environmental review"],
       ],
       source: { label: "OCTA Bus Book and freeway project pages", href: "https://www.octa.net/programs-projects/projects/freeway-projects/overview" },
     },
     {
       t: "p",
-      text: "The nearest major airport for all three is the Orange County Airport (formerly John Wayne Airport), at 18601 Airport Way in Santa Ana. We do not state drive times, because they depend on the hour and the day. Test your own commute at your real hours. Our [commuting guide](/blog/commuting-from-san-clemente-surfliner-metrolink-octa-i-5-how-to-test-your-commute) explains how, and covers the San Clemente train and bus options in more detail.",
+      text: "The nearest major airport for all three is the Orange County Airport (formerly John Wayne Airport), at 18601 Airport Way in Santa Ana. Test your own commute at your real hours, since drive times change with the hour and the day. Our [commuting guide](/blog/commuting-from-san-clemente-surfliner-metrolink-octa-i-5-how-to-test-your-commute) explains how, and covers the San Clemente train and bus options in more detail.",
     },
     {
       t: "p",
@@ -168,7 +168,7 @@ export const post: Post = {
     { t: "h2", text: "How does property tax work in each city?" },
     {
       t: "p",
-      text: "California's Proposition 13 sets a base property tax rate of 1% of assessed value in every city. The Orange County Assessor says taxable value can rise by the inflation factor up to 2% a year, and this year's factor is the full 2.000%. A purchase resets the assessed value to the new price, so your bill is likely higher than that of a neighbor who has owned the home for years. The Assessor's July 1, 2026 release also summarizes the Proposition 19 rules for homeowners 55 and older.",
+      text: "California's Proposition 13 sets a base property tax rate of 1% of assessed value in every city. The Orange County Assessor says taxable value can rise by the inflation factor up to 2% a year, and this year's factor is the full 2.000%. A purchase resets the assessed value to the new price, so your bill is likely higher than that of a neighbor who has owned the home for years. The Assessor's July 1, 2026 release also summarizes Proposition 19 rules, including transfers of base-year value for owners 55 and older, severely disabled owners and disaster victims.",
     },
     {
       t: "p",
@@ -245,7 +245,7 @@ export const post: Post = {
     { q: "Does Costa Mesa have a Metrolink station?", a: "Metrolink's station list shows no Costa Mesa station. San Clemente, San Clemente Pier and Laguna Niguel/Mission Viejo are listed." },
     { q: "Is property tax different in each city?", a: "The base rate is 1% of assessed value across California. What differs is special taxes and assessments, which vary by parcel and tax rate area. Check the parcel's tax bill or the county's parcel map." },
     { q: "When are Orange County property taxes due?", a: "The county's published schedule shows the first installment due November 1 and delinquent after December 10, and the second due February 1 and delinquent after April 10. A late installment carries a 10% penalty." },
-    { q: "Which city has the shortest drive to the airport?", a: "We do not publish drive times because they depend on the hour. The Orange County Airport is at 18601 Airport Way in Santa Ana, so test the trip at your own hours." },
+    { q: "Which city has the shortest drive to the airport?", a: "Drive times vary by hour, so test the trip at your own hours. The Orange County Airport is at 18601 Airport Way in Santa Ana." },
     { q: "Which parks are near Laguna Niguel and Costa Mesa?", a: "OC Parks lists Laguna Niguel Regional Park (227 acres), Aliso and Wood Canyons Wilderness Park (about 4,500 acres) and Talbert Regional Park in Costa Mesa. Parking at regional and wilderness parks rises to $5 per vehicle on January 1, 2027." },
     { q: "Should I choose a city or a neighborhood first?", a: "Start with the home type and the monthly budget, then compare neighborhoods. HOA dues, special taxes, insurance and commute change by address more than by city." },
   ],
