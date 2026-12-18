@@ -146,7 +146,7 @@ export const post: Post = {
     { label: "Casa Romantica: Teddy Bear Christmas Tea", href: "https://www.casaromantica.org/events/teddy-bear-christmas-tea/" },
     { label: "Casa Romantica: Christmas Nights at the Casa", href: "https://www.casaromantica.org/events/christmas-nights-the-casa-2/" },
     { label: "Casa Romantica: Nutcracker", href: "https://www.casaromantica.org/events/nutcracker-2/" },
-    { label: "San Clemente Downtown Business Association: Village Art Faire", href: "https://www.scdba.org/Village-Art-Faire" },
+    { label: "San Clemente Downtown Business Association: Village Art Faire", href: "https://www.scdba.org/Events" },
     { label: "California State Parks: San Clemente State Beach", href: "https://www.parks.ca.gov/sanClemente" },
     { label: "California State Parks: San Onofre State Beach", href: "https://www.parks.ca.gov/?page_id=647" },
     { label: "California State Parks: San Onofre map and guide (PDF)", href: "https://www.parks.ca.gov/pages/647/files/SanOnofreSB_Infosheet_8.5x14_060926_FINAL.pdf" },

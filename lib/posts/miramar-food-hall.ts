@@ -175,7 +175,6 @@ export const post: Post = {
   ],
   links: [
     { label: "Miramar Food Hall (official site)", href: "https://www.miramarfoodhall.com/" },
-    { label: "San Clemente Times: Historic Miramar Food Hall opens June 18 in North Beach", href: "https://www.picketfencemedia.com/sanclementetimes/eye-on-sc/historic-miramar-food-hall-opens-june-18-in-north-beach/article_a00d55b6-6e3c-4a9b-92fb-161871303c2b.html" },
     { label: "Orange County Business Journal: Miramar Food Hall reveals upcoming vendors", href: "https://www.ocbj.com/food/miramar-food-hall-reveals-upcoming-vendors/" },
     { label: "Wikipedia: Miramar Theatre", href: "https://en.wikipedia.org/wiki/Miramar_Theatre" },
     { label: "Wedgewood Weddings: Miramar Theater", href: "https://www.wedgewoodweddings.com/miramartheater" },

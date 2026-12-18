@@ -5,7 +5,7 @@ export const post: Post = {
   title: "San Clemente Housing Market, December 2026: The Fed's Rate Hike, 7.23% Mortgages and a Winter Buying and Selling Timeline",
   metaTitle: "San Clemente Market, Dec 2026: Fed Hike, 7.23% Rates, Timeline",
   description:
-    "What the Fed's December 9 rate increase and 7.23% mortgage rates mean for San Clemente buyers and sellers, with payment math, the property tax calendar and a week-by-week winter timeline for each side.",
+    "What the Fed's December 9 rate increase and 7.23% mortgage rates mean for San Clemente buyers and sellers, with payment math and a winter timeline.",
   date: "2026-12-13",
   category: "Market",
   tags: ["market", "buying", "selling", "moving"],

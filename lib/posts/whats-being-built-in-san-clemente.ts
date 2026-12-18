@@ -3,7 +3,7 @@ import type { Post } from "./types";
 export const post: Post = {
   slug: "whats-being-built-in-san-clemente-hotels-housing-projects",
   title: "What Is Being Built in San Clemente? Hotels, Housing and Projects to Watch",
-  metaTitle: "What's Being Built in San Clemente: Hotels & Housing 2026",
+  metaTitle: "What's Being Built in San Clemente: Hotels, Housing",
   description:
     "Hotel Clemente, The Lodge, ADUs, state housing rules and public works from City reports: what is approved, what is built and how to check any address.",
   date: "2026-10-26",
