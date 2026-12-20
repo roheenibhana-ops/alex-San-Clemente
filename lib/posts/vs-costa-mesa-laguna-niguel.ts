@@ -147,8 +147,8 @@ export const post: Post = {
       head: ["Topic", "Costa Mesa", "Laguna Niguel", "San Clemente"],
       rows: [
         ["Metrolink station", "None", "Laguna Niguel/Mission Viejo", "San Clemente and San Clemente Pier"],
-        ["OCTA routes with the city in their Bus Book title (Nov. 8, 2026)", "35, 43, 86, 150, 151, 553", "85 and 177 (weekdays only)", "1 and 91"],
-        ["Freeway work", "SR-55 between I-405 and I-5: $505.7 million", "I-5 from SR-73 to El Toro Road: $664 million, completed in 2025", "I-5 County Line to Avenida Pico in environmental review"],
+        ["OCTA routes with the city in their Bus Book title (Nov. 8, 2026)", "35, 43, 86, 150, 151, 553", "85 (weekdays only) and 177 (no Sunday service)", "1 and 91"],
+        ["Freeway work", "SR-55 between I-405 and I-5: $505.7 million", "I-5 from SR-73 to El Toro Road: completed in 2025, estimated at about $664 million in OCTA's fact sheet", "I-5 County Line to Avenida Pico: an OCTA project in development"],
       ],
       source: { label: "OCTA Bus Book and freeway project pages", href: "https://www.octa.net/programs-projects/projects/freeway-projects/overview" },
     },

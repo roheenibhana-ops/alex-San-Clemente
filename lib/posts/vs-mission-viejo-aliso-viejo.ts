@@ -22,7 +22,7 @@ export const post: Post = {
     {
       t: "callout",
       title: "In short",
-      text: "These three cities sit in the same county, but they are built differently. San Clemente is a coastal city with the highest typical values in Zillow's data and a mix of detached homes, small apartment buildings and mobile homes. Mission Viejo is the most detached-home city of the three and is organized around associations such as Lake Mission Viejo. Aliso Viejo is a master-planned city with a large share of attached homes and apartments, where a master association maintains most parks. The rents are close together, the home values are not, and the extra costs (HOA assessments and Mello-Roos) depend on the parcel. None of this says where you should live. It tells you what to check.",
+      text: "These three cities sit in the same county, but they are built differently. San Clemente is a coastal city with the highest typical values in Zillow's data and a mix of detached homes, small apartment buildings and mobile homes. Mission Viejo is the most detached-home city of the three and is organized around associations such as Lake Mission Viejo. Aliso Viejo is a master-planned city with a large share of attached homes and apartments, where a master association maintains parks, greenbelts, parkways and slopes. The rents are close together, the home values are not, and the extra costs (HOA assessments and Mello-Roos) depend on the parcel. None of this says where you should live. It tells you what to check.",
     },
     {
       t: "p",
@@ -61,11 +61,11 @@ export const post: Post = {
     },
     {
       t: "p",
-      text: "Vacancy is the other number that stands out. San Clemente's vacancy rate is 8.09%, roughly two and a half times Mission Viejo's 3.50% and Aliso Viejo's 3.09%, and it was 8.09% in 2020 as well. If you are comparing specific streets, ask how many nearby homes are owner-occupied, rented or used part of the year.",
+      text: "Vacancy is the other number that stands out. San Clemente's vacancy rate is 8.09%, roughly two and a third times Mission Viejo's 3.50% and two and a half times Aliso Viejo's 3.09%, and it was 8.09% in 2020 as well. If you are comparing specific streets, ask how many nearby homes are owner-occupied, rented or used part of the year.",
     },
     {
       t: "p",
-      text: "New housing is slow in all three, as far as the state's series shows. Between the 2020 Census and January 2026, Mission Viejo added 402 units (1.1%) and San Clemente added 359 (1.3%). Aliso Viejo's count moved by a single unit, from 20,189 to 20,190. The pipeline is a separate question: Aliso Viejo's City lists six major project applications that total 874 units, but those are applications, not approvals. For San Clemente's own pipeline, see our guide to [what is being built in San Clemente](/blog/whats-being-built-in-san-clemente-hotels-housing-projects).",
+      text: "New housing is slow in all three, as far as the state's series shows. Between the 2020 Census and January 2026, Mission Viejo added 402 units (1.1%) and San Clemente added 359 (1.3%). Aliso Viejo's count moved by a single unit, from 20,189 to 20,190. The pipeline is a separate question: Aliso Viejo's City lists six residential projects that total 874 units, at different stages, so check each project's status. For San Clemente's own pipeline, see our guide to [what is being built in San Clemente](/blog/whats-being-built-in-san-clemente-hotels-housing-projects).",
     },
     {
       t: "cta",
@@ -99,7 +99,7 @@ export const post: Post = {
     },
     {
       t: "p",
-      text: "One result looks odd at first. Aliso Viejo's typical single-family value ($1.30 million) is slightly above Mission Viejo's ($1.28 million), yet its all-homes figure ($977,439) is about 18% below Mission Viejo's. The housing mix explains most of it: over a third of Aliso Viejo's units are in larger buildings and more than a quarter are attached, so the all-homes index leans toward condos and townhomes. Aliso Viejo's typical condo ($825,147) is about 16% above Mission Viejo's ($709,239). If you are comparing, compare like with like: houses against houses and condos against condos.",
+      text: "One result looks odd at first. Aliso Viejo's typical single-family value ($1.30 million) is slightly above Mission Viejo's ($1.28 million), yet its all-homes figure ($977,439) is about 18% below Mission Viejo's. The all-homes index blends houses and condos, and Aliso Viejo has far more attached homes and apartments (about 61% of its units are attached or in buildings of five or more), which may be part of why its blended figure sits lower. Zillow does not publish the blend. Aliso Viejo's typical condo ($825,147) is about 16% above Mission Viejo's ($709,239). If you are comparing, compare like with like: houses against houses and condos against condos.",
     },
     {
       t: "p",
@@ -131,7 +131,7 @@ export const post: Post = {
       head: ["City", "Association", "What the page says"],
       rows: [
         ["Mission Viejo", "Lake Mission Viejo Association", "A private homeowners association. Lists a $193 semiannual assessment in 2026 and $198 in 2027, a $300 transfer fee at close of escrow and a $100 orientation fee for eligible homes joining for the first time."],
-        ["Aliso Viejo", "Aliso Viejo Community Association (AVCA)", "A master homeowners association that maintains most slopes, medians and parks and enforces CC&Rs. Funded by assessments that every member pays."],
+        ["Aliso Viejo", "Aliso Viejo Community Association (AVCA)", "A master homeowners association responsible for common-area maintenance including parks, greenbelts, parkways and slopes, and for enforcing CC&Rs. Funded by assessments that every member pays."],
         ["San Clemente", "Neighborhood HOAs", "Varies by community. See our HOA, Talega and Sea Pointe guides."],
       ],
       source: { label: "Lake Mission Viejo Association and the City of Aliso Viejo", href: "https://www.lakemissionviejo.org/" },
@@ -142,11 +142,11 @@ export const post: Post = {
     },
     {
       t: "p",
-      text: "Many Mission Viejo homes also belong to another neighborhood HOA, according to the association's escrow page, so the lake assessment may not be the only dues line. The association is the first layer, not the whole bill.",
+      text: "The association's escrow page says many homes that belong to it are also part of at least one other HOA, so the lake assessment may not be the only dues line. The association is the first layer, not the whole bill.",
     },
     {
       t: "p",
-      text: "In Aliso Viejo, the City's own page says Aliso Viejo is both a city and a master-planned community, and that AVCA handles common areas such as parks, greenbelts, parkways and slopes, with the exception of Iglesia Park, which the City owns. Every member pays the same administrative assessment, and a second assessment is apportioned by each property's market value. The page gives no dollar amount, so ask for the current figure in the HOA documents.",
+      text: "In Aliso Viejo, the City's own page says Aliso Viejo is both a city and a master-planned community, and that AVCA handles common areas such as parks, greenbelts, parkways and slopes. Every member pays the same administrative assessment, and a second assessment is apportioned by each property's market value. The page gives no dollar amount, so ask for the current figure in the HOA documents.",
     },
     {
       t: "p",
@@ -189,7 +189,7 @@ export const post: Post = {
     {
       t: "ul",
       items: [
-        "**Aliso and Wood Canyons Wilderness Park.** OC Parks lists about 4,500 acres and more than 30 miles of official trails at 28373 Alicia Parkway in Laguna Niguel, open 7 a.m. to sunset. Parking is $3 now and rises to $5 per vehicle on January 1, 2027. Aliso Viejo's City page describes the park's year-round streams and mature oaks and sycamores.",
+        "**Aliso and Wood Canyons Wilderness Park.** OC Parks lists about 4,500 acres and more than 30 miles of official trails at 28373 Alicia Parkway in Laguna Niguel, open 7 a.m. to sunset. Parking is $3 now and rises to $5 per vehicle on January 1, 2027. The park sits beside Aliso Viejo and is described by OC Parks as a wilderness park with hiking, biking, bird watching and equestrian use.",
         "**Mission Viejo's city facilities.** The City lists Recreation and Community Services, the Norman P. Murray Community and Senior Center, tennis and aquatics centers, a Montanoso recreation center, Oso Creek Golf, the Potocki Center for cultural arts classes and a farmers market and crafts event at North Paseo. LOS OSOS connects the Civic Core to about 200 acres of open space along Oso Creek.",
         "**A proposed Quad City Trail.** Mission Viejo's page describes a proposed 4.5-mile trail generally following the rail corridor, with a community workshop on January 13. It is a proposal, not a built trail.",
         "**Aliso Viejo's ranch.** The City's Aliso Viejo Ranch is an event venue with historic structures and orchards, and the Gold Coast Farm there is a working aquaponics farm with public visiting hours on several days a week.",
@@ -211,8 +211,8 @@ export const post: Post = {
       head: ["Topic", "Mission Viejo", "Aliso Viejo", "San Clemente"],
       rows: [
         ["Metrolink station", "Laguna Niguel/Mission Viejo (in Laguna Niguel)", "None", "San Clemente and San Clemente Pier"],
-        ["OCTA routes (Nov. 8, 2026 Bus Book)", "85, 86 and 177 (85 and 177 weekdays only)", "Route 90's map labels Aliso Viejo; route 177's map does too", "1 and 91"],
-        ["Freeway work", "I-5 from SR-73 to El Toro Road: $664 million, completed in 2025", "See OCTA's freeway project pages", "I-5 County Line to Avenida Pico in environmental review"],
+        ["OCTA routes (Nov. 8, 2026 Bus Book)", "85, 86 and 177 (route 85 weekdays only; route 177 has no Sunday service)", "Check OCTA's route and stop maps", "1 and 91"],
+        ["Freeway work", "I-5 from SR-73 to El Toro Road: completed in 2025, estimated at about $664 million in OCTA's fact sheet", "See OCTA's freeway project pages", "I-5 County Line to Avenida Pico: an OCTA project in development"],
       ],
       source: { label: "OCTA Bus Book and freeway project pages", href: "https://www.octa.net/programs-projects/projects/freeway-projects/overview" },
     },
@@ -259,8 +259,8 @@ export const post: Post = {
     { label: "California Department of Finance: E-5 population and housing estimates 2020-2026", href: "https://dof.ca.gov/forecasting/demographics/estimates/e-5-population-and-housing-estimates-for-cities-counties-and-the-state-2020-2026/" },
     { label: "Zillow Research: public data files", href: "https://files.zillowstatic.com/research/public_csvs/zhvi/City_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv" },
     { label: "Lake Mission Viejo Association", href: "https://www.lakemissionviejo.org/" },
-    { label: "City of Mission Viejo", href: "https://cityofmissionviejo.org/" },
-    { label: "City of Mission Viejo: MV Shuttle", href: "https://cityofmissionviejo.org/mv-shuttle" },
+    { label: "City of Mission Viejo", href: "https://www.missionviejo.gov/" },
+    { label: "City of Mission Viejo: MV Shuttle", href: "https://www.missionviejo.gov/mv-shuttle" },
     { label: "City of Aliso Viejo: role of the City and AVCA", href: "https://avcity.org/201/Role-of-City-Aliso-Viejo-Community-Assoc" },
     { label: "City of Aliso Viejo: Mello-Roos", href: "https://avcity.org/178/Mello-Roos" },
     { label: "City of Aliso Viejo: major projects", href: "https://avcity.org/412/Major-Projects" },
