@@ -1,0 +1,277 @@
+import type { Post } from "./types";
+
+export const post: Post = {
+  slug: "san-clemente-vs-mission-viejo-vs-aliso-viejo-housing-mix-home-values-hoa-lake-assessments-mello-roos-transit",
+  title: "San Clemente vs Mission Viejo vs Aliso Viejo: Housing Mix, Home Values, HOA and Lake Fees, Mello-Roos and Transit",
+  metaTitle: "San Clemente vs Mission Viejo vs Aliso Viejo: By the Numbers",
+  description:
+    "A sourced three-city comparison: state housing data, Zillow value and rent indexes, master HOAs and lake fees, Mello-Roos, Metrolink and bus options.",
+  date: "2026-12-20",
+  category: "Real Estate",
+  tags: ["comparison", "buying", "hoa", "market", "moving", "commuting"],
+  excerpt:
+    "Three Orange County cities, the same measures, a source for every number. How the housing mix, typical values, master HOAs and Mello-Roos differ, and what to check before you choose.",
+  takeaways: [
+    "On **January 1, 2026**, the California Department of Finance estimates **90,401** people in Mission Viejo, **62,636** in San Clemente and **49,945** in Aliso Viejo. All three lost about **0.8 to 0.9%** in a year.",
+    "**70.1%** of Mission Viejo's homes are single detached, versus **57.0%** in San Clemente and **34.7%** in Aliso Viejo, where **35.5%** of units sit in buildings of five or more.",
+    "In Zillow's November 2026 index, the typical home value is **$977,439** in Aliso Viejo, **$1,194,317** in Mission Viejo and **$1,758,502** in San Clemente. Typical rents are much closer together, from **$3,413** to **$3,538**.",
+    "Both inland cities are built around **master HOAs**. Lake Mission Viejo lists a **$198** semiannual assessment for 2027, and Aliso Viejo's city page says two Mello-Roos districts affect almost all properties. **Ask for the parcel's real bill.**",
+    "Metrolink's station list shows **Laguna Niguel/Mission Viejo**, **San Clemente** and **San Clemente Pier**, and **no Aliso Viejo station**.",
+  ],
+  blocks: [
+    {
+      t: "callout",
+      title: "In short",
+      text: "These three cities sit in the same county, but they are built differently. San Clemente is a coastal city with the highest typical values in Zillow's data and a mix of detached homes, small apartment buildings and mobile homes. Mission Viejo is the most detached-home city of the three and is organized around associations such as Lake Mission Viejo. Aliso Viejo is a master-planned city with a large share of attached homes and apartments, where a master association maintains most parks. The rents are close together, the home values are not, and the extra costs (HOA assessments and Mello-Roos) depend on the parcel. None of this says where you should live. It tells you what to check.",
+    },
+    {
+      t: "p",
+      text: "This guide repeats the method of our earlier [Costa Mesa and Laguna Niguel comparison](/blog/san-clemente-vs-costa-mesa-vs-laguna-niguel-population-housing-mix-home-values-rents-parks-commute-property-tax): the same measures for each city, a source for every number, and no rankings. For San Clemente on its own, see our [moving guide](/blog/moving-to-san-clemente-what-to-know) and our [comparison with Dana Point and San Juan Capistrano](/blog/san-clemente-vs-dana-point-vs-san-juan-capistrano).",
+    },
+    {
+      t: "p",
+      text: "Alex's main site also covers South County in depth, including a guide to [Mission Viejo, Aliso Viejo and Lake Forest](https://www.besthomesorangecounty.com/blog/mission-viejo-lake-access-vs-aliso-viejo-lake-forest-guide/) for readers who want that side of the comparison.",
+    },
+    { t: "h2", text: "How big are the three cities, and what kinds of homes do they have?" },
+    {
+      t: "p",
+      text: "Mission Viejo is the largest of the three, with an estimated 90,401 residents on January 1, 2026. San Clemente has 62,636 and Aliso Viejo has 49,945. All three shrank slightly in the last year, by 0.90%, 0.79% and 0.94%, according to the California Department of Finance.",
+    },
+    {
+      t: "table",
+      caption: "Population and housing, January 1, 2026",
+      head: ["Measure", "Mission Viejo", "Aliso Viejo", "San Clemente"],
+      rows: [
+        ["Population", "90,401", "49,945", "62,636"],
+        ["Change since Jan. 1, 2025", "-0.90%", "-0.94%", "-0.79%"],
+        ["Housing units", "35,384", "20,190", "27,006"],
+        ["Single detached homes", "24,805 (70.1%)", "7,007 (34.7%)", "15,394 (57.0%)"],
+        ["Single attached (townhomes)", "4,590 (13.0%)", "5,362 (26.6%)", "2,742 (10.2%)"],
+        ["2 to 4 units", "894 (2.5%)", "646 (3.2%)", "4,112 (15.2%)"],
+        ["5 or more units", "5,046 (14.3%)", "7,175 (35.5%)", "4,187 (15.5%)"],
+        ["Mobile homes", "49", "0", "571"],
+        ["Vacancy rate", "3.50%", "3.09%", "8.09%"],
+        ["People per household", "2.62", "2.53", "2.51"],
+      ],
+      source: { label: "California Department of Finance, E-5 estimates, 2020-2026", href: "https://dof.ca.gov/forecasting/demographics/estimates/e-5-population-and-housing-estimates-for-cities-counties-and-the-state-2020-2026/" },
+    },
+    {
+      t: "p",
+      text: "The housing mix is the clearest difference. Mission Viejo has the highest share of detached houses at 70.1%. Aliso Viejo has the lowest at 34.7%, and its largest group is buildings of five or more units at 35.5%, with attached homes such as townhomes adding another 26.6%. San Clemente sits in the middle on detached homes (57.0%) but is the only one of the three with a meaningful share of small two-to-four-unit buildings (15.2%) and any real count of mobile homes (571). The percentages are our calculations from the state's unit counts.",
+    },
+    {
+      t: "p",
+      text: "Vacancy is the other number that stands out. San Clemente's vacancy rate is 8.09%, roughly two and a half times Mission Viejo's 3.50% and Aliso Viejo's 3.09%, and it was 8.09% in 2020 as well. If you are comparing specific streets, ask how many nearby homes are owner-occupied, rented or used part of the year.",
+    },
+    {
+      t: "p",
+      text: "New housing is slow in all three, as far as the state's series shows. Between the 2020 Census and January 2026, Mission Viejo added 402 units (1.1%) and San Clemente added 359 (1.3%). Aliso Viejo's count moved by a single unit, from 20,189 to 20,190. The pipeline is a separate question: Aliso Viejo's City lists six major project applications that total 874 units, but those are applications, not approvals. For San Clemente's own pipeline, see our guide to [what is being built in San Clemente](/blog/whats-being-built-in-san-clemente-hotels-housing-projects).",
+    },
+    {
+      t: "cta",
+      text: "Not sure which type of home fits your plans? Compare San Clemente's neighborhoods side by side.",
+      href: "/neighborhoods",
+      label: "Compare neighborhoods",
+    },
+    { t: "h2", text: "What do typical home values and rents look like?" },
+    {
+      t: "p",
+      text: "Zillow publishes free research data with a Home Value Index and an Observed Rent Index for each city. The Home Value Index is a modeled value for homes in the middle third of the market, smoothed and seasonally adjusted. It is not a sale price and will not match an MLS median. It is useful here because it applies the same method to all three cities. Zillow also revises its history, so the figures below are the numbers in its files as of December 20, 2026, and they differ slightly from the October figures in our earlier comparison.",
+    },
+    {
+      t: "table",
+      caption: "Zillow indexes, November 2026 (November 2025 in parentheses)",
+      head: ["Index", "Mission Viejo", "Aliso Viejo", "San Clemente"],
+      rows: [
+        ["All homes", "$1,194,317 ($1,161,172)", "$977,439 ($964,876)", "$1,758,502 ($1,649,726)"],
+        ["Change in a year", "+2.9%", "+1.3%", "+6.6%"],
+        ["Single-family homes", "$1,277,023 ($1,239,150)", "$1,301,267 ($1,259,310)", "$1,887,576 ($1,766,100)"],
+        ["Change in a year", "+3.1%", "+3.3%", "+6.9%"],
+        ["Condos and co-ops", "$709,239 ($707,528)", "$825,147 ($814,668)", "$1,086,158 ($1,048,487)"],
+        ["Change in a year", "+0.2%", "+1.3%", "+3.6%"],
+        ["Observed rent index", "$3,413", "$3,498", "$3,538"],
+      ],
+      source: { label: "Zillow Research public data (ZHVI and ZORI, Nov. 2026)", href: "https://files.zillowstatic.com/research/public_csvs/zhvi/City_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv" },
+    },
+    {
+      t: "p",
+      text: "San Clemente's typical value across all homes is about 47.2% above Mission Viejo's and about 79.9% above Aliso Viejo's, a difference of about $564,000 and $781,000. For single-family homes alone, San Clemente is about 47.8% above Mission Viejo and about 45.1% above Aliso Viejo, or $611,000 and $586,000. For condos, San Clemente's typical value is about 53.1% above Mission Viejo's and about 31.6% above Aliso Viejo's.",
+    },
+    {
+      t: "p",
+      text: "One result looks odd at first. Aliso Viejo's typical single-family value ($1.30 million) is slightly above Mission Viejo's ($1.28 million), yet its all-homes figure ($977,439) is about 18% below Mission Viejo's. The housing mix explains most of it: over a third of Aliso Viejo's units are in larger buildings and more than a quarter are attached, so the all-homes index leans toward condos and townhomes. Aliso Viejo's typical condo ($825,147) is about 16% above Mission Viejo's ($709,239). If you are comparing, compare like with like: houses against houses and condos against condos.",
+    },
+    {
+      t: "p",
+      text: "Rents are much closer than values. The rent index is $3,538 in San Clemente, $3,498 in Aliso Viejo and $3,413 in Mission Viejo, so San Clemente is $125 above Mission Viejo and $40 above Aliso Viejo. The rent series moves from month to month, so treat these as levels, not a trend.",
+    },
+    {
+      t: "p",
+      text: "Over a longer stretch, the October indexes show that all three cities are well above their October 2021 levels: about 37.3% higher in Mission Viejo, 34.2% in Aliso Viejo and 45.5% in San Clemente. That is a modeled index over five years, not a prediction. For what is happening to rates and timelines right now, see our [December market update](/blog/san-clemente-housing-market-december-2026-fed-rate-hike-mortgage-rates-winter-buying-selling-timeline), and do not compare these figures with the San Clemente median sale price there.",
+    },
+    { t: "h3", text: "What does the house-versus-condo gap look like?" },
+    {
+      t: "p",
+      text: "The typical single-family home is about 1.80 times the typical condo in Mission Viejo, about 1.58 times in Aliso Viejo and about 1.74 times in San Clemente. In other words, the step up from a condo to a house is smallest in Aliso Viejo. That is a data point about the markets, not a recommendation. If you are weighing a condo or townhome in any of these cities, our [condo and townhome buying guide](/blog/buying-a-san-clemente-townhome-or-condo-budget-report-lender-review-insurance-assessments) explains the budget, HOA documents and lender review.",
+    },
+    {
+      t: "cta",
+      text: "Want a value estimate that includes taxes, HOA dues and the neighborhood you are considering? Ask Alex for a side-by-side.",
+      href: "/home-value",
+      label: "Get a home value estimate",
+    },
+    { t: "h2", text: "How do master HOAs and lake fees change the picture?" },
+    {
+      t: "p",
+      text: "In both inland cities, a master association is part of daily life, and it shapes the monthly cost. San Clemente has HOAs too, but they are mostly neighborhood by neighborhood. Our [HOA guide](/blog/san-clemente-hoa-guide-documents-reserves-assessments-lender-review) lists the documents to request before you buy.",
+    },
+    {
+      t: "table",
+      caption: "Master associations named on official pages",
+      head: ["City", "Association", "What the page says"],
+      rows: [
+        ["Mission Viejo", "Lake Mission Viejo Association", "A private homeowners association. Lists a $193 semiannual assessment in 2026 and $198 in 2027, a $300 transfer fee at close of escrow and a $100 orientation fee for eligible homes joining for the first time."],
+        ["Aliso Viejo", "Aliso Viejo Community Association (AVCA)", "A master homeowners association that maintains most slopes, medians and parks and enforces CC&Rs. Funded by assessments that every member pays."],
+        ["San Clemente", "Neighborhood HOAs", "Varies by community. See our HOA, Talega and Sea Pointe guides."],
+      ],
+      source: { label: "Lake Mission Viejo Association and the City of Aliso Viejo", href: "https://www.lakemissionviejo.org/" },
+    },
+    {
+      t: "p",
+      text: "Lake Mission Viejo's own website says the association is a homeowners association with more than 25,000 properties, that membership transfers to the new owner when a home is sold, and that most but not all single-family homes and condos in the city are members. It also says not all homes in the City of Mission Viejo belong. That means the first question about a Mission Viejo address is whether it is a member, and the association's membership office can confirm. The lake is described as a man-made lake of about 125 surface acres with two swimming beaches, a marina and a picnic park. Guests must be hosted by a member, and the association lists a $5 daily guest fee.",
+    },
+    {
+      t: "p",
+      text: "Many Mission Viejo homes also belong to another neighborhood HOA, according to the association's escrow page, so the lake assessment may not be the only dues line. The association is the first layer, not the whole bill.",
+    },
+    {
+      t: "p",
+      text: "In Aliso Viejo, the City's own page says Aliso Viejo is both a city and a master-planned community, and that AVCA handles common areas such as parks, greenbelts, parkways and slopes, with the exception of Iglesia Park, which the City owns. Every member pays the same administrative assessment, and a second assessment is apportioned by each property's market value. The page gives no dollar amount, so ask for the current figure in the HOA documents.",
+    },
+    {
+      t: "p",
+      text: "What this means for a buyer is practical. Before you compare a monthly payment across cities, request the HOA budget, reserve study and any special assessment history for the specific address, as our [HOA guide](/blog/san-clemente-hoa-guide-documents-reserves-assessments-lender-review) and our [new California laws for 2027](/blog/new-california-laws-2027-san-clemente-hoa-adu-solar-landlord-insurance) post explain.",
+    },
+    { t: "h2", text: "What about Mello-Roos and property tax?" },
+    {
+      t: "p",
+      text: "California's base property tax rate is 1% of assessed value in every city, and the County Assessor says taxable value can rise by the inflation factor up to 2% a year, with 2.000% this year. A purchase resets the assessed value to the price paid. The Aliso Viejo City's tax page describes the average Orange County tax rate as approximately 1.1% of taxable value.",
+    },
+    {
+      t: "p",
+      text: "Special taxes differ by parcel. The City of Aliso Viejo says one Mello-Roos district, Community Facilities District 2005-01, affects a small number of properties, and that two other districts affect almost all properties in the city. That is a reason to treat Mello-Roos as a standard question in Aliso Viejo, not an exception. The City says you can search the latest tax bill at the County Treasurer-Tax Collector. For San Clemente, see our guides to [Mello-Roos](/blog/mello-roos-in-san-clemente-explained-how-to-find-it-what-to-ask-before-you-buy), [Talega's HOA and Mello-Roos](/blog/talega-hoa-dues-mello-roos-what-they-cover) and [property tax and insurance on a $2 million home](/blog/property-taxes-and-insurance-on-a-2-million-san-clemente-home).",
+    },
+    {
+      t: "table",
+      caption: "Orange County property tax schedule (county Treasurer-Tax Collector)",
+      head: ["Installment", "Due", "Last day without penalty", "Late penalty"],
+      rows: [
+        ["First", "November 1", "December 10", "10%"],
+        ["Second", "February 1", "April 10", "10% plus a $23 collection fee"],
+      ],
+      source: { label: "OC Treasurer-Tax Collector: important dates", href: "https://octreasurer.gov/property-tax/informationfaqs/important-dates" },
+    },
+    {
+      t: "p",
+      text: "A lake or association assessment is not a property tax. It is billed by the association, and it is separate from the county bill. Ask the seller and the title company for both: the tax bill with its line items, and the association's statement. Our [buying guide](/blog/buying-a-single-family-home-in-san-clemente) lists the documents to read before you remove contingencies.",
+    },
+    {
+      t: "cta",
+      text: "Comparing the all-in monthly cost of a home in two cities? Tell Alex your budget and he can walk through taxes, HOA dues and insurance for each address.",
+      href: "/#contact",
+      label: "Talk to Alex",
+    },
+    { t: "h2", text: "How do parks, recreation and the coast compare?" },
+    {
+      t: "p",
+      text: "San Clemente sits directly on the coast, with a municipal pier, a beach trail and the surf breaks at San Onofre State Beach just south of town. Mission Viejo and Aliso Viejo are inland, and their recreation is organized differently: through city departments, a lake association and a master association.",
+    },
+    {
+      t: "ul",
+      items: [
+        "**Aliso and Wood Canyons Wilderness Park.** OC Parks lists about 4,500 acres and more than 30 miles of official trails at 28373 Alicia Parkway in Laguna Niguel, open 7 a.m. to sunset. Parking is $3 now and rises to $5 per vehicle on January 1, 2027. Aliso Viejo's City page describes the park's year-round streams and mature oaks and sycamores.",
+        "**Mission Viejo's city facilities.** The City lists Recreation and Community Services, the Norman P. Murray Community and Senior Center, tennis and aquatics centers, a Montanoso recreation center, Oso Creek Golf, the Potocki Center for cultural arts classes and a farmers market and crafts event at North Paseo. LOS OSOS connects the Civic Core to about 200 acres of open space along Oso Creek.",
+        "**A proposed Quad City Trail.** Mission Viejo's page describes a proposed 4.5-mile trail generally following the rail corridor, with a community workshop on January 13. It is a proposal, not a built trail.",
+        "**Aliso Viejo's ranch.** The City's Aliso Viejo Ranch is an event venue with historic structures and orchards, and the Gold Coast Farm there is a working aquaponics farm with public visiting hours on several days a week.",
+        "**San Clemente.** Our [beach picker](/blog/how-to-choose-a-san-clemente-beach), [Beach Trail guide](/blog/san-clemente-beach-trail-guide), [parks guide](/blog/san-clemente-parks-guide-every-city-park-amenities-rules-how-to-reserve) and [City recreation guide](/blog/san-clemente-city-recreation-guide-swim-passes-junior-lifeguards-classes-youth-adult-sports-how-to-register) cover what the City runs.",
+      ],
+    },
+    {
+      t: "p",
+      text: "For San Clemente, winter weather affects the beaches this season; see the [winter beach guide](/blog/winter-at-the-beach-san-clemente-gray-whales-king-tides-water-safety) and the [sand and seawall guide](/blog/san-clemente-beaches-this-winter-sand-seawall-project-storm-prep-king-tides-beach-access). The question for an inland city is how you would reach the coast, and the question for a coastal city is whether you want to be near it every day.",
+    },
+    { t: "h2", text: "How do commuting and transit compare?" },
+    {
+      t: "p",
+      text: "Metrolink's station list includes Laguna Niguel/Mission Viejo, San Clemente and San Clemente Pier, and no Aliso Viejo station. The Laguna Niguel/Mission Viejo station is at 28200 Forbes Road in Laguna Niguel. Mission Viejo runs a free city shuttle that connects that station with Lake Mission Viejo, The Shops at Mission Viejo, Mission Hospital, Saddleback College, the Community Center and City Hall, from about 6:30 a.m. to 7 p.m. on weekdays, with a schedule listed from August 18, 2026 to June 5, 2027.",
+    },
+    {
+      t: "table",
+      caption: "Transit and road facts from OCTA, Metrolink and the cities",
+      head: ["Topic", "Mission Viejo", "Aliso Viejo", "San Clemente"],
+      rows: [
+        ["Metrolink station", "Laguna Niguel/Mission Viejo (in Laguna Niguel)", "None", "San Clemente and San Clemente Pier"],
+        ["OCTA routes (Nov. 8, 2026 Bus Book)", "85, 86 and 177 (85 and 177 weekdays only)", "Route 90's map labels Aliso Viejo; route 177's map does too", "1 and 91"],
+        ["Freeway work", "I-5 from SR-73 to El Toro Road: $664 million, completed in 2025", "See OCTA's freeway project pages", "I-5 County Line to Avenida Pico in environmental review"],
+      ],
+      source: { label: "OCTA Bus Book and freeway project pages", href: "https://www.octa.net/programs-projects/projects/freeway-projects/overview" },
+    },
+    {
+      t: "p",
+      text: "The Orange County Airport is at 18601 Airport Way in Santa Ana. We do not state drive times, because they change with the hour and the day. Test your own commute at your real hours for a week. Our [commuting guide](/blog/commuting-from-san-clemente-surfliner-metrolink-octa-i-5-how-to-test-your-commute) explains how and covers the San Clemente train and bus options in more detail.",
+    },
+    { t: "h2", text: "What should you check before choosing between them?" },
+    {
+      t: "ol",
+      items: [
+        "**Define the home first.** Detached, townhome or condo changes the price level far more than the city name does.",
+        "**Confirm the association.** In Mission Viejo, ask whether the address belongs to Lake Mission Viejo. In Aliso Viejo, ask for AVCA's current assessment. In San Clemente, ask which neighborhood HOA applies.",
+        "**Pull the parcel's tax bill.** Look for Mello-Roos and other special taxes. Use the County Treasurer-Tax Collector's tools.",
+        "**Request HOA documents early.** Budget, reserves, special assessments and rental rules differ by community.",
+        "**Get insurance quotes before you write an offer.** Ask about the address, not the city. See our [insurance guide](/blog/homeowners-insurance-san-clemente-buying-renewal-nonrenewal-fair-plan-escrow-timeline).",
+        "**Test the commute.** Drive or ride at your actual hours, and check the train or bus schedule if you plan to use it.",
+        "**Visit at the times you will really use the place.** Go on a weekday evening and a weekend morning, and note parking and noise.",
+        "**Ask for recent closed sales on the same street.** Use them, not an index, to set a price.",
+      ],
+    },
+    {
+      t: "p",
+      text: "Neither the numbers nor this guide can tell you where you will be happiest. They can tell you which questions to ask and which costs to price in. If you narrow it down to San Clemente, Alex can walk through the neighborhoods with you and show how each area compares on price, HOA and distance to the coast.",
+    },
+    {
+      t: "ctaCard",
+      text: "Comparing San Clemente with Mission Viejo or Aliso Viejo for a purchase? Alex can build a side-by-side shortlist with taxes, HOA dues and your commute in mind. For homes in other Orange County cities, his main site has them too.",
+    },
+  ],
+  faqs: [
+    { q: "Which of the three cities is the largest?", a: "Mission Viejo, with an estimated 90,401 residents on January 1, 2026, according to the California Department of Finance. San Clemente has 62,636 and Aliso Viejo has 49,945." },
+    { q: "Which has the most single-family homes?", a: "Mission Viejo, where 70.1% of housing units are single detached homes, compared with 57.0% in San Clemente and 34.7% in Aliso Viejo, per the state's January 2026 estimates." },
+    { q: "How do typical home values compare?", a: "In Zillow's November 2026 index for all homes, the typical value is $977,439 in Aliso Viejo, $1,194,317 in Mission Viejo and $1,758,502 in San Clemente. It is a modeled index for the middle of the market, not a sale price." },
+    { q: "How do rents compare?", a: "Zillow's observed rent index for November 2026 is $3,413 in Mission Viejo, $3,498 in Aliso Viejo and $3,538 in San Clemente, so the three are much closer on rent than on home values." },
+    { q: "Is Lake Mission Viejo open to the public?", a: "Lake Mission Viejo's own site says it is a private homeowners association and that guests must be hosted by a member. Most but not all homes in Mission Viejo are members, so confirm an address with the association." },
+    { q: "What does Lake Mission Viejo cost?", a: "The association lists a $193 semiannual assessment for 2026 and $198 for 2027, a $300 property transfer fee at close of escrow and a $100 orientation fee for eligible homes joining for the first time." },
+    { q: "Does Aliso Viejo have Mello-Roos?", a: "The City of Aliso Viejo says two Mello-Roos districts affect almost all properties in the city, and a third district affects a small number. Check the specific parcel's tax bill." },
+    { q: "Does Aliso Viejo have a train station?", a: "Metrolink's station list shows no Aliso Viejo station. The Laguna Niguel/Mission Viejo station at 28200 Forbes Road is listed, and San Clemente has two stations." },
+    { q: "When are Orange County property taxes due?", a: "The county's published schedule shows the first installment due November 1 and delinquent after December 10, and the second due February 1 and delinquent after April 10. A late installment carries a 10% penalty." },
+    { q: "Should I choose a city or a neighborhood first?", a: "Start with the home type and monthly budget, then compare neighborhoods. HOA assessments, special taxes, insurance and commute change by address more than by city." },
+  ],
+  links: [
+    { label: "California Department of Finance: E-5 population and housing estimates 2020-2026", href: "https://dof.ca.gov/forecasting/demographics/estimates/e-5-population-and-housing-estimates-for-cities-counties-and-the-state-2020-2026/" },
+    { label: "Zillow Research: public data files", href: "https://files.zillowstatic.com/research/public_csvs/zhvi/City_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv" },
+    { label: "Lake Mission Viejo Association", href: "https://www.lakemissionviejo.org/" },
+    { label: "City of Mission Viejo", href: "https://cityofmissionviejo.org/" },
+    { label: "City of Mission Viejo: MV Shuttle", href: "https://cityofmissionviejo.org/mv-shuttle" },
+    { label: "City of Aliso Viejo: role of the City and AVCA", href: "https://avcity.org/201/Role-of-City-Aliso-Viejo-Community-Assoc" },
+    { label: "City of Aliso Viejo: Mello-Roos", href: "https://avcity.org/178/Mello-Roos" },
+    { label: "City of Aliso Viejo: major projects", href: "https://avcity.org/412/Major-Projects" },
+    { label: "OC Parks: Aliso and Wood Canyons Wilderness Park", href: "https://parks.oc.gov/parks/aliso" },
+    { label: "OCTA: Bus Book effective Nov. 8, 2026", href: "https://www.octa.net/ebusbook/CompleteBusbook.pdf" },
+    { label: "OCTA: freeway projects overview", href: "https://www.octa.net/programs-projects/projects/freeway-projects/overview" },
+    { label: "Metrolink: stations and schedules", href: "https://metrolinktrains.com/" },
+    { label: "OC Treasurer-Tax Collector: property tax", href: "https://octreasurer.gov/property-tax" },
+    { label: "OC Treasurer-Tax Collector: important dates", href: "https://octreasurer.gov/property-tax/informationfaqs/important-dates" },
+    { label: "OC Assessor", href: "https://www.ocassessor.gov/" },
+    { label: "California State Parks: San Onofre State Beach", href: "https://parks.ca.gov/?page_id=647" },
+    { label: "Mission Viejo, Aliso Viejo and Lake Forest compared: Alex's guide", href: "https://www.besthomesorangecounty.com/blog/mission-viejo-lake-access-vs-aliso-viejo-lake-forest-guide/" },
+  ],
+};

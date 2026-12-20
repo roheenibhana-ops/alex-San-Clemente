@@ -33,6 +33,7 @@ export const post: Post = {
     },
     { t: "p", text: "The first thing that jumps out is the speed column. San Clemente's expected time to sell is 84 days, while Newport Beach is 197, Laguna Beach 213, and Newport Coast 223. San Juan Capistrano sits at 117 days and Dana Point at 173. A shorter time to sell generally signals strong, steady demand relative to supply, though it can also reflect a different mix of price points." },
     { t: "p", text: "For two more Orange County cities compared on the same measures, see our [San Clemente vs Costa Mesa vs Laguna Niguel guide](/blog/san-clemente-vs-costa-mesa-vs-laguna-niguel-population-housing-mix-home-values-rents-parks-commute-property-tax)." },
+    { t: "p", text: "For inland South County cities compared on the same measures, see our [Mission Viejo and Aliso Viejo comparison](/blog/san-clemente-vs-mission-viejo-vs-aliso-viejo-housing-mix-home-values-hoa-lake-assessments-mello-roos-transit)." },
     { t: "h2", text: "How to read each column" },
     { t: "p", text: "Each column describes a different side of market behavior: how long a typical listing takes to sell, how often sellers cut prices, how close sales close to asking, and how much values rose over ten years." },
     { t: "h3", text: "Expected time to sell" },
