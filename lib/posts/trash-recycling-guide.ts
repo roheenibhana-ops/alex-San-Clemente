@@ -17,7 +17,7 @@ export const post: Post = {
     "Each household gets **4 free bulky pickups a year** of up to 4 items (maximum 8 ft by 4 ft and 150 lbs), plus free pickups, four times a year, for e-waste, white goods, universal waste and hazardous waste.",
     "**Christmas trees:** the rate sheet lists collection **December 26 to January 7** at no charge. Confirm with CR&R for your street.",
     "**Street sweeping** runs in groups A to H, usually 7 a.m. to 1 p.m. (posted streets 9 a.m. to 1 p.m.). **There is no sweeping December 25, 2026 through January 1, 2027**, and it resumes **January 4, 2027**.",
-    "The County's household hazardous waste center for San Clemente is at **Prima Deshecha, 32250 Avenida La Pata, San Juan Capistrano**: free for OC residents, Tuesday to Saturday, 9 a.m. to 3 p.m.",
+    "The County's San Juan Capistrano household hazardous waste collection center is at **32250 Avenida La Pata** (the Prima Deshecha site): free for OC residents, Tuesday to Saturday, 9 a.m. to 3 p.m.",
   ],
   blocks: [
     {
@@ -50,7 +50,7 @@ export const post: Post = {
         ["Three-cart set, per month", "$29.64", "$30.97", "$31.77"],
         ["Three-cart set, per quarter", "$88.92", "$92.91", "$95.31"],
         ["Extra trash cart, per month", "$7.56", "$8.05", "$8.54"],
-        ["Second extra recycling or organics cart, per month", "$5.79", "$6.25", "$6.72"],
+        ["Second additional recycling or organics cart, per month (the first extra of each is $0)", "$5.79", "$6.25", "$6.72"],
         ["Walk-in (valet) service, per month", "$63.96", "$65.29", "$66.09"],
       ],
       source: { label: "City of San Clemente: CR&R rate sheet", href: "https://www.sanclemente.gov/DocumentCenter/View/1242" },
@@ -76,7 +76,7 @@ export const post: Post = {
     { t: "h2", text: "When can carts go out, and when do they have to come in?" },
     {
       t: "p",
-      text: "Carts may go to the curb no earlier than 5 p.m. the day before collection, and within 24 hours after pickup they must be removed and kept out of public view. That is the rule in Municipal Code section 8.28.040, as amended in 2022, and the City's FAQ repeats the 24-hour window. Older brochures print different times; the code is what is enforced.",
+      text: "Carts may go to the curb no earlier than 5 p.m. the day before collection, and within 24 hours after pickup they must be removed and kept out of public view. That is the rule in Municipal Code section 8.28.040, and the City's FAQ repeats the 24-hour window.",
     },
     {
       t: "table",
@@ -85,7 +85,7 @@ export const post: Post = {
       rows: [
         ["Earliest set-out", "5 p.m. the day before collection", "Municipal Code 8.28.040"],
         ["Latest removal", "Within 24 hours after collection", "Municipal Code 8.28.040"],
-        ["Where to store", "Behind a permanent wall or fence at least as tall as the cart, not visible from a street or alley", "Municipal Code 8.28.040"],
+        ["Where to store", "Substantially hidden from view of any street or alley, at minimum behind a permanent wall, fence or similar structure at least as tall as the cart", "Municipal Code 8.28.040"],
         ["Where to set out", "At the curb in front of the property (or the alley if you have rear alley access)", "Municipal Code 8.28.040"],
         ["Lids", "Must close completely; overfilled carts are prohibited", "Municipal Code 8.28.020"],
         ["Spacing and handles", "Wheels and handles toward the home; carts about 1 ft apart and 3 ft from cars, hydrants and trees", "CR&R and City service guide"],
@@ -102,7 +102,7 @@ export const post: Post = {
     },
     {
       t: "p",
-      text: "Section 8.28.210, effective May 1, 2023, sets the penalty ladder for violations of the container, placement and bulky-item rules: $50 for a first violation, $75 for a second and $100 for a third or later, each as an administrative citation that can be appealed under the City's process. The City may leave a warning sticker or send a warning first, or cite without one. Unauthorized containers left on public property get a notice to remove them within 24 hours, after which the City can remove them at the owner's cost.",
+      text: "Section 8.28.210, effective May 1, 2023, sets the penalty ladder for violations of the container, placement and bulky-item rules: $50 for a first violation, $75 for a second and $100 for a third or later, each as an administrative citation that can be appealed under the City's process. Under section 8.28.040 the City may leave a warning sticker or notice for a first violation, at its discretion. Unauthorized containers left on public property get a notice to remove them within 24 hours, after which the City can remove them at the owner's cost.",
     },
     {
       t: "table",
@@ -145,7 +145,7 @@ export const post: Post = {
     },
     {
       t: "p",
-      text: "The City asks residents not to put things in the recycling cart hoping they will be accepted. A greasy pizza box, a bag of mixed plastics or a toy with a battery makes the whole load harder to sort. When in doubt, the City's page and CR&R are better sources than a guess.",
+      text: "The City asks residents to avoid \"wishcycling,\" which means putting items in the recycling cart hoping they will be accepted. When in doubt, check the City's page or call CR&R.",
     },
     {
       t: "h3",
@@ -158,7 +158,7 @@ export const post: Post = {
     { t: "h2", text: "How do bulky, e-waste and white goods pickups work?" },
     {
       t: "p",
-      text: "Each household gets four free bulky pickups a year. Each pickup covers up to four items or bags, up to 8 feet long, 4 feet wide and 150 pounds per item. You schedule it with CR&R, and it happens on your regular service day. The code defines bulky items as things that normally take a crew of two or more: appliances, furniture, mattresses, rugs, water heaters and similar. Bulky items may not sit on the street or sidewalk or be visible from the street except for a scheduled collection at the authorized time.",
+      text: "Each household gets four free bulky pickups a year. Each pickup covers up to four items or bags, up to 8 feet long, 4 feet wide and 150 pounds per item. You schedule it with CR&R, and it happens on your regular service day. The code defines bulky items as things that take two or more people to handle: appliances, furniture, mattresses, rugs, water heaters and similar. Bulky items may not sit on the street or sidewalk or be visible from the street except for a scheduled collection at the authorized time.",
     },
     {
       t: "table",
@@ -175,14 +175,14 @@ export const post: Post = {
     },
     {
       t: "p",
-      text: "A fifth bulky pickup, or each item beyond four on the same trip, is $24.83. If you are moving in, the rate sheet lists a move-in special: up to ten items, with boxes and bags of packing material counted as a single pickup. That makes it worth scheduling right after you unpack rather than breaking down boxes onto the curb.",
+      text: "A fifth bulky pickup, or each item beyond four on the same trip, is $24.83. If you are moving in, the rate sheet lists a move-in special: up to ten items plus bundled boxes and bags of packing material, all counting as one bulky pickup. That makes it worth scheduling right after you unpack rather than breaking down boxes onto the curb.",
     },
     {
       t: "ul",
       items: [
         "**Book first, set out second.** Schedule the pickup with CR&R and put items out only inside the 5 p.m. the day before window.",
         "**Keep it off the street.** Putting furniture out early or leaving it after the pickup is a code violation under 8.28.021.",
-        "**Check the size.** A sectional, a king mattress set and a long dresser are three different pickups only if each fits the 8-by-4 foot and 150-pound limits.",
+        "**Check the size.** Each item must fit within 8 feet by 4 feet and 150 pounds.",
         "**Use the right category.** Electronics go to the e-waste pickup, which is separate from your four bulky pickups.",
       ],
     },
@@ -202,7 +202,7 @@ export const post: Post = {
       caption: "OC household hazardous waste center serving San Clemente",
       head: ["Detail", "What the County lists"],
       rows: [
-        ["Location", "Prima Deshecha Landfill, 32250 Avenida La Pata, San Juan Capistrano 92675"],
+        ["Location", "San Juan Capistrano Collection Center, 32250 Avenida La Pata, San Juan Capistrano 92675 (Prima Deshecha site)"],
         ["Days and hours", "Tuesday to Saturday, 9 a.m. to 3 p.m.; closed on major holidays and rainy days"],
         ["Cost", "Free, for Orange County residents only; proof of residency may be requested"],
         ["Limit", "15 gallons (125 lbs) per vehicle per trip; containers over 5 gallons are not accepted"],
@@ -223,7 +223,7 @@ export const post: Post = {
     { t: "h2", text: "When are Christmas trees collected, and what happens over the holidays?" },
     {
       t: "p",
-      text: "The CR&R rate sheet lists Christmas tree collection from December 26 to January 7 at no charge. Collection dates have varied from year to year in the past, so call CR&R at 877-728-0446 to confirm how to set the tree out on your street. A tree is not a bulky pickup and should not use up one of your four.",
+      text: "The CR&R rate sheet lists Christmas tree collection from December 26 to January 7 at no charge. Call CR&R at 877-728-0446 to confirm how to set the tree out on your street. A tree is not a bulky pickup and should not use up one of your four.",
     },
     {
       t: "p",
@@ -235,7 +235,6 @@ export const post: Post = {
       head: ["Date", "What to know"],
       rows: [
         ["December 25, 2026 to January 1, 2027", "No street sweeping"],
-        ["December 24, 2026 to January 3, 2027", "City Hall is closed"],
         ["December 26 to January 7", "Christmas tree collection window per the CR&R rate sheet"],
         ["January 4, 2027", "Street sweeping resumes"],
       ],
@@ -268,7 +267,7 @@ export const post: Post = {
     },
     {
       t: "p",
-      text: "To find your own street, use the City's Find My Schedule map or its street-by-street master schedule. The City also offers subscribable calendars with courtesy notifications, which is the easiest way to avoid a ticket. Some posted streets split by side of street, with one side on the second and fourth Wednesday and the other on the Thursday, so check the sign on your block, not just the group letter.",
+      text: "To find your own street, use the City's Find My Schedule map or its street-by-street master schedule. The City also offers subscribable calendars with courtesy notifications, which is the easiest way to avoid a ticket. Group G is swept on the second and fourth Wednesday and Thursday, so check the sign on your block as well as the group letter.",
     },
     {
       t: "ul",
@@ -317,7 +316,7 @@ export const post: Post = {
         ["Debris on private property", "Code Compliance, 949-366-4705"],
         ["Street sweeping ticket questions", "Utility Billing, 949-361-8315"],
         ["Street maintenance", "949-361-8317"],
-        ["Household hazardous waste center and landfill", "OC Waste & Recycling, 949-728-3040 (landfill)"],
+        ["Prima Deshecha Landfill", "OC Waste & Recycling, 949-728-3040"],
         ["Used motor oil, medications and sharps guidance", "City guideline sheets on the Trash and Recycling page"],
       ],
       source: { label: "City of San Clemente: Trash and Recycling", href: "https://www.sanclemente.gov/275/Trash-Recycling" },
@@ -331,7 +330,7 @@ export const post: Post = {
         "Pick a storage spot for three carts behind a wall or fence, away from the street and alley.",
         "Set a recurring reminder: carts out after 5 p.m. the night before, carts back within 24 hours.",
         "Pick up a free kitchen pail at City Hall and start the organics cart on day one.",
-        "Book your move-in bulky pickup (up to ten items, with packing material as one pickup) rather than stacking boxes on the curb.",
+        "Book your move-in bulky pickup (up to ten items plus bundled packing material as one pickup) rather than stacking boxes on the curb.",
         "Save the hazardous waste pickup and the Prima Deshecha hours for the first paint or battery cleanout.",
         "If you live in an HOA, read the rules for carts, dumpsters and private street sweeping.",
       ],
@@ -347,7 +346,7 @@ export const post: Post = {
   ],
   faqs: [
     { q: "What day is my trash pickup, and how do I find it?", a: "Call CR&R at 877-728-0446 or use CR&R's online scheduling for San Clemente. The City directs service questions, start and stop requests and missed pickup reports to CR&R." },
-    { q: "When can I put my carts out, and when do they have to come in?", a: "Under Municipal Code 8.28.040, carts may go out no earlier than 5 p.m. the day before collection. Within 24 hours after pickup, carts must be removed and kept behind a wall or fence, out of view from any street or alley." },
+    { q: "When can I put my carts out, and when do they have to come in?", a: "Under Municipal Code 8.28.040, carts may go out no earlier than 5 p.m. the day before collection. Within 24 hours after pickup, carts must be removed and kept substantially hidden from view behind a wall or fence." },
     { q: "How much is the fine for leaving carts out?", a: "Municipal Code 8.28.210 lists $50 for a first violation, $75 for a second and $100 for a third or later, per violation. The City can leave a warning first or cite without one." },
     { q: "How many free bulky pickups do I get?", a: "Four per year, each covering up to four items or bags, up to 8 feet by 4 feet and 150 pounds per item. A fifth pickup or each item beyond four is $24.83. E-waste, white goods, universal waste and hazardous waste each have their own free pickups four times a year." },
     { q: "Where do paint, batteries and electronics go?", a: "Use CR&R's free door-to-door pickups (call 877-728-0446) or take them to the County's household hazardous waste center at Prima Deshecha, 32250 Avenida La Pata, San Juan Capistrano, open Tuesday to Saturday, 9 a.m. to 3 p.m. It is free for OC residents, with a 15 gallon limit per trip." },

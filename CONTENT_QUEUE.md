@@ -16,7 +16,7 @@ LIFESTYLE
 
 ## RESIDENT HOW-TO GUIDES (Roheeni approved Dec 21, 2026: use these for lifestyle slots when event topics cannot reach 2,500 sourced words)
 Built from City of San Clemente, county and state pages (read in full, official sources only). Take the first unfinished row for each Monday and Wednesday lifestyle slot; each must link a neighborhood or buying page and a related lifestyle guide.
-1. Trash, recycling, bulky items, hazardous waste, Christmas trees and street sweeping (research: scratchpad trash-facts.md, Dec 21)
+1. DONE Dec 21: Trash, recycling, bulky items, hazardous waste, Christmas trees and street sweeping (research: scratchpad trash-facts.md, Dec 21)
 2. New to San Clemente: utilities, parking permits, pet licenses, library, voting, alerts and getting around (research: newres-facts.md, Dec 21)
 3. Permits and rules at home: fences, trees and street trees, construction hours, noise, yard sales, short-term rentals, garage conversions (City Municipal Code and Planning pages)
 4. Parking in San Clemente: residential permit districts, beach and downtown parking, overnight rules, RVs and boats, ticket appeals
@@ -56,6 +56,7 @@ Built from City of San Clemente, county and state pages (read in full, official 
 - Last days of the month: new market update post and refresh per `MAINTENANCE.md` (this counts as the real estate post that day).
 
 ## Log (done)
+- 2026-12-21 LIFESTYLE (resident how-to #1): trash, recycling, bulky pickup, hazardous waste, Christmas trees and street sweeping (san-clemente-trash-recycling-bulky-pickup-hazardous-waste-christmas-trees-street-sweeping-guide). CR&R July 2026 rate sheet, Municipal Code 8.28, OC HHW and landfill pages. Independent fact-check applied.
 - 2026-10-21 Sea Summit tracts; Talega HOA and Mello-Roos; Shorecliffs beach club; Sea Pointe Estates
 - 2026-10-22 Halloween events; Christmas lights and holiday events; Forster Ranch tracts; Thanksgiving
 - 2026-10-25 LIFESTYLE: The 2028 Olympics at Lower Trestles (san-clemente-2028-olympics-lower-trestles-surfing). Photos from Roheeni placed (hero surfer on wave, inline dusk surf lines; locations unlabeled so alt text is neutral). Unconfirmed in post: contingency days, spectator cap, shuttles/parking, ticket status for surfing, STR relaxation, hotel completion. Next: real estate "What is being built in San Clemente" (priority 0).
