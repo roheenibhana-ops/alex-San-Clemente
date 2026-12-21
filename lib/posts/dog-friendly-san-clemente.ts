@@ -48,6 +48,7 @@ export const post: Post = {
     { t: "cta", text: "Want to live near the trail or the dog park? See how the neighborhoods compare.", href: "/neighborhoods", label: "Compare neighborhoods" },
 
     { t: "p", text: "For the City's other programs, from pools to sports leagues, see our [City recreation guide](/blog/san-clemente-city-recreation-guide-swim-passes-junior-lifeguards-classes-youth-adult-sports-how-to-register)." },
+    { t: "p", text: "Bagging and bin rules are part of the City's cart rules; see our [trash, recycling and sweeping guide](/blog/san-clemente-trash-recycling-bulky-pickup-hazardous-waste-christmas-trees-street-sweeping-guide) for what goes in each cart." },
     { t: "h2", text: "Where is the San Clemente dog park, and what are its rules?" },
     { t: "p", text: "The City's off-leash park is the **Baron Von Willard Dog Park at 301 Avenida La Pata**, listed on the City's [facility page](https://www.sanclemente.gov/Facilities/Facility/Details/Baron-Von-Willard-Dog-Park-33). It is open from 6 a.m. to sunset every day and is closed Tuesdays until 1 p.m. for maintenance. The page adds that it may close at other times, especially during and after rain. The only amenity the City lists is a drinking fountain. The phone number on the page, 949-361-8264, is the City's recreation line." },
     { t: "p", text: "The rules posted on the City page are worth reading before your first visit, because they are stricter than many people assume." },
