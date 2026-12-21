@@ -14,6 +14,19 @@ LIFESTYLE
 - P5 (Wed Dec 9 writer): Coastal Commission approval of the sand and seawall project (about 690,000 cubic yards reported Nov 5) and the Measure M outcome: use the Commission staff report and OCTA pages; sand volumes differ across sources, so cite the staff report.
 - Update-only items (no new post): commuting guide (Metrolink $20M state grant, king tide track damage), Olympics post (spectator numbers, access road flooding), December guide (Dec 6 and 11 Casa events already covered).
 
+## RESIDENT HOW-TO GUIDES (Roheeni approved Dec 21, 2026: use these for lifestyle slots when event topics cannot reach 2,500 sourced words)
+Built from City of San Clemente, county and state pages (read in full, official sources only). Take the first unfinished row for each Monday and Wednesday lifestyle slot; each must link a neighborhood or buying page and a related lifestyle guide.
+1. Trash, recycling, bulky items, hazardous waste, Christmas trees and street sweeping (research: scratchpad trash-facts.md, Dec 21)
+2. New to San Clemente: utilities, parking permits, pet licenses, library, voting, alerts and getting around (research: newres-facts.md, Dec 21)
+3. Permits and rules at home: fences, trees and street trees, construction hours, noise, yard sales, short-term rentals, garage conversions (City Municipal Code and Planning pages)
+4. Parking in San Clemente: residential permit districts, beach and downtown parking, overnight rules, RVs and boats, ticket appeals
+5. Animals and wildlife: dog and cat licensing, coyotes, rattlesnakes, bees, feeding rules, OC Animal Care
+6. Emergency preparedness: alerts, evacuation zones, earthquake, wildfire, tsunami, storm and flood readiness (City, County, Cal OES, FEMA)
+7. Getting involved: City Council meetings, commissions, public comment, volunteering, Police and Fire programs (no safety claims), Community Emergency Response Team
+8. Building and remodeling basics: when a permit is needed, plan check timeline, contractor license check (CSLB), solar and ADU permit links
+9. Water and sewer bills, rates, drought rules, rebates (City and MWDOC / Moulton Niguel or San Clemente utilities pages)
+10. Voting and elections in San Clemente: registration, vote centers, ballot drop boxes, Registrar of Voters dates
+
 ## Lifestyle queue
 4. Zov's San Clemente: what to know (Avenida Del Mar)
 5. Black Friday and Small Business Saturday downtown San Clemente
