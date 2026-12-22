@@ -73,6 +73,7 @@ export const post: Post = {
       href: "/neighborhoods",
       label: "Compare neighborhoods",
     },
+    { t: "p", text: "For the coastal cities, see our comparison with [Newport Beach, Laguna Beach and Dana Point](/blog/san-clemente-vs-newport-beach-vs-laguna-beach-vs-dana-point-housing-mix-home-values-rents-beaches-parking-short-term-rentals-coastal-rules)." },
     { t: "h2", text: "What do typical home values and rents look like?" },
     {
       t: "p",

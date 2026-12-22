@@ -38,6 +38,7 @@ export const post: Post = {
     },
     { t: "ctaCard", text: "Want a home near your favorite beach? Browse current listings and compare neighborhoods." },
     { t: "p", text: "Parking and access are changing this winter and next year; see our [sand project and beach access guide](/blog/san-clemente-beaches-this-winter-sand-seawall-project-storm-prep-king-tides-beach-access)." },
+    { t: "p", text: "For how beach parking and fees compare in Dana Point, Laguna Beach and Newport Beach, see our [coastal cities comparison](/blog/san-clemente-vs-newport-beach-vs-laguna-beach-vs-dana-point-housing-mix-home-values-rents-beaches-parking-short-term-rentals-coastal-rules)." },
     { t: "h2", text: "Beach by beach" },
     { t: "img", src: "/images/blog/beach-pier-aerial.jpg", alt: "Aerial view of the San Clemente Pier, beach and shoreline" },
     { t: "p", text: "Each beach has its own personality, from North Beach as a train-friendly start and the pier for sunset to T-Street for surf, Calafia for room, the state beach for camping, and Trestles for a mile-plus walk." },

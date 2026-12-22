@@ -85,6 +85,10 @@ export const images: Record<string, Img> = {
     src: "/images/neighborhoods/hub-sunset-coast.jpg",
     alt: "Sunset over the Pacific Ocean beside oceanfront buildings with red tile roofs and palm trees in San Clemente",
   },
+  "post:san-clemente-vs-newport-beach-vs-laguna-beach-vs-dana-point-housing-mix-home-values-rents-beaches-parking-short-term-rentals-coastal-rules": {
+    src: "/images/blog/san-clemente-vs-newport-beach-vs-laguna-beach-vs-dana-point-housing-mix-home-values-rents-beaches-parking-short-term-rentals-coastal-rules.jpg",
+    alt: "Aerial view of coastal homes and a cul-de-sac with the ocean beyond",
+  },
   "post:san-clemente-trash-recycling-bulky-pickup-hazardous-waste-christmas-trees-street-sweeping-guide": {
     src: "/images/blog/san-clemente-trash-recycling-bulky-pickup-hazardous-waste-christmas-trees-street-sweeping-guide.jpg",
     alt: "Aerial view of a residential street with homes, palm trees, driveways and the ocean at sunset",

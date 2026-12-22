@@ -73,6 +73,7 @@ export const post: Post = {
       label: "Compare neighborhoods",
     },
     { t: "p", text: "For another South County comparison, see our [San Clemente vs Mission Viejo vs Aliso Viejo guide](/blog/san-clemente-vs-mission-viejo-vs-aliso-viejo-housing-mix-home-values-hoa-lake-assessments-mello-roos-transit)." },
+    { t: "p", text: "Looking at the coast instead? See our comparison with [Newport Beach, Laguna Beach and Dana Point](/blog/san-clemente-vs-newport-beach-vs-laguna-beach-vs-dana-point-housing-mix-home-values-rents-beaches-parking-short-term-rentals-coastal-rules)." },
     { t: "h2", text: "What do typical home values and rents look like?" },
     {
       t: "p",
