@@ -15,7 +15,7 @@ export const post: Post = {
     "**Water and sewer:** start service by phone with the City's Utility Billing office at **949-361-8315** and give about **2 business days' notice**. The City lists a **$40 establishment fee** and a **$120 residential deposit**, which can be waived with 12 months of good payment history.",
     "**Trash:** call CR&R at **877-728-0446**. The July 2026 rate sheet lists a **$26.69 account set-up fee** and **$29.64 to $31.77 a month** for the three-cart set. Organics service is required.",
     "**Electric and gas:** SDG&E and SoCalGas both start service online. SDG&E's outage line is **800-411-7343** and SoCalGas's gas-leak line is **877-238-0092**.",
-    "**Deadlines:** tell the DMV your new address within **10 days**, license a dog within **30 days** of moving in, and re-register to vote when you move, at least **15 days before an election**.",
+    "**Deadlines:** tell the DMV your new address within **10 days**, license a dog within **30 days**, and re-register to vote when you move, at least **15 days before an election**.",
     "**Parking:** the annual beach meter permit is **$50 for San Clemente residents** and **$100 for non-residents**. The Avenida Montalvo and Avenida Lobeiro permit is **$10** a year.",
     "**City Council** meets on the **first and third Tuesdays** at 5:30 p.m. in the Council Chambers at 910 Calle Negocio, and you can sign up for AlertOC emergency alerts at alertoc.gov.",
   ],
@@ -27,7 +27,7 @@ export const post: Post = {
     },
     {
       t: "p",
-      text: "The day you get the keys is the easy part. The following weeks are when you find out that water is set up by phone, that your dog has a 30-day deadline, that the beach meter permit is online only and that the City has four different phone lines for four kinds of problems. This guide collects those details from the City of San Clemente's own pages (start with its [Utility Billing page](https://www.sanclemente.gov/230/Utility-Billing) and [Parking Permits page](https://www.sanclemente.gov/224/Parking-Permits)) and the agencies that handle the rest, read in December 2026.",
+      text: "The day you get the keys is the easy part. The following weeks are when you find out that water is set up by phone, that your dog has a 30-day deadline, that the beach meter permit is online only and that the City has three 24-hour hotlines for three kinds of problems. This guide collects those details from the City of San Clemente's own pages (start with its [Utility Billing page](https://www.sanclemente.gov/230/Utility-Billing) and [Parking Permits page](https://www.sanclemente.gov/224/Parking-Permits)) and the agencies that handle the rest, read in December 2026.",
     },
     {
       t: "p",
@@ -36,7 +36,7 @@ export const post: Post = {
     { t: "h2", text: "What do you need to do in your first 30 days?" },
     {
       t: "p",
-      text: "Start with the items that have a deadline or a lead time. Water needs about two business days of notice, the DMV wants your new address within 10 days, and a dog license is due within 30 days of moving in. Everything else can follow.",
+      text: "Start with the items that have a deadline or a lead time. Water needs about two business days of notice, the DMV wants your new address within 10 days, and a dog license is due within 30 days. Everything else can follow.",
     },
     {
       t: "table",
@@ -62,7 +62,7 @@ export const post: Post = {
     { t: "h2", text: "How do you start water and sewer service?" },
     {
       t: "p",
-      text: "Call the City's Utility Billing office to start water and sewer service; it cannot be set up online. San Clemente provides these services itself, so your bill comes from the City. Call 949-361-8315 and choose option 4, give your start date and tell them you want service at the new address. The City recommends giving about two business days of notice.",
+      text: "Call the City's Utility Billing office to start water and sewer service; the City sets it up by phone. San Clemente provides these services itself, so your bill comes from the City. Call 949-361-8315 and choose option 4, give your start date and tell them you want service at the new address. The City recommends giving about two business days of notice.",
     },
     {
       t: "table",
@@ -82,7 +82,7 @@ export const post: Post = {
     },
     {
       t: "p",
-      text: "The City lists two different office-hours schedules on its pages, so check the current hours before you visit in person. If you are coming from another city, ask your previous utility for a reference letter showing your payment history before you move; that is how you ask the City to waive the $120 deposit.",
+      text: "Check the current Utility Billing hours before you visit in person. If you are coming from another city, ask your previous utility for a reference letter showing your payment history before you move; that is how you ask the City to waive the $120 deposit.",
     },
     { t: "h2", text: "How do you start trash, recycling and organics service?" },
     {
@@ -124,7 +124,7 @@ export const post: Post = {
       rows: [
         ["Annual metered beach permit", "$50 for San Clemente residents, $100 for non-residents; valid 12 months; online only"],
         ["What the beach permit covers", "City meters at North Beach, Linda Lane, the Pier Bowl and T-Street; not the State lots at Calafia and Trestles"],
-        ["Avenida Montalvo and Avenida Lobeiro preferential permit", "$10, valid for one calendar year; online only; requires proof of residency; comes with a guest permit"],
+        ["Avenida Montalvo and Avenida Lobeiro preferential permit", "$10, valid for one calendar year; online only; requires proof of residency; residents can request a short-term guest permit"],
         ["Other preferential zones", "Santa Margarita, Lucia, Carmelo, De La Paz and Broadmoor/Pacifica have permits; check the City page for your zone"],
         ["Meters", "$1.50 an hour, 9 a.m. to 10 p.m.; no grace period"],
         ["Metrolink commuter spaces", "$1 a day on weekdays; arrive between 4 a.m. and 9 a.m."],
@@ -144,7 +144,7 @@ export const post: Post = {
     { t: "h2", text: "How do you license a dog, and where is the shelter?" },
     {
       t: "p",
-      text: "Dogs four months or older need a license, and the City asks you to license a new dog within 30 days of moving in. San Clemente's Animal Services are provided through the San Clemente-Dana Point Animal Services (CASA) program, and the City's Licensing page lists the steps.",
+      text: "Dogs four months or older need a license, and the City asks you to license a new dog within 30 days. San Clemente's Animal Services are provided through the San Clemente-Dana Point Animal Services (CASA) program, and the City's Licensing page lists the steps.",
     },
     {
       t: "table",
@@ -155,7 +155,7 @@ export const post: Post = {
         ["Deadline", "Within 30 days of moving in for a first license"],
         ["Cost", "$40 a year, tied to the rabies vaccine expiration"],
         ["Late fee", "$15 late renewal fee, rising to $20 after 180 days"],
-        ["What to bring", "A rabies certificate signed by a veterinarian (an invoice is not accepted) and a spay or neuter certificate if the pet was altered"],
+        ["What to bring", "A rabies certificate signed by a veterinarian if the vaccination has expired (an invoice is not accepted) and a spay or neuter certificate if the pet was altered"],
         ["Shelter", "221 Avenida Fabricante; 949-492-1617; Tuesday to Sunday, 10 a.m. to 4 p.m.; closed Mondays and holidays"],
         ["After hours", "OC Sheriff dispatch, 949-770-6011"],
       ],
@@ -227,7 +227,7 @@ export const post: Post = {
     { t: "h2", text: "How do you get emergency alerts and prepare?" },
     {
       t: "p",
-      text: "Register a cell number or email at alertoc.gov to receive AlertOC notifications, as the City's Emergency Planning page recommends. That page also covers the basics: make a family plan and a kit, know whether your home is in the tsunami zone, learn the wildfire evacuation routes and know that the City tests its siren system. Free self-fill sandbags are available at Steed Park (limit 25), and the City offers Community Emergency Response Team (CERT) training. In an emergency, the page lists radio stations KWVE 107.9 FM and KOGO 600 AM.",
+      text: "Register a cell number or email at alertoc.gov to receive AlertOC notifications, as the City's Emergency Planning page recommends. That page also covers the basics: make a family plan and a kit, know whether your home is in the tsunami zone, find your evacuation zone through the OC Sheriff lookup and the OCFA Ready! Set! Go! program that the City's page links to, and know that the City tests its siren system. Free self-fill sandbags are available at Steed Park (limit 25), and the City offers Community Emergency Response Team (CERT) training. In an emergency, the page lists radio stations KWVE 107.9 FM and KOGO 600 AM.",
     },
     {
       t: "p",
@@ -241,11 +241,11 @@ export const post: Post = {
     {
       t: "ul",
       items: [
-        "**Is the home on City water and sewer, or does the HOA bill them?** If the HOA covers some utilities, you may not need to call Utility Billing for those, and the deposit and establishment fee would not apply to you.",
+        "**Is the home on City water and sewer, or does the HOA bill them?** Knowing which utilities the HOA bills tells you which accounts you need to open yourself.",
         "**What trash cart size and pickup day are set up?** CR&R sets the monthly price by trash cart size, from $29.64 to $31.77 a month, so ask which size is already at the address and whether you can change it.",
-        "**Are the carts supposed to be stored out of view, and where?** The City's cart rules call for carts to be removed and hidden after pickup, and an HOA can add its own rules on top.",
+        "**Where are the carts stored between pickups?** Ask the HOA or landlord, since a community can add its own rules.",
         "**Which street sweeping group is the street in?** The City publishes a schedule and some streets carry sweeping-day signs, so you want to know before your first parked-car morning.",
-        "**Is the address in a preferential parking zone?** The Avenida Montalvo and Avenida Lobeiro zone, for example, has a $10 annual permit that requires proof of residency, and the permit comes with a guest permit.",
+        "**Is the address in a preferential parking zone?** The Avenida Montalvo and Avenida Lobeiro zone, for example, has a $10 annual permit that requires proof of residency, and residents can request a short-term guest permit.",
         "**Does the HOA limit pets, rentals or exterior changes?** The City's dog license is separate from any HOA pet rule, and you may need to satisfy both.",
         "**Are there any assessments or special taxes on the parcel?** Our [Mello-Roos guide](/blog/mello-roos-in-san-clemente-explained-how-to-find-it-what-to-ask-before-you-buy) explains how to look them up.",
         "**What are the electric and gas arrangements?** Confirm that SDG&E and SoCalGas accounts transfer or start on your move-in date, so you are not billed for the previous occupant's usage or left without service.",
@@ -284,8 +284,8 @@ export const post: Post = {
     { q: "How do I start trash service, and where do I get a kitchen pail?", a: "Call CR&R at 877-728-0446. The July 2026 rate sheet lists a $26.69 account set-up fee. The City gives out free kitchen pails at City Hall, 910 Calle Negocio. Organics collection is required for single-family and multifamily properties." },
     { q: "Who provides electricity and gas?", a: "SDG&E provides electricity and SoCalGas provides gas. Both start service online. The City's page lists 800-411-7343 for SDG&E outages and 877-238-0092 for SoCalGas gas leaks." },
     { q: "How much is the beach parking permit?", a: "The annual metered beach permit is $50 for San Clemente residents and $100 for non-residents, valid for 12 months and available online only. It covers City meters at North Beach, Linda Lane, the Pier Bowl and T-Street, but not the State lots at Calafia and Trestles." },
-    { q: "How do I get a permit for Avenida Montalvo or Avenida Lobeiro?", a: "Apply online through the City. The permit costs $10, is valid for one calendar year, requires proof of residency and comes with a guest permit." },
-    { q: "How soon must I license my dog?", a: "Dogs 4 months or older need a license, and the City asks you to license a new dog within 30 days of moving in. The license costs $40 a year and requires a rabies certificate signed by a veterinarian." },
+    { q: "How do I get a permit for Avenida Montalvo or Avenida Lobeiro?", a: "Apply online through the City. The permit costs $10, is valid for one calendar year, requires proof of residency, and residents can request a short-term guest permit." },
+    { q: "How soon must I license my dog?", a: "Dogs 4 months or older need a license, and the City asks you to license a new dog within 30 days. The license costs $40 a year and needs a veterinarian-signed rabies certificate if the vaccination has expired." },
     { q: "What are the animal shelter hours?", a: "The shelter at 221 Avenida Fabricante (949-492-1617) is open Tuesday to Sunday, 10 a.m. to 4 p.m., and closed Mondays and holidays. After hours, call OC Sheriff dispatch at 949-770-6011." },
     { q: "How soon must I update my address with the DMV?", a: "Within 10 days. The change is free, and you can file it online in MyDMV, by mail or at any DMV office." },
     { q: "Do I need to re-register to vote after moving?", a: "Yes. The Orange County Registrar of Voters says to re-register when you move, whether within the county or from outside it. Register at least 15 days before an election, or use conditional registration in the last 14 days." },
