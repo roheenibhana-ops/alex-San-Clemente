@@ -152,7 +152,7 @@ export const post: Post = {
       head: ["Item", "What the City lists"],
       rows: [
         ["Who needs a license", "Dogs 4 months or older; cat licenses are voluntary"],
-        ["Deadline", "Within 30 days of moving in for a first license"],
+        ["Deadline", "Within 30 days for a first license"],
         ["Cost", "$40 a year, tied to the rabies vaccine expiration"],
         ["Late fee", "$15 late renewal fee, rising to $20 after 180 days"],
         ["What to bring", "A rabies certificate signed by a veterinarian if the vaccination has expired (an invoice is not accepted) and a spay or neuter certificate if the pet was altered"],
