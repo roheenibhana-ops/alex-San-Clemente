@@ -75,6 +75,7 @@ export const post: Post = {
       href: "/neighborhoods",
       label: "Compare neighborhoods",
     },
+    { t: "p", text: "For the rest of your move-in to-do list, from water to the DMV, see our [new-resident checklist](/blog/new-to-san-clemente-first-30-days-water-trash-electric-gas-parking-permits-dog-license-dmv-voting-library-city-council-alerts)." },
     { t: "h2", text: "How much does recreation swim cost?" },
     {
       t: "p",

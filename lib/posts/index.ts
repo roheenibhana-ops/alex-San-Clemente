@@ -42,6 +42,7 @@ import { post as seaPointe } from "./sea-pointe-estates";
 import { post as peerCities } from "./peer-cities";
 import { post as trashGuide } from "./trash-recycling-guide";
 import { post as vsNlb } from "./vs-newport-laguna-beach-dana-point";
+import { post as newRes } from "./new-resident-checklist";
 import { post as moving } from "./moving";
 import { post as buying } from "./buying";
 import { post as pierBowlVsTalega } from "./pier-bowl-vs-talega";
@@ -52,7 +53,7 @@ import type { Post } from "./types";
 export type { Post, Block } from "./types";
 
 // Newest first. Posts share dates, so array order breaks ties: add new posts at the front.
-export const posts: Post[] = [vsNlb, trashGuide, vsMv, vsCm, cityRec, marketDecember, sandStorm, insuranceRenewal, newLaws2027, condoGuide, historyWalk, remodelRental, sunsetGuide, marketNovember, decemberGuide, solarGuide, casaGuide, hoaGuide, pierGuide, prop19, winterBeach, commutingGuide, parksGuide, melloRoos, dogFriendly, coastalChecks, selling, newRestaurants, adu, miramar, propertyTaxes, veterans, whatsBuilt, olympics, thanksgiving, christmas, forsterTracts, halloween, seaPointe, shorecliffsClub, talegaHoa, seaSummitTracts, marketUpdate, peerCities, moving, buying, pierBowlVsTalega, beachTrail, pickABeach];
+export const posts: Post[] = [newRes, vsNlb, trashGuide, vsMv, vsCm, cityRec, marketDecember, sandStorm, insuranceRenewal, newLaws2027, condoGuide, historyWalk, remodelRental, sunsetGuide, marketNovember, decemberGuide, solarGuide, casaGuide, hoaGuide, pierGuide, prop19, winterBeach, commutingGuide, parksGuide, melloRoos, dogFriendly, coastalChecks, selling, newRestaurants, adu, miramar, propertyTaxes, veterans, whatsBuilt, olympics, thanksgiving, christmas, forsterTracts, halloween, seaPointe, shorecliffsClub, talegaHoa, seaSummitTracts, marketUpdate, peerCities, moving, buying, pierBowlVsTalega, beachTrail, pickABeach];
 
 export function getPost(slug: string) {
   return posts.find((p) => p.slug === slug);

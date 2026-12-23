@@ -73,6 +73,7 @@ export const post: Post = {
       href: "/neighborhoods",
       label: "Compare neighborhoods",
     },
+    { t: "p", text: "For the other set-up steps, from water to parking permits, see our [new-resident checklist](/blog/new-to-san-clemente-first-30-days-water-trash-electric-gas-parking-permits-dog-license-dmv-voting-library-city-council-alerts)." },
     { t: "h2", text: "When can carts go out, and when do they have to come in?" },
     {
       t: "p",
