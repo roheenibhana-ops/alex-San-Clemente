@@ -5,7 +5,7 @@ export const post: Post = {
   title: "New to San Clemente: Your First 30 Days, from Water and Trash to Parking Permits, Dog Licenses, DMV, Voting, the Library and Alerts",
   metaTitle: "New to San Clemente: First 30 Days Checklist for Residents",
   description:
-    "How to start water, trash, power and gas, get parking permits, license a dog, update the DMV and voter rolls, get a library card and sign up for alerts, with City phone numbers and fees.",
+    "Start water, trash, power and gas, get parking permits, license a dog, update the DMV and voter rolls and sign up for alerts, with City phone numbers.",
   date: "2026-12-23",
   category: "Lifestyle",
   tags: ["moving", "buying", "recreation", "downtown-pier-bowl", "talega", "forster-ranch", "sea-summit", "shorecliffs"],

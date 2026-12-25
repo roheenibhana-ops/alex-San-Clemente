@@ -5,7 +5,7 @@ export const post: Post = {
   title: "San Clemente vs Newport Beach vs Laguna Beach vs Dana Point: Housing Mix, Home Values, Rents, Beaches, Short-Term Rentals and Coastal Rules",
   metaTitle: "San Clemente vs Newport, Laguna and Dana Point: By the Numbers",
   description:
-    "Four Orange County coastal cities on the same measures: state housing data, Zillow value and rent indexes, beaches and parking, transit, short-term rental rules and coastal programs.",
+    "Four coastal Orange County cities on the same measures: state housing data, Zillow indexes, beaches and parking, transit, rental rules and coastal programs.",
   date: "2026-12-22",
   category: "Real Estate",
   tags: ["comparison", "buying", "market", "beaches", "moving", "shorecliffs", "downtown-pier-bowl"],
@@ -116,7 +116,7 @@ export const post: Post = {
         ["Laguna Coast Wilderness Park (OC Parks)", "7,000 acres and 40 miles of trails; parking $3 a day now and $5 per vehicle from January 1, 2027; no dogs"],
         ["Upper Newport Bay (OC Parks)", "About 1,000 acres of open space combined; open 7 a.m. to sunset; leashed dogs permitted"],
       ],
-      source: { label: "California State Parks, OC Parks and the City of Newport Beach beach information page", href: "https://www.newportbeachca.gov/how-do-i-/find/beach-information" },
+      source: { label: "California State Parks: Crystal Cove State Park", href: "https://www.parks.ca.gov/?page_id=644" },
     },
     {
       t: "p",
@@ -288,10 +288,6 @@ export const post: Post = {
   links: [
     { label: "California Department of Finance: E-5 population and housing estimates 2020-2026", href: "https://dof.ca.gov/forecasting/demographics/estimates/e-5-population-and-housing-estimates-for-cities-counties-and-the-state-2020-2026/" },
     { label: "Zillow Research: public data files", href: "https://files.zillowstatic.com/research/public_csvs/zhvi/City_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv" },
-    { label: "City of Newport Beach: beach information", href: "https://www.newportbeachca.gov/how-do-i-/find/beach-information" },
-    { label: "City of Newport Beach: city parking lots and metered parking", href: "https://www.newportbeachca.gov/i-am-a/visitor/parking/city-parking-lots-and-metered-parking" },
-    { label: "City of Newport Beach: short-term lodging rules", href: "https://www.newportbeachca.gov/government/departments/finance/revenue-division/short-term-rentals/remember-these-rules" },
-    { label: "City of Newport Beach: Local Coastal Program FAQ", href: "https://www.newportbeachca.gov/government/departments/community-development-/planning-division/local-coastal-program-launch-page/faq" },
     { label: "City of San Clemente: Short-Term Lodging Units", href: "https://www.sanclemente.gov/288/Short-Term-Lodging-Units-STLU" },
     { label: "City of San Clemente: Coastal Planning", href: "https://www.sanclemente.gov/295/Coastal-Planning" },
     { label: "California State Parks: Crystal Cove State Park", href: "https://www.parks.ca.gov/?page_id=644" },
@@ -301,7 +297,6 @@ export const post: Post = {
     { label: "OC Parks: Laguna Coast Wilderness Park", href: "https://parks.oc.gov/lagunacoast" },
     { label: "OCTA: Bus Book effective Nov. 8, 2026", href: "https://www.octa.net/ebusbook/CompleteBusbook.pdf" },
     { label: "OCTA: freeway projects overview", href: "https://www.octa.net/programs-projects/projects/freeway-projects/overview" },
-    { label: "City of Newport Beach: FAQ list (assessment districts)", href: "https://www.newportbeachca.gov/government/advanced-components/faq-list" },
     { label: "OC Assessor: Proposition 13", href: "https://www.ocassessor.gov/real-property-assessments/proposition-13" },
     { label: "OC Treasurer-Tax Collector: important dates", href: "https://octreasurer.gov/property-tax/informationfaqs/important-dates" },
     { label: "Newport Beach homes: Alex's main site", href: "https://www.besthomesorangecounty.com/newport-beach/" },

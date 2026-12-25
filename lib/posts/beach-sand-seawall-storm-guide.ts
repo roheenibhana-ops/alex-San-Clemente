@@ -128,7 +128,7 @@ export const post: Post = {
     { label: "City of San Clemente: emergency planning", href: "https://www.sanclemente.gov/305/Emergency-Planning" },
     { label: "Orange County: El Nino 2026-27 hub", href: "https://www.ocgov.com/el-nino" },
     { label: "Orange County Public Works: Storm Center and sandbags", href: "https://ocom.ocpublicworks.com/service-areas/oc-operations-maintenance/storm-center" },
-    { label: "California State Parks: Surf Beach parking update (Nov. 30)", href: "https://www.parks.ca.gov/post/153" },
+    { label: "California State Parks: San Onofre State Beach", href: "https://www.parks.ca.gov/?page_id=647" },
     { label: "California State Parks: San Clemente State Beach", href: "https://www.parks.ca.gov/sanClemente" },
     { label: "California Department of Insurance: storm coverage release (Sept. 22, 2026)", href: "https://www.insurance.ca.gov/0400-news/0100-press-releases/release033-2026.cfm" },
     { label: "Pacific Surfliner service alerts", href: "https://www.pacificsurfliner.com/alerts/" },
