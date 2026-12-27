@@ -109,6 +109,10 @@ export const images: Record<string, Img> = {
     src: "/images/blog/san-clemente-city-recreation-guide-swim-passes-junior-lifeguards-classes-youth-adult-sports-how-to-register.jpg",
     alt: "Community playground with a shade sail, slides and benches beside a row of homes",
   },
+  "post:san-clemente-housing-market-2026-year-in-review-home-values-rents-mortgage-rates-fed-early-2027-dates-insurance": {
+    src: "/images/blog/san-clemente-housing-market-2026-year-in-review-home-values-rents-mortgage-rates-fed-early-2027-dates-insurance.jpg",
+    alt: "Two-story stucco home with a tile roof, a three-car garage and brick-paver driveway at dusk under a pink sky, with palm trees and hills behind",
+  },
   "post:san-clemente-housing-market-december-2026-fed-rate-hike-mortgage-rates-winter-buying-selling-timeline": {
     src: "/images/blog/san-clemente-housing-market-december-2026-fed-rate-hike-mortgage-rates-winter-buying-selling-timeline.jpg",
     alt: "Aerial view of a hillside neighborhood with tile and shingle roofs at sunset, with the ocean horizon in the distance",
