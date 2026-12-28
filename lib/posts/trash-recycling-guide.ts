@@ -74,6 +74,7 @@ export const post: Post = {
       label: "Compare neighborhoods",
     },
     { t: "p", text: "For the other set-up steps, from water to parking permits, see our [new-resident checklist](/blog/new-to-san-clemente-first-30-days-water-trash-electric-gas-parking-permits-dog-license-dmv-voting-library-city-council-alerts)." },
+    { t: "p", text: "For the City's other home rules, such as leaf blower hours, yard sale signs and sidewalk duties, see our [homeowner rules and permits guide](/blog/san-clemente-homeowner-rules-permits-fences-hedges-construction-hours-leaf-blowers-yard-sales-code-compliance-who-to-call)." },
     { t: "h2", text: "When can carts go out, and when do they have to come in?" },
     {
       t: "p",

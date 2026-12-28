@@ -59,6 +59,7 @@ export const post: Post = {
       href: "/neighborhoods",
       label: "Compare neighborhoods",
     },
+    { t: "p", text: "Once you have settled in, our guide to [homeowner rules and permits](/blog/san-clemente-homeowner-rules-permits-fences-hedges-construction-hours-leaf-blowers-yard-sales-code-compliance-who-to-call) covers fences, construction hours, leaf blowers and who to call about a code concern." },
     { t: "h2", text: "How do you start water and sewer service?" },
     {
       t: "p",

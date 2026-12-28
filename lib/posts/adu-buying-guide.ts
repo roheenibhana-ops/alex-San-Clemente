@@ -29,6 +29,7 @@ export const post: Post = {
     { t: "p", text: "ADUs are allowed on lots zoned for residential and mixed use when the criteria are met. For a buyer the useful distinction is between a unit that was **permitted** and one that was not. A garage turned into a bedroom with a kitchenette, without permits, is not an ADU in the eyes of the City or an insurer, and it can become your problem after closing." },
 
     { t: "p", text: "AB 956 allows up to two detached ADUs by right from 2027; see our [2027 laws guide](/blog/new-california-laws-2027-san-clemente-hoa-adu-solar-landlord-insurance)." },
+    { t: "p", text: "For fences, construction hours and what else needs a permit at home, see our [homeowner rules and permits guide](/blog/san-clemente-homeowner-rules-permits-fences-hedges-construction-hours-leaf-blowers-yard-sales-code-compliance-who-to-call)." },
     { t: "h2", text: "What size, height and setbacks does the City allow?" },
     { t: "p", text: "The City's packet describes two routes. Some ADUs qualify for the streamlined route, which needs only a building permit and follows the state's rules. Others need a building permit and an ADU permit, and follow the City's development standards, which are somewhat stricter. The table below summarizes the main numbers as the City's documents state them." },
     {
