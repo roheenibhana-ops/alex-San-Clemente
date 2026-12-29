@@ -33,6 +33,7 @@ export const post: Post = {
     { t: "p", text: "For the order of events while you buy and your notice rights at renewal, see our [homeowners insurance timeline guide](/blog/homeowners-insurance-san-clemente-buying-renewal-nonrenewal-fair-plan-escrow-timeline)." },
     { t: "p", text: "For the current property tax calendar and a payment example at December's rates, see our [December market update](/blog/san-clemente-housing-market-december-2026-fed-rate-hike-mortgage-rates-winter-buying-selling-timeline)." },
     { t: "p", text: "The second installment is due February 1 and the Assessor's informal review window runs January 1 to April 30; both are on the dated list in our [2026 housing market year in review](/blog/san-clemente-housing-market-2026-year-in-review-home-values-rents-mortgage-rates-fed-early-2027-dates-insurance)." },
+    { t: "p", text: "For a rent versus buy comparison using the county's property tax rate, see our [renting guide](/blog/renting-in-san-clemente-2027-rent-index-8-7-percent-rent-cap-security-deposit-notice-rules-rent-vs-buy-math-renter-resources)." },
     { t: "h2", text: "What would the yearly tax bill look like on a $2 million home?" },
     { t: "p", text: "Here is a simple way to estimate it, with the assumptions made explicit. Multiply the price by a total rate, then add any fixed charges on the bill, such as Mello-Roos special taxes or other direct assessments. The table below shows three **assumed** rates and two assumed fixed charges. This is an illustration of the arithmetic, not a San Clemente quote." },
     {
