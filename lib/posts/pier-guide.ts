@@ -94,7 +94,7 @@ export const post: Post = {
 
     { t: "h2", text: "Where do you park, and how do you get to the pier?" },
     { t: "p", text: "Parking near the pier is metered. The City's Beaches page says meters and pay stations charge $1.50 an hour during the hours posted on them. The Pier Bowl has two pay stations, which accept cards, coins and bills, and the City describes a Passport Parking app pilot in the Pier Bowl lot and at T-Street, with the pay stations remaining. A broken meter can be reported at 949-361-8317. The City's [parking page](https://www.sanclemente.gov/parking) lists annual metered permits at $50 for residents and $100 for non-residents, available online only and valid for 12 consecutive months in City-operated metered spaces at North Beach, Linda Lane, Parque Del Mar and the Pier Bowl, and T-Street. They do not cover the state-run Calafia and Trestles lots." },
-    { t: "p", text: "There are other ways in. The City's free [trolley](https://www.sanclemente.gov/198/San-Clemente-Trolley) runs the Red Line Friday through Sunday from September 28 to May 21, and the Red, Blue and Green lines daily in summer, with trolleys every 15 to 25 minutes. Weekday hours start at noon, and the page notes that surfboards under seven feet, strollers and beach chairs are allowed and that wheelchair access should be arranged with the driver. The page shows dates without a year, so confirm the current season. The Surfliner stops at the San Clemente Pier station, and Metrolink's station page lists $1.50 an hour parking there from 10 a.m. to 5 p.m., seven days a week. For accessibility, the City says it has two free beach wheelchairs at Marine Safety Headquarters, reserved by calling 949-361-8219, which it highly recommends doing in advance." },
+    { t: "p", text: "There are other ways in. The City's free [trolley](https://www.sanclemente.gov/198/San-Clemente-Trolley) runs the Red Line Friday through Sunday from September 28 to May 21, and the Red, Blue and Green lines daily in summer, with trolleys every 15 to 25 minutes. Weekday hours start at noon, and the page notes that surfboards under seven feet, strollers and beach chairs are allowed and that wheelchair access should be arranged with the driver. The page shows dates without a year, so confirm the current season. The Surfliner stops at the San Clemente Pier station, and Metrolink's station page lists parking there, so check the posted rates at the lot. For accessibility, the City says it has two free beach wheelchairs at Marine Safety Headquarters, reserved by calling 949-361-8219, which it highly recommends doing in advance." },
     {
       t: "table",
       caption: "Getting to the pier",
@@ -104,7 +104,7 @@ export const post: Post = {
         ["Annual metered permit", "$50 resident, $100 non-resident; excludes Calafia and Trestles lots", "City parking page"],
         ["Free trolley", "Red Line Friday to Sunday September 28 to May 21; Red, Blue and Green daily May 22 to September 27; every 15 to 25 minutes", "City trolley page"],
         ["Surfliner", "San Clemente Pier station, 615 Avenida Victoria", "Pacific Surfliner timetable; Metrolink station page"],
-        ["Metrolink Pier station parking", "$1.50 an hour, 10 a.m. to 5 p.m., seven days", "Metrolink station page"],
+        ["Metrolink Pier station parking", "Listed on the Metrolink station page; check the posted rates at the lot", "Metrolink station page"],
         ["Beach wheelchairs", "Two, free, reserve at 949-361-8219", "City beach FAQ"],
       ],
     },
