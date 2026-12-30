@@ -75,6 +75,8 @@ export const post: Post = {
     },
     { t: "p", text: "For the other set-up steps, from water to parking permits, see our [new-resident checklist](/blog/new-to-san-clemente-first-30-days-water-trash-electric-gas-parking-permits-dog-license-dmv-voting-library-city-council-alerts)." },
     { t: "p", text: "For the City's other home rules, such as leaf blower hours, yard sale signs and sidewalk duties, see our [homeowner rules and permits guide](/blog/san-clemente-homeowner-rules-permits-fences-hedges-construction-hours-leaf-blowers-yard-sales-code-compliance-who-to-call)." },
+    { t: "p", text: "Sweeping days also affect where you can leave your car. Our [San Clemente parking guide](/blog/san-clemente-parking-guide-beach-meters-pay-stations-annual-permits-downtown-lots-neighborhood-permit-zones-state-beaches-trolley) covers street parking, permit zones and beach meters." },
+
     { t: "h2", text: "When can carts go out, and when do they have to come in?" },
     {
       t: "p",

@@ -109,6 +109,10 @@ export const images: Record<string, Img> = {
     src: "/images/blog/san-clemente-city-recreation-guide-swim-passes-junior-lifeguards-classes-youth-adult-sports-how-to-register.jpg",
     alt: "Community playground with a shade sail, slides and benches beside a row of homes",
   },
+  "post:san-clemente-parking-guide-beach-meters-pay-stations-annual-permits-downtown-lots-neighborhood-permit-zones-state-beaches-trolley": {
+    src: "/images/blog/san-clemente-parking-guide-beach-meters-pay-stations-annual-permits-downtown-lots-neighborhood-permit-zones-state-beaches-trolley.jpg",
+    alt: "A person on a bike carrying a white surfboard rides down a paved road toward a strip of ocean, with green and golden scrub and bare trees on both sides under a blue sky",
+  },
   "post:renting-in-san-clemente-2027-rent-index-8-7-percent-rent-cap-security-deposit-notice-rules-rent-vs-buy-math-renter-resources": {
     src: "/images/blog/renting-in-san-clemente-2027-rent-index-8-7-percent-rent-cap-security-deposit-notice-rules-rent-vs-buy-math-renter-resources.jpg",
     alt: "Orange stucco residential building with tile roofs and balconies beside a street lined with palm trees, with a rooftop terrace over a gated garage",

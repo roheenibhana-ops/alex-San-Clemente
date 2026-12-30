@@ -60,6 +60,8 @@ export const post: Post = {
       label: "Compare neighborhoods",
     },
     { t: "p", text: "Once you have settled in, our guide to [homeowner rules and permits](/blog/san-clemente-homeowner-rules-permits-fences-hedges-construction-hours-leaf-blowers-yard-sales-code-compliance-who-to-call) covers fences, construction hours, leaf blowers and who to call about a code concern." },
+    { t: "p", text: "For the beach permit break-even, the permit zones, the downtown lots and the free trolley, see our [San Clemente parking guide](/blog/san-clemente-parking-guide-beach-meters-pay-stations-annual-permits-downtown-lots-neighborhood-permit-zones-state-beaches-trolley)." },
+
     { t: "h2", text: "How do you start water and sewer service?" },
     {
       t: "p",
