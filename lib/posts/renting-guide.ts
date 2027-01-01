@@ -3,9 +3,9 @@ import type { Post } from "./types";
 export const post: Post = {
   slug: "renting-in-san-clemente-2027-rent-index-8-7-percent-rent-cap-security-deposit-notice-rules-rent-vs-buy-math-renter-resources",
   title: "Renting in San Clemente in 2027: The Rent Index, the 8.7% Rent Cap, Deposit and Notice Rules, Rent Versus Buy Math and Renter Resources",
-  metaTitle: "Renting in San Clemente 2027: Rents, 8.7% Cap, Deposits, Rent vs Buy",
+  metaTitle: "Renting in San Clemente 2027: Rents, 8.7% Cap, Deposits",
   description:
-    "San Clemente rents from Zillow and the Census, California's 8.7% rent cap for Orange County, deposit and notice rules, a sourced rent versus buy comparison and where to get help.",
+    "San Clemente rents from Zillow and Census, the 8.7% Orange County rent cap, deposit and notice rules, rent versus buy math and where to get help.",
   date: "2026-12-29",
   category: "Buying",
   tags: ["buying", "market", "moving", "hoa"],
@@ -168,9 +168,7 @@ export const post: Post = {
     { label: "California Attorney General: rent caps", href: "https://oag.ca.gov/rentcaps" },
     { label: "California Attorney General: Know Your Rights, Security Deposits", href: "https://oag.ca.gov/system/files/media/Know-Your-Rights-Security-Deposits-English.pdf" },
     { label: "California Courts: eviction self-help", href: "https://selfhelp.courts.ca.gov/eviction" },
-    { label: "California Civil Rights Department: housing", href: "https://calcivilrights.ca.gov/housing/" },
     { label: "Fair Housing Council of Orange County", href: "https://fairhousingoc.org/" },
-    { label: "Stay Housed OC", href: "https://stayhousedoc.org/" },
     { label: "Orange County Housing Authority", href: "https://housingauthority.oc.gov/" },
     { label: "Orange County Auditor-Controller: tax rate book", href: "https://ocauditor.gov/about/central-accounting/property-tax-accounting/tax-rate-book/" },
     { label: "Freddie Mac: Primary Mortgage Market Survey", href: "https://www.freddiemac.com/pmms" },

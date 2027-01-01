@@ -140,7 +140,6 @@ export const post: Post = {
   links: [
     { label: "City of San Clemente events calendar", href: "https://www.sanclemente.gov/calendar.aspx" },
     { label: "City of San Clemente: Trolley", href: "https://www.sanclemente.gov/trolley" },
-    { label: "City of San Clemente: Inland Yellow Line announcement", href: "https://www.sanclemente.gov/m/newsflash/Home/Detail/63" },
     { label: "City of San Clemente: Beaches", href: "https://www.sanclemente.gov/194/Beaches" },
     { label: "City of San Clemente: Beach Trail", href: "https://www.sanclemente.gov/Facilities/Facility/Details/Beach-Trail-75" },
     { label: "Casa Romantica: events", href: "https://www.casaromantica.org/events/" },
